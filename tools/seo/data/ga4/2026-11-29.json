@@ -1,0 +1,785 @@
+{
+ "pulled": "2026-11-29",
+ "property": "558625133",
+ "range": [
+  "2026-11-01",
+  "2026-11-28"
+ ],
+ "by_date_channel": [
+  {
+   "date": "20261102",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 43,
+   "totalUsers": 21,
+   "engagedSessions": 28,
+   "keyEvents": 8
+  },
+  {
+   "date": "20261103",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 19,
+   "totalUsers": 7,
+   "engagedSessions": 9,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261105",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 19,
+   "totalUsers": 16,
+   "engagedSessions": 6,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261120",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 19,
+   "totalUsers": 17,
+   "engagedSessions": 7,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261104",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 17,
+   "totalUsers": 6,
+   "engagedSessions": 12,
+   "keyEvents": 2
+  },
+  {
+   "date": "20261121",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 10,
+   "totalUsers": 9,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261101",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 9,
+   "totalUsers": 9,
+   "engagedSessions": 7,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261117",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 8,
+   "totalUsers": 7,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261122",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 7,
+   "totalUsers": 7,
+   "engagedSessions": 2,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261106",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 6,
+   "totalUsers": 4,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261122",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 6,
+   "totalUsers": 5,
+   "engagedSessions": 3,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261101",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 5,
+   "totalUsers": 5,
+   "engagedSessions": 3,
+   "keyEvents": 2
+  },
+  {
+   "date": "20261120",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 5,
+   "totalUsers": 5,
+   "engagedSessions": 3,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261121",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 5,
+   "totalUsers": 5,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261111",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 4,
+   "totalUsers": 3,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261122",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 4,
+   "totalUsers": 4,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261125",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 4,
+   "totalUsers": 4,
+   "engagedSessions": 4,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261128",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 4,
+   "totalUsers": 3,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261107",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 3,
+   "totalUsers": 3,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261116",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 3,
+   "totalUsers": 2,
+   "engagedSessions": 2,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261117",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 3,
+   "totalUsers": 3,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261126",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 3,
+   "totalUsers": 3,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261128",
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 3,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261102",
+   "sessionDefaultChannelGroup": "Email",
+   "sessions": 2,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261102",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261104",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261113",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261114",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "totalUsers": 1,
+   "engagedSessions": 2,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261115",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 2,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261115",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261119",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261120",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261123",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261124",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261124",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261126",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261127",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261128",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261128",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2,
+   "totalUsers": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261102",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261103",
+   "sessionDefaultChannelGroup": "Email",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261105",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261109",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261109",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261110",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261111",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 2
+  },
+  {
+   "date": "20261113",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261114",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "date": "20261116",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261116",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261118",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261124",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261126",
+   "sessionDefaultChannelGroup": "Email",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261127",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261127",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261128",
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  }
+ ],
+ "organic_landing_28d": [
+  {
+   "landingPagePlusQueryString": "/blog/best-seed-gifts/",
+   "sessions": 10,
+   "engagedSessions": 8,
+   "averageSessionDuration": 90.4827205,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/",
+   "sessions": 4,
+   "engagedSessions": 3,
+   "averageSessionDuration": 78.157387,
+   "keyEvents": 3
+  },
+  {
+   "landingPagePlusQueryString": "/facts.html",
+   "sessions": 4,
+   "engagedSessions": 0,
+   "averageSessionDuration": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/balcony-weight-limits-for-containers/",
+   "sessions": 2,
+   "engagedSessions": 1,
+   "averageSessionDuration": 38.9495255,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/what-germination-rate-means/",
+   "sessions": 2,
+   "engagedSessions": 0,
+   "averageSessionDuration": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "(not set)",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "averageSessionDuration": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "averageSessionDuration": 573.129171,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/stocking-stuffers-for-gardeners/",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "averageSessionDuration": 47.157506,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/planting/florida.html",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "averageSessionDuration": 0,
+   "keyEvents": 0
+  }
+ ],
+ "all_landing_7d": [
+  {
+   "landingPagePlusQueryString": "/",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 12,
+   "engagedSessions": 3,
+   "keyEvents": 1
+  },
+  {
+   "landingPagePlusQueryString": "/blog/best-seed-gifts/",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 8,
+   "engagedSessions": 6,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/",
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 2,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "landingPagePlusQueryString": "/blog/balcony-weight-limits-for-containers/",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/herb-kit.html",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 2,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "",
+   "sessionDefaultChannelGroup": "Unassigned",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "(not set)",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlErLqhrKYNmi5y2RGnZg7cVjNQj5mlzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadndIY3OBaYLOCp36yqfrxZENFvFDfBAQnmK6-ht8mFuZLPsYntOL5Gt7sQYA_aem_k082yXYRcKgz5PmzVikUGQ",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJmZGlkFlEvKQEiRtXEVeIR83pK3b3ZosuE88hzcnRjBmFwcF9pZA8xMjQwMjQ1NzQyODc0MTQAAadeFATMBi6Tyo83Q9ByUffSA-gh0Q3NYrMPgEXpNA2KUFyP1EuilLG68PsB4Q_aem_VGn5Oa9tub0bh4CyV8IVCw",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 1
+  },
+  {
+   "landingPagePlusQueryString": "/blog/apartment-vegetable-garden-from-seed/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_BTRU_Dh19xnwCmVFg3KnxN-t_Xthr028gdFeujphQyIjeXDwi_wrRgkcooA_aem_DklWgLwBwwugTOt1PSA3-Q",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/balcony-weight-limits-for-containers/",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/balcony-weight-limits-for-containers/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8rW8L-kpF9ivA2gaUIbNCYpBh4R_04INcuKfhmezx1x8sfSfp0RLF1o67nBA_aem_scObWhR5h1hZocOLoELKKQ",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/best-seed-gifts/",
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/best-vegetable-seeds-for-beginners/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_1F3hDP8phMiKlNyvWYaxwSDoIhSToJ2Kf9DICRluHPqPF-rNnFA-kneu-_g_aem_bV7XkqUgb4wBDIqyjoZ7rw",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/fall-vegetables-to-plant-in-late-summer/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR93tZNiPF2cXX5XZJ8QEadtwfLiLdb88xTWR574TA3yTkZf13d-cfTKKvtKlw_aem_VJtpMWoYJeZrpLnFYyWrIw",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/housewarming-gift-for-a-gardener/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-73gHuF0RHr1dfyGnAChpHll8epHVU1p8Xz_vSYSruuJ3xYh2kMwKbJRYw4w_aem_G2pxWpskWCzUMHjLbsKOaQ",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/how-to-read-a-seed-packet/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-mBOTep0c7r4HCKlHZVkGZnmOICK900mcf6mQ6oesHKkQDKh2kZanNx3O8Fg_aem_elPM1s4Y21or6aPfi4JHzQ",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/how-to-read-a-seed-packet/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_IVCqya3SGL-7FZEDfW-Z0TkryYsvgFD_AstDXuxfHRAG93AJ3RejeO8jjEQ_aem_6XhjBr1UoJ3aPaQ3UtxLTQ",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/seed-kit-for-kids/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9glpW9bzos85Bxs--0mGQCUb_8uALX6FWKiyuSQo9xT5yl4IMbDmFK5bgYkg_aem_qwe8DqisewhdCfqGMxa2vw",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/seed-kit-vs-seed-packets/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-lWn6EXAoCrCuSNduiZn4QvNO6ZeCRh9JxHCvzGLRmviZS8aFCmxT3fw5YBA_aem_XkKIRRyuXJC6cqEh0oPDig",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/seed-kit-vs-seed-packets/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_-OBl_bG_79VW3nSDCFrX2sRgvGAZWjmGcX8Kvcqox6jzQAm8g4VlNCspPzg_aem_0Kuc1FU9i3KnhKMDayNCEA",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/start-indoors-move-to-balcony/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR__0h9z-g-I4N3I4-9pjkJutEWSBrpAb2f_VwSuQmX_2iZtAzrdJ-2kdbMz9A_aem_bXsQvREoSIeBzEs3mVFvEQ",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/stocking-stuffers-for-gardeners/",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/what-germination-rate-means/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR8FN5ru10kF2M5ELBg3yuQMFIh1tAjmW6ipKEsnJoK5pqzmPRrIZhVfGojoeg_aem_7BMvIY8fLUTaCQgwGpVNkw",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/what-germination-rate-means/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9NDILeTCTDYzpMcfzfo8yrZAEWOWbmVCZIpCe8ziSQdFUbdPDCidzuSSI8qg_aem_q4a6gf8aVzDUI7mNXCtVlw",
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/planting/",
+   "sessionDefaultChannelGroup": "Email",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/planting/florida.html",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  }
+ ],
+ "key_events_28d": [
+  {
+   "eventName": "amazon_click",
+   "eventCount": 23
+  },
+  {
+   "eventName": "generate_lead",
+   "eventCount": 3
+  }
+ ],
+ "sources_7d": [
+  {
+   "sessionSource": "(direct)",
+   "sessionMedium": "(none)",
+   "sessions": 15
+  },
+  {
+   "sessionSource": "google",
+   "sessionMedium": "organic",
+   "sessions": 14
+  },
+  {
+   "sessionSource": "m.facebook.com",
+   "sessionMedium": "referral",
+   "sessions": 8
+  },
+  {
+   "sessionSource": "facebook.com",
+   "sessionMedium": "referral",
+   "sessions": 5
+  },
+  {
+   "sessionSource": "chatgpt.com",
+   "sessionMedium": "ai-assistant",
+   "sessions": 3
+  },
+  {
+   "sessionSource": "ig",
+   "sessionMedium": "social",
+   "sessions": 2
+  },
+  {
+   "sessionSource": "(not set)",
+   "sessionMedium": "(not set)",
+   "sessions": 1
+  },
+  {
+   "sessionSource": "duckduckgo",
+   "sessionMedium": "organic",
+   "sessions": 1
+  },
+  {
+   "sessionSource": "laylo",
+   "sessionMedium": "email",
+   "sessions": 1
+  }
+ ]
+}
