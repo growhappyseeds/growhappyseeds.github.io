@@ -2,8 +2,8 @@
 title: "How to Grow Tomatoes From Seed: Sowing to the First Ripe Fruit"
 slug: "how-to-grow-tomatoes-from-seed"
 description: "How to grow tomatoes from seed in a home garden: when to sow indoors, warm germination, light, potting up, hardening off, planting deep, staking and harvest."
-date: 2026-11-27
-updated: 2026-11-27
+date: 2026-11-30
+updated: 2026-11-30
 eyebrow: "Growing guide"
 read: 7
 answer: "Sow tomato seeds indoors 6 to 8 weeks before your last frost, in warm mix at 65 to 85 degrees F, and give the seedlings strong light. Harden them off, plant them deep 1 to 2 weeks after the frost, stake or cage them, water evenly, and pick the first ripe fruit roughly 75 to 80 days after transplanting."
