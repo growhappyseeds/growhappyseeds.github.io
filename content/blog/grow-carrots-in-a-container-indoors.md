@@ -2,8 +2,8 @@
 title: "Can You Grow Carrots in a Pot Indoors? Depth, Light and Time"
 slug: "grow-carrots-in-a-container-indoors"
 description: "How to grow carrots in a pot indoors in a city apartment: the 12-inch container, a south window or lamp, sowing, thinning and how long Danvers 126 really takes."
-date: 2026-11-26
-updated: 2026-11-26
+date: 2026-11-30
+updated: 2026-11-30
 eyebrow: "City apartment growing"
 read: 7
 answer: "Yes, carrots grow in a pot indoors, in a container at least 12 inches deep by a south window or under a lamp 14 to 16 hours a day. Expect a modest crop of Danvers 126 in roughly 10 to 12 weeks or more, slower than its 65 to 75 days outdoors."
