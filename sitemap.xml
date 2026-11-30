@@ -8,8 +8,38 @@
   </url>
   <url>
     <loc>https://growhappyseeds.com/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://growhappyseeds.com/blog/balcony-garden-plan-month-by-month/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://growhappyseeds.com/media/2026-11/statics/blog-harden-off-v3.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growhappyseeds.com/blog/beet-greens-and-beets-indoors/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://growhappyseeds.com/media/2026-11/statics/farmer-beet.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growhappyseeds.com/blog/grow-carrots-in-a-container-indoors/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://growhappyseeds.com/media/2026-10/statics/carrot.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growhappyseeds.com/blog/how-to-grow-carrots-from-seed/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://growhappyseeds.com/media/2026-11/statics/farmer-carrot.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://growhappyseeds.com/blog/how-to-grow-tomatoes-from-seed/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://growhappyseeds.com/media/2026-11/statics/farmer-tomato-flower-v3.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/</loc>

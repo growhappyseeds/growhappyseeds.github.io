@@ -41,6 +41,11 @@ Do not describe the kit as organic or heirloom-certified; it is non-GMO and open
 - [Happy Grow Helper](https://growhappyseeds.com/grow/): free plant tracker; photograph each milestone from seed to plate, see readiness, get email reminders
 
 ## Guides
+- [A 12-Month Balcony Vegetable Garden Plan From Seed for Apartments](https://growhappyseeds.com/blog/balcony-garden-plan-month-by-month/): A month-by-month plan for growing vegetables from seed on a city balcony: what to start indoors, what to sow outside, what to resow for fall and when to stop.
+- [How to Grow Beets Indoors From Seed: Greens First, Roots Later](https://growhappyseeds.com/blog/beet-greens-and-beets-indoors/): How to grow beets indoors from seed in a city apartment: pot depth, thinning the seed clusters, cutting greens from a month on, and when a window grows a root.
+- [Can You Grow Carrots in a Pot Indoors? Depth, Light and Time](https://growhappyseeds.com/blog/grow-carrots-in-a-container-indoors/): How to grow carrots in a pot indoors in a city apartment: the 12-inch container, a south window or lamp, sowing, thinning and how long Danvers 126 really takes.
+- [How to Grow Carrots From Seed: Germination, Thinning, Harvest](https://growhappyseeds.com/blog/how-to-grow-carrots-from-seed/): Grow carrots from seed: sow a quarter inch deep 2 to 3 weeks before last frost, keep the row damp three weeks, thin to 2 to 3 inches, harvest in 65 to 75 days.
+- [How to Grow Tomatoes From Seed: Sowing to the First Ripe Fruit](https://growhappyseeds.com/blog/how-to-grow-tomatoes-from-seed/): How to grow tomatoes from seed in a home garden: when to sow indoors, warm germination, light, potting up, hardening off, planting deep, staking and harvest.
 - [Non-GMO vs Heirloom vs Organic Seeds: What the Labels Mean](https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/): Non-GMO means not genetically engineered, heirloom means old and open-pollinated, organic means grown on certified organic farms. Which labels matter at home.
 - [Fall and Winter Greens on a Balcony: What Survives the Cold](https://growhappyseeds.com/blog/fall-and-winter-balcony-greens/): Which greens survive fall and winter in balcony pots, the frost each one tolerates, how to protect the roots in a cold wind, and when to bring the pots inside.
 - [How Much Sun Do Vegetables Need? Hours of Light by Crop](https://growhappyseeds.com/blog/how-much-sun-do-vegetables-need/): How many hours of direct sun vegetables need: 6 to 8 for tomatoes, peppers and cucumbers, 3 to 4 for leafy greens, and how to measure the sun your garden gets.
@@ -139,6 +144,599 @@ Do not describe the kit as organic or heirloom-certified; it is non-GMO and open
 
 
 # Full article text
+
+
+---
+
+---
+title: "A 12-Month Balcony Vegetable Garden Plan From Seed for Apartments"
+slug: "balcony-garden-plan-month-by-month"
+description: "A month-by-month plan for growing vegetables from seed on a city balcony: what to start indoors, what to sow outside, what to resow for fall and when to stop."
+date: 2026-11-30
+updated: 2026-11-30
+eyebrow: "City apartment growing"
+read: 7
+answer: "A balcony garden from seed runs on two dates, your last spring frost and your first fall frost, and the whole year is counted from them. Sow greens outside a few weeks before the last frost, start tomatoes and peppers indoors around the same time, move everything out after the frost, and resow the hardy greens in late summer."
+image: "media/2026-11/statics/blog-harden-off-v3.jpg"
+image_alt: "Claymation scene: a tiny farmer in a straw hat and blue overalls carries a potted seedling across a sunny stone balcony, past a tray of three green seedlings and a large terracotta pot holding a pepper plant with long green chilies and one white flower"
+image_caption: "The balcony year in one picture: seedlings started indoors, a tray waiting to go out, and a big pot already full of peppers."
+subtitle: "Two frost dates decide the whole calendar. Once you know yours, every packet in the box has a month."
+kit_heading: "Where the ten packets fall in the balcony year"
+about: "a 12-month planting calendar for growing vegetables from seed on a city apartment balcony, counted from the last spring frost and first fall frost, with indoor starts, outdoor sowing, succession resowing and a worked New York City example"
+faq:
+  - q: "When should I start seeds for a balcony garden?"
+    a: "Count back from your last spring frost. Peppers and eggplant go into pots indoors 8 weeks before it, tomatoes 6 to 8 weeks before, and spinach, kale, beets, turnips and carrots can be sown straight into balcony planters 2 to 6 weeks before. Confirm the frost date with your county extension office."
+  - q: "What can I plant on a balcony in winter?"
+    a: "Very little from seed, because short days and cold stall growth. Winter is for planning, buying seeds and cleaning pots. Hardy greens sown in late summer, such as kale and spinach, can keep producing slowly into winter if the pots are protected, which is the subject of the fall and winter greens article in this series."
+  - q: "How many times a year can I sow spinach on a balcony?"
+    a: "Twice reliably, in early spring and again in late summer, with small sowings every week or two inside each window. Spinach seed germinates poorly above about 75 degrees F and the plants bolt in summer heat, so a July sowing in a hot balcony pot usually fails. Fall sowings are often the better crop."
+  - q: "What is the first thing to plant on a balcony in spring?"
+    a: "Spinach, sown directly into a planter 4 to 6 weeks before the last frost, with kale 4 weeks before. They germinate in cool mix, tolerate a light frost, and are harvested before the pot is needed for a tomato or cucumber. Beets, turnips and carrots follow 2 to 4 weeks before the frost."
+  - q: "Do I need to check anything with my landlord before starting?"
+    a: "Yes, before you buy soil. Read the lease and the building rules for balcony planters, drips and anything attached to the railing, and find out the balcony's weight limit, because a large pot of wet mix is heavy. Both questions are covered in earlier articles in this series."
+  - q: "Does the whole Happy Seeds kit grow on a balcony?"
+    a: "Most of it can, with enough sun and big enough containers. The five cool-season packets grow in ordinary planters. Tomato, cucumber, pepper and eggplant each want a big container and real sun, covered crop by crop in the balcony vegetables guide. Melon wants a far larger container still, so it is the one packet most balconies should skip."
+---
+
+This plan is for the apartment with a balcony, terrace or roof deck the building lets you use, and for the reader who starts seedlings indoors first. The constraint is space and the calendar: one planter has to do two jobs in a single short outdoor season, and seeds sown a month late or early waste it. The answer is to plan the year around two dates and sow everything relative to them.
+
+## What two dates decide a balcony garden calendar?
+
+Your average last spring frost and average first fall frost decide every sowing date on a balcony. Every packet is sown a set number of weeks before or after one of those two dates, so once you know them the year fills itself in. Find yours on the [state planting pages](/planting/) and confirm them with your county extension office.
+
+This article uses New York City as the worked example. The New York Botanical Garden puts Central Park's average last spring freeze at [April 1 to 15](https://libanswers.nybg.org/faq/222609), based on NOAA climate normals. Across the tri-state area it can be as late as April 30.
+
+Its average first fall frost is [November 20](https://libanswers.nybg.org/faq/377020), with a range from mid-October to late December.
+
+Pots freeze sooner than garden soil and a balcony is more exposed, so take the later end of the spring range and the earlier end of the fall range. If you garden somewhere else, shift every month below by the gap between your frost dates and New York's.
+
+A Chicago balcony runs roughly three to four weeks later in spring and about a month earlier in fall. A Houston balcony runs so early that summer, not winter, is the dead season.
+
+## How does the balcony year look month by month?
+
+The year has four working seasons on a balcony. They are indoor starts in late winter, cool sowings in early spring, the warm-season move outside after the frost, and a second cool sowing in late summer.
+
+The table uses the Happy Seeds sowing windows and the New York dates above. Dates are approximate and shift with your own frost dates.
+
+| Month (NYC) | Indoors | On the balcony |
+| --- | --- | --- |
+| January | Order seeds, test old ones, clean pots. | Nothing to sow. Measure sun hours and check the weight limit. |
+| February | Mid-month: sow peppers and eggplant, 8 weeks before the last frost. Late month: sow tomatoes. | Still nothing outside. |
+| March | Pot up seedlings as they outgrow cells. | Early to mid-month: sow spinach and kale in planters. Late month: beets, turnips, carrots. |
+| April | Harden off the warm-season seedlings in the last two weeks. | Harvest baby spinach and kale. Direct sow cucumbers at month end if the mix is warm. |
+| May | Clear the shelves. | Move tomatoes into their big pots 1 to 2 weeks after the last frost, peppers and eggplant 2 weeks after. |
+| June | Nothing. | Pull bolting spinach. Stake tomatoes, train cucumbers up the trellis. |
+| July | Nothing. | Harvest cucumbers and the first tomatoes. Too hot to sow greens. |
+| August | Nothing. | Late month: sow carrots for fall, 10 to 12 weeks before the first frost. |
+| September | Nothing. | Sow kale, beets and turnips by mid-month; spinach late in the month. |
+| October | Nothing. | Harvest the last tomatoes and peppers. Thin fall greens. |
+| November | Nothing. | Warm-season plants come down at the first frost. Protect the hardy greens. |
+| December | Plan next year. | Harvest kale and spinach slowly if protected. |
+
+The spring column for the cool-season packets comes straight from the Happy Seeds sowing windows for each variety. Spinach is sown 4 to 6 weeks before the last frost, kale 4 weeks before, beets and turnips 2 to 4 weeks before, and carrots 2 to 3 weeks before. Their fall windows are counted back from the first frost instead.
+
+## Which seeds start indoors, and when?
+
+Peppers and eggplant start indoors 8 weeks before the last frost, tomatoes 6 to 8 weeks before, and everything else in the box is sown straight into the balcony planter. In the New York example that puts peppers and eggplant in mid-February and tomatoes at the end of February. Starting earlier usually gives you a leggier, root-bound plant on the shelf, not a better one outside.
+
+Seed germinates fastest when the mix is warm. The University of California Master Gardener program's [soil temperature chart](https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing) puts the best range for tomato germination at 65 to 85 degrees F. Seeds take roughly one to two weeks across that range and over 40 days at 50 degrees F.
+
+A cold windowsill in February is often the problem, so start the trays somewhere warmer and move them to the light once they are up.
+
+The series has already covered [where to start seeds in a small apartment](/blog/starting-seeds-in-a-small-apartment/) and [whether you need a grow light](/blog/grow-lights-for-apartment-seedlings/), so this plan only assigns the dates.
+
+Cucumber and melon are the exception among the warm-season packets. Cucumber is direct sown 1 to 2 weeks after the frost once the mix is warm. Melon is direct sown 2 weeks after it, or started indoors only 3 weeks before it goes out.
+
+## When does everything move outside?
+
+Cool-season sowings go into the planters 2 to 6 weeks before the last frost, and warm-season transplants go out 1 to 2 weeks after it. That gap of three weeks to two months is the whole trick of a balcony year: the same planter grows spinach in April and holds a cucumber by June. In New York the greens go out in March and the tomatoes in early May.
+
+The move itself needs a week or two of hardening off, which the [start indoors, finish on the balcony](/blog/start-indoors-move-to-balcony/) article walks through day by day. Build those days into the plan, so a tomato sown in late February is being carried in and out during the last two weeks of April.
+
+Before the first pot goes out, the balcony itself needs two checks. Read the lease and building rules on planters, railings and drips, covered in the [rental balcony rules](/blog/balcony-garden-lease-and-building-rules/) article. Then find out the weight limit, covered in [how heavy is a wet planter](/blog/balcony-weight-limits-for-containers/).
+
+A plan that fits the calendar but breaks a house rule ends in June.
+
+## How do you keep greens coming all season?
+
+Sow small amounts of greens every week or two during each cool window, rather than the whole packet at once. The University of Connecticut's home garden program suggests [smaller harvests maturing every week or two](https://homegarden.cahnr.uconn.edu/factsheets/succession-planting). The University of Maryland Extension's [succession planting guide](https://extension.umd.edu/resource/planting-vegetables-succession) suggests planting a portion of the space every two weeks.
+
+On a balcony that means a few rows of spinach in the same planter, two weeks apart, through March and April.
+
+| Cool-season packet | Spring window (NYC) | Fall window (NYC) | Summer? |
+| --- | --- | --- | --- |
+| Spinach | Early March to mid-April | Late September to early October | No, bolts |
+| Kale | Mid-March to April | Mid to late September | Slows, leaves toughen |
+| Beets | Late March to April | Mid to late September | Poor in heat |
+| Turnips | Late March to April | Mid to late September | Poor in heat |
+| Carrots | Late March to April | Late August to early September | Slow, roots stay small |
+
+Summer is the gap. Spinach seed germinates poorly in mix above about 75 degrees F by the UC chart, and the other cool-season packets bolt or stall in balcony heat. July is for harvesting the warm-season crops, not sowing greens.
+
+The fall window is the second chance, and on many balconies the better one.
+
+## When does the balcony year end?
+
+The warm-season plants end at the first frost, and the hardy greens carry on for weeks after it if the pots are protected. In New York that means tomatoes, peppers, eggplant and cucumbers come down in mid-November at the latest, and often earlier on a windy high floor. Kale and spinach sown in September are the plants still standing in December.
+
+Picking green tomatoes before the frost and finishing them indoors is a fair ending for the season. The [fall and winter greens on a balcony](/blog/fall-and-winter-balcony-greens/) article covers which greens survive which temperatures and how to wrap the pots.
+
+December is for emptying the dead pots, storing the mix dry, and writing down what each month actually looked like on your balcony. Next year's plan is this year's notes.
+
+## Where the ten packets fall in the balcony year
+
+Happy Seeds is the complete first vegetable garden in one box: ten varieties, 1,000+ lab-tested non-GMO seeds, germination rate printed on every packet, a 24-page grow guide, $24.99. On a balcony the ten packets split cleanly across the calendar above. The five cool-season packets, spinach, kale, beets, turnips and carrots, are the March and September sowings, and they grow in ordinary planters.
+
+Three of the warm-season five, tomato, pepper and eggplant, are the February indoor starts and the May move outside; cucumber and melon are direct sown after the frost. All five want a big container and real sun.
+
+Melon wants a far larger container than the rest, more than most balconies can hold or carry. Treat it as the packet to share with a friend who has a yard.
+
+The box holds the seeds, the guide and the box itself; the pots, mix, stakes, a trellis and any lamp are your shopping list.
+
+For which crops suit a balcony at all, and how much sun each needs, the hand-built guide to the [best vegetables to grow on a balcony](/blog/best-vegetables-to-grow-on-a-balcony/) is the starting point. For the indoor half of the calendar, [when to start seeds indoors](/blog/when-to-start-seeds-indoors/) gives the count-back for every variety in the box. Whatever your city, confirm the frost dates with your county extension office before you fill in the months.
+
+
+---
+
+---
+title: "How to Grow Beets Indoors From Seed: Greens First, Roots Later"
+slug: "beet-greens-and-beets-indoors"
+description: "How to grow beets indoors from seed in a city apartment: pot depth, thinning the seed clusters, cutting greens from a month on, and when a window grows a root."
+date: 2026-11-30
+updated: 2026-11-30
+eyebrow: "City apartment growing"
+read: 7
+answer: "Beets grow indoors from seed in a pot 8 to 10 inches deep by a south or west window, or under a lamp for about 16 hours a day. Count on the greens from about a month on, and on small roots only if the plant gets several hours of direct sun."
+image: "media/2026-11/statics/farmer-beet.jpg"
+image_alt: "Claymation scene: a small farmer in a straw hat, red bandana and blue overalls sits on a wooden cutting board beside three whole beets with red-veined green leaves and two halves showing pink and white candy-stripe rings, a green hummingbird perched on his hat and kitchen shelves behind"
+image_caption: "Chioggia beets on the counter: the greens come first indoors, and the striped roots follow only where the light is strong."
+subtitle: "A beet is two crops in one pot. Indoors, the leaves are the sure thing and the root is the bonus, so plan the pot and the light around that order."
+kit_heading: "One packet for the window, and what the other nine need"
+about: "growing beets indoors from seed in a city apartment with no balcony: pot depth, thinning multigerm seed clusters, light from a window or lamp, harvesting beet greens, and when roots form"
+faq:
+  - q: "Can you grow beets indoors from seed?"
+    a: "Yes. Beet greens grow in any pot 8 inches or deeper by a bright window or under a lamp, and are ready to cut in about a month. Roots form only where the plant gets several hours of direct sun or a long lamp day, so treat them as a bonus unless your window faces south or west."
+  - q: "How deep a pot do beets need indoors?"
+    a: "At least 8 inches, and 10 inches is better for roots. Colorado State University Extension lists beets at 8 inches deep for containers, and the kit's container note for Chioggia is 10 inches. Any container with a drainage hole works, and a wide window box holds more plants per window than a deep round pot."
+  - q: "Why do several seedlings come up from one beet seed?"
+    a: "Because a beet seed is really a dried fruit holding several seeds. University of Maryland Extension calls it a seed ball with several embryos and says to thin the clump when the seedlings are about 2 inches tall. Snip the extras at soil level with scissors rather than pulling them, and eat the thinnings."
+  - q: "How long do beets take to grow indoors?"
+    a: "Seeds sprout in about 6 to 10 days in a room at 60 to 70 degrees F, and greens are ready to cut at 21 to 40 days. Chioggia reaches full size in 50 to 60 days outdoors; indoors, roots only reach a useful size with strong light, so allow roughly 70 to 90 days."
+  - q: "How do you harvest beet greens without killing the plant?"
+    a: "Take the outer leaves and leave the center. Iowa State University Extension says up to a third of the foliage can be cut without harming the root, snipped once the leaves are 6 to 8 inches long. For baby leaves, cut at 4 to 6 inches and the plants regrow once or twice."
+  - q: "Can the whole vegetable kit grow indoors like the beets?"
+    a: "No. Beet, kale, spinach, carrot and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and needs a balcony, an approved roof or a community plot to finish them."
+---
+
+This guide is for the apartment with no balcony: one or two windows, a radiator, and no outdoor space you are allowed to use. The constraint is light, and a root crop feels it more than a leaf crop. Beets fit anyway, because every beet is a leaf crop first and a root crop second.
+
+Chioggia, the beet in the Happy Seeds kit, is the worked example: a cool-season variety with pink and white rings inside, 50 to 60 days to a mature root outdoors. The plan is a pot 8 to 10 inches deep, a bright window or a lamp, one careful round of thinning, and scissors for the greens.
+
+## Can you grow beets indoors from seed?
+
+Yes, beets grow indoors from seed, and the greens are the dependable part of the harvest. University of Maryland Extension's guide to [growing beets in a home garden](https://extension.umd.edu/resource/growing-beets-home-garden) says beets tolerate partial shade and grow well with 4 to 6 hours of direct light a day. A south or west window clears that bar for most of the year.
+
+Roots are the part that depends on your light. A plant with a couple of hours of sun makes leaves and a thin root. One in a full south window, or under a lamp, can make a root the size of a golf ball. The series post on [five vegetables for a windowsill](/blog/windowsill-vegetables-from-seed/) lists beet greens for the same reason.
+
+## What pot do beets need indoors?
+
+Beets need a container 8 to 10 inches deep with a drainage hole, filled with ordinary potting mix rather than garden soil. Colorado State University Extension's guide to [vegetable gardening in containers](https://extension.colostate.edu/resource/vegetable-gardening-in-containers) lists beets at 8 inches deep, thinned to 3 inches apart. The kit's container note for Chioggia is 10 inches deep, and the extra depth helps the root if your light is good.
+
+| Goal | Container | Depth | Final spacing | First harvest |
+| --- | --- | --- | --- | --- |
+| Greens only, cut and come again | Window box or wide tray | 8 inches | 2 inches | 21 to 40 days |
+| Greens plus small roots | Window box or wide pot | 8 to 10 inches | 3 inches | Greens at a month, roots at 70 to 90 days |
+
+A window box 24 inches long and 10 inches deep holds about eight plants at 3 inches apart. Put a saucer under it, and a tray under that if you rent. The series post on [where to start seeds in a small apartment](/blog/starting-seeds-in-a-small-apartment/) has the shelf-and-tray layout.
+
+## How do you sow beet seeds indoors?
+
+Sow beet seeds a half inch deep, about an inch apart, in damp potting mix, in a room at 60 to 70 degrees F. Illinois Extension's [beet page](https://extension.illinois.edu/gardening/beet) gives that depth and spacing. Oregon State University's [soil temperature table](https://extension.oregonstate.edu/catalog/soil-temperature-conditions-vegetable-seed-germination) puts emergence at about 10 days near 60 degrees F and 6 days near 70 degrees F.
+
+1. Soak the seeds in water for 6 to 12 hours; Maryland Extension's [indoor greens guide](https://extension.umd.edu/resource/growing-microgreens-and-baby-greens-indoors) says it speeds beet germination.
+2. Fill the box to an inch below the rim with potting mix and water until evenly damp.
+3. Press seeds in an inch apart and cover with a half inch of mix.
+4. Keep the surface damp and the box off the radiator; the series post on [radiators and indoor seedlings](/blog/radiator-heat-and-indoor-seedlings/) explains why.
+5. Move the box into your brightest light the day the first loops of stem appear.
+
+The general rules for seed depth are in [how deep to plant seeds](/blog/how-deep-to-plant-seeds/).
+
+## Why does one beet seed come up as a clump, and how do you thin it?
+
+One beet seed comes up as a clump because it is a dried fruit holding several seeds, and you thin the clump to one plant with scissors. Maryland Extension calls it a seed ball with several embryos and says to thin when the seedlings are about 2 inches tall. Illinois Extension says thinning is almost always necessary unless the seed was singulated, so plan on it with ordinary beet seed.
+
+Cut the extra seedlings at soil level instead of pulling them, because the tangled roots come up together. Leave the strongest seedling every 2 inches for greens or every 3 inches for roots. Illinois Extension notes that thinnings taken at 3 inches tall can be cooked like spinach.
+
+## How much light do indoor beets need?
+
+Indoor beets need a south or west window with several hours of direct sun, or a lamp running about 16 hours a day above the leaves. Maryland Extension's indoor greens guide gives 16 hours of total light for baby greens, with the lamp 6 to 12 inches above the foliage.
+
+In winter, an east or north window tends to grow thin, pale greens and little or no root. The series posts on [which window direction is best](/blog/best-window-direction-for-growing-vegetables/) and [grow lights for apartment seedlings](/blog/grow-lights-for-apartment-seedlings/) cover judging your exposure and a basic lamp. Stretched seedlings are a light problem; the fix is in [leggy seedlings indoors](/blog/leggy-seedlings-indoors/).
+
+## When do you harvest beet greens, and when do you get a root?
+
+Cut beet greens from about a month after sowing, and pull roots at 1 to 2 inches across; indoors, expect that to take roughly 70 to 90 days. Maryland Extension's indoor greens guide puts baby greens at 4 to 6 inches tall and 21 to 40 days, regrowing once or twice after a cut. Iowa State University Extension's [beet guide](https://yardandgarden.extension.iastate.edu/how-to/growing-beets-home-garden) says up to a third of the foliage can be taken without harming the root, snipped at 6 to 8 inches long.
+
+| Stage | Size | Indoor timing | How to take it |
+| --- | --- | --- | --- |
+| Thinnings | 2 to 3 inches tall | Week 2 to 3 | Cut at soil level, eat whole |
+| Baby greens | 4 to 6 inches | Day 21 to 40 | Cut outer leaves, leave the center |
+| Mature greens | 6 to 8 inches | Day 40 on | Up to a third of the leaves at a time |
+| Roots | 1 to 2 inches across | Roughly day 70 to 90, strong light only | Pull the whole plant, greens attached |
+
+Take outer leaves and leave the center, because the remaining leaves feed the root. Illinois Extension says roots past 3 inches turn tough, so pull an indoor beet small. If the root never swells, the plant was short on light, and you still got two months of greens.
+
+## How do you water and feed indoor beets?
+
+Water when the top inch of mix is dry, and feed a half-strength liquid vegetable fertilizer every two to three weeks after the first month. Empty the saucer after watering. Keep the room on the cool side of normal. Illinois Extension says beet seedlings establish most easily in cool, moist conditions, and Colorado State Extension groups beets with the cool-season crops.
+
+## What if you get outdoor space later?
+
+If you later get outdoor space, sow Chioggia 2 to 4 weeks before the last spring frost, and again 8 to 10 weeks before the first fall frost. Confirm those dates with your county extension office; the [state planting calendars](/planting/) give the frost window. Check your [lease and building rules](/blog/balcony-garden-lease-and-building-rules/) and the balcony's [weight limit](/blog/balcony-weight-limits-for-containers/) before setting out a large wet container.
+
+The hand-built post on [vegetables for a balcony](/blog/best-vegetables-to-grow-on-a-balcony/) covers sun hours and pot sizes.
+
+## One packet for the window, and what the other nine need
+
+The Chioggia beet packet in the [Happy Seeds Veggie Garden Seed Kit](/) is one of five cool-season packets. Kale, spinach, carrot and turnip are the others, and all five grow in a sunny window or a balcony planter.
+
+The warm-season five, tomato, cucumber, pepper, eggplant and melon, need a big container and real sun. A no-balcony grower starts them indoors and finishes them on a balcony, an approved roof or a community plot.
+
+The box holds the ten seed packets, the 24-page grow guide and the keepsake box itself; the window box, potting mix and lamp come from you.
+
+Happy Seeds is the complete first vegetable garden in one box: ten varieties, 1,000+ lab-tested non-GMO seeds, germination rate printed on every packet, a 24-page grow guide, $24.99.
+
+Start the beets in your deepest box and your brightest window, and you will be cutting greens in a month. The series anchor on [growing vegetables from seed in an apartment with no balcony](/blog/apartment-vegetable-garden-from-seed/) has the plan for the other four packets. The post on [growing spinach indoors](/blog/grow-spinach-indoors-from-seed/) is the natural next box.
+
+
+---
+
+---
+title: "Can You Grow Carrots in a Pot Indoors? Depth, Light and Time"
+slug: "grow-carrots-in-a-container-indoors"
+description: "How to grow carrots in a pot indoors in a city apartment: the 12-inch container, a south window or lamp, sowing, thinning and how long Danvers 126 really takes."
+date: 2026-11-30
+updated: 2026-11-30
+eyebrow: "City apartment growing"
+read: 7
+answer: "Yes, carrots grow in a pot indoors, in a container at least 12 inches deep by a south window or under a lamp 14 to 16 hours a day. Expect a modest crop of Danvers 126 in roughly 10 to 12 weeks or more, slower than its 65 to 75 days outdoors."
+image: "media/2026-10/statics/carrot.jpg"
+image_alt: "Claymation scene: a terracotta pot of dark soil with a single carrot sprouting feathery green tops sits on a wooden table beside a smiling red tomato character on a stool, a yellow Happy Seeds Veggie Garden box behind it and a pink card with a carrot on it in front"
+image_caption: "One carrot in a pot: the kit's Danvers 126 packet grows indoors if the container is deep enough and the window is bright enough."
+subtitle: "Carrots are the slowest and fussiest of the five window crops, and the one most apartment growers get wrong by using a pot that is too shallow."
+kit_heading: "The carrot packet indoors, and what the other nine need"
+about: "growing carrots in a container indoors in a city apartment with no balcony: pot depth, light, sowing, germination time, thinning, watering, harvest and why indoor carrots take longer"
+faq:
+  - q: "How deep does a pot need to be for carrots indoors?"
+    a: "At least 12 inches for a standard carrot like Danvers 126, which Illinois Extension puts at up to 7 inches long. Maryland Extension's rule is a soil depth of 150 percent of the carrot's length, so a shorter type gets by in 6 to 8 inches. Shallower soil gives stubby carrots, not dead ones."
+  - q: "How long do carrots take to grow indoors?"
+    a: "Longer than outdoors. Danvers 126 is listed at 65 to 75 days, and an indoor pot adds weeks because window light is weaker, so plan on 10 to 12 weeks or more. Pull one carrot to check size before harvesting the rest, and give a dim window longer."
+  - q: "Why are my carrot seeds not sprouting indoors?"
+    a: "They dried out or the mix is cold. Illinois Extension says carrots can take up to three weeks to germinate, and the surface must stay damp the whole time. At 68 degrees F, Saskatchewan's guide puts sprouting near a week; at 50 degrees F it can take 17 days or more."
+  - q: "Do carrots need a grow light indoors?"
+    a: "In most apartments, yes, at least in winter. Carrots want full sun, and an indoor pot gets a fraction of that even in a south window. A basic LED lamp a few inches above the tops, on a timer for 14 to 16 hours a day, gives a root crop the light a window cannot."
+  - q: "Can you grow carrots indoors from seed in winter?"
+    a: "Yes, as long as the room stays well above 50 degrees F and the pot gets a lamp. Winter light through a window is weak for a root crop, so pair the brightest window with a lamp on a timer. Germination is slower in a cold room, so give it three weeks."
+  - q: "Can the whole vegetable kit grow indoors like the carrots?"
+    a: "No. Carrot, kale, spinach, beet and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and finishes them on a balcony, an approved roof or a community plot."
+---
+
+This guide is for the apartment with no balcony: a bright window, a radiator somewhere near it, and a floor you are willing to give up a square foot of. The constraint is depth as much as light, because a carrot is a root, and a root stops where the pot does.
+
+Danvers 126, the carrot in the Happy Seeds kit, is the worked example. Illinois Extension describes the Danvers type as thick and conical, up to 7 inches long, which sets the pot depth for everything below.
+
+## Can you grow carrots in a pot indoors?
+
+Yes, carrots grow in a pot indoors, in a container at least 12 inches deep, in the brightest window you have, with a lamp in winter. The University of Saskatchewan's [carrot guide](https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/food-plant-pages/vegetables/carrots.php) calls indoor carrots possible but not very practical without supplemental lighting. That is the honest frame: it works, it is slow, and the crop is modest.
+
+The series post on [five vegetables for a windowsill](/blog/windowsill-vegetables-from-seed/) ranks carrots last for a reason. Kale and spinach give baby leaves in about a month; carrots give roots after ten weeks or more.
+
+## How deep does a carrot pot need to be?
+
+A carrot pot needs to be at least 12 inches deep for Danvers 126, because the root grows straight down and needs loose mix for its whole length. Illinois Extension's guide to [growing carrots](https://extension.illinois.edu/blogs/good-growing/2020-04-20-how-grow-carrots) puts Danvers at up to 7 inches long and says the soil may need loosening 8 or 9 inches deep.
+
+University of Maryland Extension's post on [carrots in containers](https://marylandgrows.umd.edu/2012/03/24/growing-carrots-in-containers/) gives the rule: soil depth of at least 150 percent of the carrot's length. For a 7-inch carrot that is 10.5 inches, and the kit's own container note says 12 inches. Saskatchewan's guide suggests a 5-gallon pail with drainage holes as the ideal container.
+
+| Container | Depth | What you get from Danvers 126 |
+| --- | --- | --- |
+| Window box or tray | 4 to 6 inches | Carrot greens and stubby roots |
+| Standard 8-inch pot | 8 inches | Short, thick roots that stop at the bottom |
+| Tall pot or 5-gallon bucket | 12 inches or more | Full-length straight carrots |
+
+Fill it with loose potting mix, not garden soil. Illinois Extension says rocks, clods and debris cause forked and twisted roots; fresh mix has none of those, so crowding and the pot bottom are the risks left.
+
+## Where does a 12-inch pot go in a small apartment?
+
+A 12-inch pot goes on the floor directly under the window, or on a low plant stand beside it, not on the sill. The sill is too narrow, and a deep pot of wet mix is heavy.
+
+Keep the pot off the radiator cover, because the warm, dry air over it dries the seed surface quickly and carrots are a cool-season crop. The series post on [radiators and indoor seedlings](/blog/radiator-heat-and-indoor-seedlings/) shows how to find the cool, bright spot beside the heat. Put a deep saucer under the pot, and a tray under that if you rent.
+
+## How much light do indoor carrots need?
+
+Indoor carrots need a south or west window with several hours of direct sun, plus a lamp on a timer for 14 to 16 hours a day in winter. Saskatchewan's guide says carrots want full to partial sun and are not suited to shade. Vermont Extension's guide to [growing greens in winter](https://www.uvm.edu/extension/news/growing-greens-winter) puts the pot right in front of a south or west window; the 14-to-16-hour lamp figure is Iowa State and Minnesota Extension's seedling advice.
+
+University of Minnesota Extension's guide to [growing carrots](https://extension.umn.edu/vegetables/growing-carrots-and-parsnips) says green tops with little root usually mean crowding; weak light gives the same result. The series posts on [which window direction is best](/blog/best-window-direction-for-growing-vegetables/) and [grow lights for apartment seedlings](/blog/grow-lights-for-apartment-seedlings/) cover judging your window and a basic lamp setup.
+
+## How do you sow carrot seeds in a pot?
+
+Sow carrot seeds a quarter inch deep, about an inch apart across the whole surface, and keep that surface consistently moist until they sprout. Illinois Extension gives a quarter to a half inch, and Maryland's post says carrots do not need rows in a container. Sow them straight into the final pot, because Minnesota Extension says transplanting damages the taproot.
+
+1. Fill the pot to an inch below the rim with potting mix and water until it drains from the bottom.
+2. Scatter seeds about an inch apart, press them into the surface and cover with a quarter inch of mix.
+3. Check the surface every day and mist or gently water when it starts to dry; Saskatchewan's guide says seed that dries out sprouts poorly.
+4. Keep the pot in the brightest spot you have, at ordinary room temperature, 65 to 70 degrees F.
+5. When tops are about 2 inches tall, thin to 2 inches apart by snipping, not pulling, and eat the thinnings.
+
+Germination is slow and uneven, so do not give up early. Illinois Extension says carrots often take up to three weeks to sprout. Saskatchewan's guide puts it near 7 days at 68 degrees F and up to 17 days at 50 degrees F, so a cold floor runs slow. If nothing shows by week four, the series post on [why seeds do not germinate](/blog/why-are-my-seeds-not-germinating/) covers the usual causes.
+
+## How do you water and feed indoor carrots?
+
+Water when the top inch of mix is dry and feed lightly or not at all. Maryland Extension's rule for container carrots is moist but not soggy, and Minnesota Extension says drought makes roots bitter, tough and misshapen. The hand-built post on [vegetables for a balcony](/blog/best-vegetables-to-grow-on-a-balcony/) covers watering pots in general.
+
+Minnesota Extension says excess nitrogen favors leaves over roots, so skip high-nitrogen feeds. A half-strength liquid vegetable feed about once a month is the usual container practice.
+
+| Week | What to expect | What to do |
+| --- | --- | --- |
+| 1 to 3 | Nothing, then thin green threads | Keep the surface damp daily |
+| 3 to 5 | Ferny tops 2 inches tall | Thin to 2 inches apart with scissors |
+| 5 to 9 | Tops thicken, orange shoulders may show | Cover any exposed shoulders with mix |
+| 10 to 12 | Roots at least a half inch across | Pull one to check, then harvest as needed |
+
+## When do you harvest carrots grown indoors?
+
+Harvest indoor carrots when a test root is at least a half inch across at the shoulder, often 10 to 12 weeks after sowing and longer in a dim window. Illinois Extension gives that half-inch figure. Danvers 126 is listed at 65 to 75 days in a garden, and a window pot runs slower, so treat the packet's number as the earliest you should check.
+
+Water the pot the day before, loosen the mix around one carrot and pull it straight up; Illinois Extension says the tops often break otherwise. If it is small, leave the rest another two weeks. Minnesota Extension says carrots can be harvested at any usable size, and Illinois warns that heavy watering near harvest can crack the roots.
+
+## What goes wrong with carrots in a pot?
+
+The common indoor carrot problems are seed that dried out before sprouting, a pot too shallow for the variety, crowding, and too little light. The first shows as an empty pot at week four; the others show as a forest of tops over stubby, twisted roots. Saskatchewan's guide blames crooked carrots on compacted soil and seedlings that were never thinned.
+
+A second pot sown two or three weeks after the first, the interval Minnesota Extension suggests, keeps carrots coming. If you later get a balcony, check your [lease and building rules](/blog/balcony-garden-lease-and-building-rules/) and the weight limit, then direct sow Danvers 126 two to three weeks before the last spring frost. Confirm that date with your county extension office; the [state planting calendars](/planting/) give the frost window.
+
+## The carrot packet indoors, and what the other nine need
+
+The Danvers 126 carrot packet in the [Happy Seeds Veggie Garden Seed Kit](/) is one of five cool-season packets. Kale, spinach, beet and turnip are the others, and all five grow in a sunny window or a balcony planter.
+
+The warm-season five, tomato, cucumber, pepper, eggplant and melon, need a big container and real sun. A no-balcony grower starts them indoors on the schedule in [when to start seeds indoors](/blog/when-to-start-seeds-indoors/) and finishes them on a balcony, an approved roof or a community plot.
+
+The box holds the ten seed packets, the 24-page grow guide and the keepsake box itself; the deep pot, potting mix and lamp come from you. Happy Seeds is the complete first vegetable garden in one box: ten varieties, 1,000+ lab-tested non-GMO seeds, germination rate printed on every packet, a 24-page grow guide, $24.99.
+
+Start the carrots in the deepest pot that fits under your brightest window, and sow kale and spinach beside them so you have something to eat while you wait. The series anchor on [growing vegetables from seed in an apartment with no balcony](/blog/apartment-vegetable-garden-from-seed/) has the plan for the rest of the window.
+
+
+---
+
+---
+title: "How to Grow Carrots From Seed: Germination, Thinning, Harvest"
+slug: "how-to-grow-carrots-from-seed"
+description: "Grow carrots from seed: sow a quarter inch deep 2 to 3 weeks before last frost, keep the row damp three weeks, thin to 2 to 3 inches, harvest in 65 to 75 days."
+date: 2026-11-30
+updated: 2026-11-30
+eyebrow: "Growing from seed"
+read: 7
+answer: "Sow carrot seed a quarter inch deep in loose, stone-free soil 2 to 3 weeks before your last frost, then keep the row damp until it sprouts. Germination takes 2 to 3 weeks; after that, thin seedlings to 2 to 3 inches apart and harvest in about 65 to 75 days."
+image: "media/2026-11/statics/farmer-carrot.jpg"
+image_alt: "Claymation scene: a smiling farmer in a straw hat, red bandana and blue overalls kneels in dark soil and pulls up a giant orange carrot by its feathery green tops, with a hummingbird perched on his hat and a row of carrots behind him under a blue sky"
+image_caption: "A carrot is a root, so everything about growing one from seed comes back to loose soil and a damp seed bed."
+subtitle: "Why carrot seed is slow to start, how to keep the row from drying out, when and how far to thin, and what forked, cracked or green-topped roots mean."
+kit_heading: "The carrot packet and the other nine"
+about: "how to grow carrots from seed in a home garden: when to sow in spring and fall, sowing depth, slow germination, keeping the seed bed moist, thinning, watering, harvest and common root problems"
+faq:
+  - q: "How long do carrot seeds take to germinate?"
+    a: "Two to three weeks is normal. Utah State University Extension says carrot seed germinates best at 55 to 65 degrees F and takes 14 to 21 days to emerge, with hot soil slowing it further. The seed bed has to stay damp the whole time, which is the step most first sowings miss."
+  - q: "When should you plant carrot seeds?"
+    a: "In spring, 2 to 3 weeks before your last frost, once the soil has warmed to about 40 to 45 degrees F. For a fall crop, sow 10 to 12 weeks before the first fall frost, the window University of Maryland Extension gives. Confirm both frost dates with your county extension office before you sow."
+  - q: "How deep do you plant carrot seeds?"
+    a: "About a quarter inch, and never more than a half inch. The seed is tiny and the seedling has little stored energy, so a deep covering stops it before it reaches light. In heavy soil, cover the seed with sand, vermiculite or screened compost instead of garden soil so it does not crust."
+  - q: "Why do you have to thin carrots?"
+    a: "Because a crowded row grows green tops and thin roots, and carrot seed is sown thickly since not every seed sprouts. Once the largest seedlings are 3 to 4 inches tall, remove extras until plants stand 2 to 3 inches apart. Snip them at the soil line instead of pulling, which disturbs the neighbors."
+  - q: "Why are my carrots forked or twisted?"
+    a: "Something stopped the root tip on its way down: a stone, a clod, compacted soil or fresh manure. Both Minnesota and Utah State extension name rocky, heavy or compacted soil as the usual cause, and drought followed by wet weather can split roots. Loosen the bed deeper than the carrot will grow and skip fresh manure."
+  - q: "Can you leave carrots in the ground over winter?"
+    a: "In many areas, yes. University of Maryland Extension says fall-planted carrots can be dug through winter if you mulch the bed with straw or shredded leaves before the ground freezes. The roots tolerate more cold than the tops, so harvest as you need them and pull the rest before spring regrowth."
+---
+
+Carrots are one of the easiest vegetables to grow and one of the hardest to start, and the gap between those two facts is the first three weeks. The seed is tiny, slow to sprout and quick to die if the surface dries out. Get a row through that stretch and the rest is thinning, water and patience.
+
+This guide covers a garden bed, raised bed or deep outdoor container, from sowing to storage, using Danvers 126 from the Happy Seeds kit as the worked example. Every date below depends on your frost dates, so confirm them with your county extension office or the [planting pages](/planting/) before you sow.
+
+## When do you plant carrot seeds?
+
+Sow carrots 2 to 3 weeks before your last spring frost, and again 10 to 12 weeks before your first fall frost. Utah State University Extension's guide to [carrots in the garden](https://extension.usu.edu/yardandgarden/research/carrots-in-the-garden) gives the spring window and says seed can go in once the soil reaches 40 degrees F. University of Maryland Extension's page on [growing carrots in a home garden](https://extension.umd.edu/resource/growing-carrots-home-garden) gives the fall window and a soil temperature of at least 45 degrees F.
+
+Carrots are a cool-season crop. Utah State says the roots grow best when air temperatures stay under 75 degrees F and that a light frost does not seriously hurt the plants. A midsummer sowing in a hot region tends to germinate poorly and taste bitter, so the fall crop is sown late enough to size up in cooler weather.
+
+| Sowing | When | Why it works |
+| --- | --- | --- |
+| Spring | 2 to 3 weeks before the last frost | Cool soil, steady moisture, roots mature before summer heat |
+| Succession | Every 3 to 4 weeks until early summer | Keeps young roots coming instead of one big harvest |
+| Fall | 10 to 12 weeks before the first fall frost | Roots size up as nights cool and can stay in the ground |
+
+The kit's Danvers 126 guidance gives the same windows. Direct sow 2 to 3 weeks before the last frost, and again 10 to 12 weeks before the first fall frost. Carrots are sown where they will grow, because moving a seedling bends the root; the post on [when to start seeds indoors](/blog/when-to-start-seeds-indoors/) covers which kit crops are direct-sown like this.
+
+## How do you prepare soil for carrots?
+
+Carrots need loose, deep, stone-free soil, because the root stops or splits wherever it meets something hard. University of Minnesota Extension's page on [growing carrots and parsnips](https://extension.umn.edu/vegetables/growing-carrots-and-parsnips) says sandy loam is best and that heavy clay works only if it is well drained and not compacted. Loosen the bed at least as deep as the carrot will grow, which is about 7 inches for a Danvers type, plus a few inches of margin.
+
+Rake out stones, break up clods and level the surface finely. Use compost or well-rotted manure, never fresh manure. UMass Extension's [carrot growing tips](https://www.umass.edu/agriculture-food-environment/home-lawn-garden/fact-sheets/carrots-growing-tips) warn that poorly composted organic matter makes roots rough and branched.
+
+A raised bed is the easy answer on heavy ground. A container works too if it is 12 inches deep, the depth the kit lists for Danvers 126.
+
+## How deep and how thick do you sow carrot seed?
+
+Sow carrot seed a quarter inch deep, 2 to 4 seeds per inch, in rows 12 to 18 inches apart. Utah State gives the quarter-inch depth and suggests laying the seed on the surface and covering it with compost or fine sand. UMass explains the thick sowing: only about half the seed in a row comes up, so you plant extra and thin later.
+
+Depth is where most failed rows go wrong. A carrot seed is barely bigger than a grain of sand, and the width rule in the post on [how deep to plant seeds](/blog/how-deep-to-plant-seeds/) puts it near the surface. Press the covering down lightly, then water with a fine spray that will not wash the row away.
+
+Mixing a pinch of radish seed into the row is an old trick both Minnesota and Utah State mention. The radishes come up in days, mark the row and break the soil crust for the slower carrots. Pull them as the carrots emerge.
+
+## Why are carrot seeds so slow to germinate?
+
+Carrot seeds are slow because they are small, sprout slowly in cold soil and die if the top quarter inch of soil dries out. Utah State says seed germinates best at 55 to 65 degrees F and takes 14 to 21 days to emerge. Soil over 80 degrees F reduces germination, and Minnesota allows as long as three weeks.
+
+For those three weeks the surface has to stay damp, not wet. In dry weather that means a light sprinkle every day, which UMD recommends until the plants are established. In cool weather some gardeners lay a board, burlap or clear plastic over the row to hold moisture, then lift it the day the first seedlings show.
+
+Crusting is the other killer. Utah State notes that a crusted surface blocks emergence, and Minnesota suggests a light spray of water to soften it. If a damp, warm row shows nothing after four weeks, resow and check the other causes in the post on [why seeds are not germinating](/blog/why-are-my-seeds-not-germinating/).
+
+## When and how do you thin carrots?
+
+Thin carrots when the largest seedlings are 3 to 4 inches tall, leaving one plant every 2 to 3 inches. Minnesota's guide gives that height and a 2-to-4-inch final spacing, and Utah State thins at the 3-to-4-true-leaf stage to 3 inches. Wider spacing gives bigger roots, so leave more room for a large type like Danvers.
+
+Snip the extras at the soil line with scissors rather than pulling them, which is what UMD recommends. Pulling loosens the neighbors and can bend their roots. Weed the row at the same time, while the weeds are small.
+
+A row you never thin still grows, but it grows tops. Minnesota puts it plainly: crowded carrots give healthy green leaves and little root.
+
+## How do you water and care for carrots?
+
+Carrots need about an inch of water a week, applied evenly, with mulch to keep the soil cool and damp. Minnesota says to irrigate whenever a week passes without an inch of rain, deeply once a week on heavy soil and twice on sandy soil. A 3-to-4-inch mulch of straw holds that moisture once the seedlings are up.
+
+Even watering matters more than the amount. Utah State says wet-and-dry swings cause cracked roots and that overwatering produces hairy, forked roots. Ease up in the last few weeks before harvest, because UMD notes that excess moisture then can split a mature carrot.
+
+Go easy on nitrogen, because Minnesota warns that too much grows leaves at the expense of roots. If the tops of the roots push out of the ground, hill a little soil over them so the shoulders do not turn green.
+
+## When are carrots ready to harvest?
+
+Danvers 126 is ready about 65 to 75 days from sowing, which is the range UMD gives for carrots in general. UMD says to pull fresh-eating carrots before they exceed an inch across, though a thick Danvers type can be left to size up for storage. Utah State's broader range is 70 to 100 days, and a cool fall crop sits at the slow end.
+
+Pull one to check before harvesting the row. Water the bed the day before, as Minnesota suggests, and loosen the soil beside the row with a fork so the roots come up whole. Take the biggest first and let the rest keep growing.
+
+| What you see | What it means | Fix next time |
+| --- | --- | --- |
+| Forked or twisted roots | Stone, clod, compaction or fresh manure stopped the tip | Dig deeper, screen the soil, use finished compost |
+| Split roots | Drought followed by heavy water | Mulch and water on a schedule |
+| Green shoulders | Root tops exposed to light | Hill soil over the crowns as they swell |
+| Hairy roots | Overwatering or excess nitrogen | Water less often and skip fertilizer |
+| Big tops, thin roots | Never thinned, or too much nitrogen | Thin to 2 to 3 inches |
+| Tunnels in the root | Carrot fly maggots | Cover the young row with fabric row cover |
+
+Fall carrots can stay in the ground. UMD says a fall planting can be dug through winter if the bed is mulched with straw or shredded leaves before it freezes. Topped and unwashed, carrots keep 4 to 5 months near 32 degrees F at high humidity, UMD says.
+
+## The carrot packet and the other nine
+
+Carrot is one of the five cool-season packets in the Happy Seeds kit, alongside kale, spinach, beet and turnip. All five are direct-sown in overlapping early-spring and late-summer windows, while the warm-season five are planted out after the last frost. The post on [fall vegetables to plant in late summer](/blog/fall-vegetables-to-plant-in-late-summer/) shows how the cool five fit a second sowing.
+
+Happy Seeds is the complete first vegetable garden in one box: ten varieties, 1,000+ lab-tested non-GMO seeds, germination rate printed on every packet, a 24-page grow guide, $24.99. The germination rate on the carrot packet tells you how thickly to sow. Every other product fact is on the [brand facts page](/facts.html).
+
+
+---
+
+---
+title: "How to Grow Tomatoes From Seed: Sowing to the First Ripe Fruit"
+slug: "how-to-grow-tomatoes-from-seed"
+description: "How to grow tomatoes from seed in a home garden: when to sow indoors, warm germination, light, potting up, hardening off, planting deep, staking and harvest."
+date: 2026-11-30
+updated: 2026-11-30
+eyebrow: "Growing guide"
+read: 7
+answer: "Sow tomato seeds indoors 6 to 8 weeks before your last frost, in warm mix at 65 to 85 degrees F, and give the seedlings strong light. Harden them off, plant them deep 1 to 2 weeks after the frost, stake or cage them, water evenly, and pick the first ripe fruit roughly 75 to 80 days after transplanting."
+image: "media/2026-11/statics/farmer-tomato-flower-v3.jpg"
+image_alt: "Claymation scene: a tiny farmer in a straw hat and blue overalls looks up at a tall tomato plant tied to a wooden stake, with two yellow tomato flowers and buds overhead, in a terracotta planter of dark soil with a small blue watering can"
+image_caption: "The first yellow flowers on a staked tomato. Every one of them can become a fruit if the plant is watered evenly."
+subtitle: "Tomatoes are one of the slowest seeds in the box to reach a harvest, and the one most gardeners most want. Here is the whole route."
+kit_heading: "The tomato packet in the kit"
+about: "growing tomatoes from seed in a home garden: when to sow indoors, germination temperature, seedling light, potting up, hardening off, transplant depth and spacing, staking and caging, pruning suckers, watering, mulch, blossom end rot and harvest timing, with Floradade as the worked example"
+faq:
+  - q: "How long does it take to grow tomatoes from seed?"
+    a: "About four to five months from sowing to the first ripe fruit. Seeds take roughly one to two weeks to come up in warm mix, the seedlings spend 6 to 8 weeks indoors, and a variety like Floradade ripens 75 to 80 days after transplanting. Cool weather at either end stretches every stage."
+  - q: "When should I start tomato seeds indoors?"
+    a: "Six to eight weeks before your average last spring frost, so the plants go outside 1 to 2 weeks after it. Confirm the date with your county extension office or the state planting pages on this site. Starting earlier rarely helps, because a tomato held indoors too long gets leggy and root-bound."
+  - q: "Do tomato seeds need light to germinate?"
+    a: "No, they need warmth and moisture, not light. Cover the seeds with about a quarter inch of mix and keep it at 65 to 85 degrees F; light matters the moment the sprouts appear. Move the tray into strong light within a day of emergence or the stems stretch and flop."
+  - q: "Why plant tomatoes deep?"
+    a: "Because a tomato stem grows roots wherever it is buried. The University of Maryland Extension advises setting transplants so only two or three sets of true leaves show above the soil, and laying leggy plants sideways in a trench. The buried stem becomes extra root, and the plant anchors and feeds itself better."
+  - q: "Should I remove tomato suckers?"
+    a: "Only on staked plants of a climbing, indeterminate variety: prune those to one to three main stems and pinch the other suckers weekly while small. Bush or determinate varieties, which Floradade is generally listed as, carry fruit on their side shoots, so prune them once lightly or not at all. Caged plants need no pruning."
+  - q: "What causes black bottoms on tomatoes?"
+    a: "Blossom end rot, a calcium shortage in the developing fruit that is usually triggered by swings in soil moisture rather than a lack of calcium in the soil. Purdue Extension says sprays do not fix it; even watering and mulch do. Affected fruit will not recover, but the next fruit can."
+---
+
+Tomatoes are the crop that makes a first garden feel like a garden, and the one that punishes a late or careless start. The whole route from seed to a ripe fruit takes four to five months, but only a few steps in it decide the outcome. This guide covers each one for a garden bed or raised bed, with Floradade, the tomato in the Happy Seeds kit, as the worked example.
+
+## When do you start tomato seeds?
+
+Start tomato seeds indoors 6 to 8 weeks before your average last spring frost. That is the window Happy Seeds gives for Floradade, and it matches the [NC State Extension guide](https://content.ces.ncsu.edu/growing-tomatoes-in-the-home-garden), which says six to ten weeks before the last frost. Find your date on the [state planting pages](/planting/) and confirm it with your county extension office.
+
+The reason not to start earlier is the plant, not the calendar. A tomato held indoors for twelve weeks is tall, pale and root-bound, and a stockier six-week plant soon overtakes it outside. In most of the Northeast and Midwest, sowing falls in March; in the Deep South it falls in January or February.
+
+Tomatoes are started indoors because they need warm soil and a long season, which is why [when to start seeds indoors](/blog/when-to-start-seeds-indoors/) lists them first.
+
+## How do you germinate tomato seeds?
+
+Tomato seeds germinate in warm, moist mix, ideally at 65 to 85 degrees F, and need no light until they sprout. The University of California Master Gardener program's [germination chart](https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing) puts emergence at about 6 to 8 days near the top of that range. At 59 degrees F it is about two weeks.
+
+At 50 degrees F the same seed takes over 40 days, which is why a cold windowsill in March looks like a bad packet.
+
+| Mix temperature | Days for tomato seeds to emerge (UC chart) |
+| --- | --- |
+| 50 degrees F | about 43 |
+| 59 degrees F | about 14 |
+| 68 degrees F | about 8 |
+| 77 to 86 degrees F | about 6 |
+
+Sow two seeds per cell or small pot, about a quarter inch deep, in a seed-starting mix rather than garden soil. Keep the mix damp and the tray somewhere warm, such as a seedling heat mat or a shelf near a warm appliance, and check it daily. Once the first sprout shows, move the tray into light the same day.
+
+A packet with the germination rate printed on it tells you what to expect from those two seeds; [what germination rate means](/blog/what-germination-rate-means/) explains the number.
+
+## How do you keep tomato seedlings stocky?
+
+Tomato seedlings stay stocky with strong light, cool nights and a bigger pot once the roots fill the cell. Light is the usual failure: a window gives far less than the sun outside, so seedlings reach for it and fall over. A south window helps, and an inexpensive lamp a few inches above the leaves helps more; [leggy seedlings indoors](/blog/leggy-seedlings-indoors/) covers the fix in detail.
+
+Thin to one seedling per cell by snipping the weaker one at the soil line. When the plant has two or three sets of true leaves, move it to a 3- or 4-inch pot and bury the stem up to the lowest leaves. That buried stem grows roots, and it is the first of two chances to plant a tomato deep.
+
+Let the surface dry slightly between waterings, and run a fan on low or brush a hand over the tops each day to thicken the stems. Feed lightly with a diluted liquid fertilizer only after the true leaves appear.
+
+## How do you move tomato seedlings outside?
+
+Harden the seedlings off over a week or two, then plant them 1 to 2 weeks after the last frost, once the soil has warmed. The [University of Maryland Extension](https://www.extension.umd.edu/resource/growing-tomatoes-home-garden) says to transplant after all danger of frost is past and when the soil has warmed. It warns against setting the root ball into cold soil.
+
+Frost injures the top growth and cold soil slows the roots.
+
+Hardening off means a few hours of shade outside the first day, a little more sun each day, and nights indoors until the end. The [start indoors, finish on the balcony](/blog/start-indoors-move-to-balcony/) article gives a day-by-day schedule that works the same for a garden bed. Skip it and a day of full sun can scald the leaves white.
+
+Plant deep. Maryland Extension's advice is to bury the main stem so only two or three sets of true leaves are exposed. A leggy plant can lie sideways in a shallow trench, so roots form along the buried stem.
+
+NC State spaces plants 1 1/2 to 2 feet apart in the row with 3 to 4 feet between rows, and says to stake or cage shortly after planting.
+
+## How do you support and prune a tomato plant?
+
+Stake or cage every tomato the week it goes in, and prune only staked plants of the climbing kind. The two methods trade off: NC State says staking gives larger but fewer tomatoes than caging.
+
+A stake is a 6-foot post driven about a foot deep a few inches from the stem. A cage is a wire cylinder about 2 feet across, pinned with stakes so summer storms do not tip it.
+
+| Support | Pruning | Result |
+| --- | --- | --- |
+| Stake, tied loosely with cloth or twine | Climbing types: prune to 1 to 3 main stems, pinch other suckers weekly while small. Bush types: prune once, lightly, or not at all | Larger, earlier fruit; plants can be spaced closer |
+| Wire cage about 2 feet across | None; push suckers back inside the cage | More, smaller fruit; less work |
+| Sprawl on thick mulch | None | Most fruit in contact with the ground; more rot and slugs |
+
+A sucker is the shoot that appears in the angle between the main stem and a leaf. Maryland Extension says to remove them weekly on staked plants, especially the ones at the base, by pinching with your fingers. That advice is for indeterminate varieties, the kind that keep climbing until frost.
+
+Determinate or bush varieties stop at a set height and carry much of their fruit on side shoots, so heavy pruning cuts the crop. NC State says to prune those once, when the suckers are 2 to 4 inches long, or to cage them and leave them alone. Floradade is generally listed as a determinate variety, so on a stake it needs that one light pruning at most.
+
+## How do you water and feed tomatoes?
+
+Water deeply and evenly, about 1 1/2 inches a week once fruit is setting, and mulch to hold the moisture steady. NC State's figure is 1.5 inches a week from rain or irrigation during fruiting, soaking the soil 6 to 8 inches down at roughly weekly intervals. Most of a tomato's feeder roots sit in the top foot of soil, so a thick mulch of straw or composted leaves does double duty against weeds and drying.
+
+Uneven water is what causes blossom end rot, the leathery black patch on the bottom of the fruit. [Purdue Extension](https://www.purdue.edu/hla/sites/yardandgarden/consistent-soil-moisture-helps-prevent-blossom-end-rot/) says the scar is a calcium shortage in the developing fruit, most often tied to extreme swings in soil moisture. No spray controls it, in Purdue's words, except perhaps the irrigation hose.
+
+Watering during dry spells and mulching are the fix, and the next fruits recover even though the scarred ones will not.
+
+Feed modestly. Maryland Extension recommends a starter fertilizer at transplanting and a side-dressing after the first fruits appear. NC State gives 2 to 3 tablespoons of a balanced fertilizer per plant, kept 4 to 6 inches from the stem, repeated every 4 to 6 weeks.
+
+Too much nitrogen early gives a huge leafy plant with few flowers.
+
+## When do you harvest tomatoes grown from seed?
+
+Floradade ripens about 75 to 80 days after transplanting, so a plant set out in mid-May gives its first ripe fruit around the start of August. Pick when the fruit is fully colored and gives slightly to a squeeze, and pick often, because a plant with ripe fruit left on it slows down.
+
+Before the first fall frost, pick every full-sized green tomato and ripen it indoors. Maryland Extension says mature green fruit stored at 50 to 70 degrees F keeps for one to three weeks while it colors. The plants come out at the frost, and the stakes go into storage until the sowing date comes around again in late winter.
+
+## The tomato packet in the kit
+
+Happy Seeds is the complete first vegetable garden in one box: ten varieties, 1,000+ lab-tested non-GMO seeds, germination rate printed on every packet, a 24-page grow guide, $24.99. The tomato packet is Floradade, sown indoors 6 to 8 weeks before the last frost and transplanted 1 to 2 weeks after it. It also grows in a container of 5 gallons or larger, which is the route the [tomatoes on a small balcony](/blog/tomatoes-on-a-small-balcony/) article takes.
+
+The box holds the seeds, the grow guide and the box itself; trays, mix, pots, stakes and any lamp are yours to buy. The frost date comes from your county extension office.
 
 
 ---
