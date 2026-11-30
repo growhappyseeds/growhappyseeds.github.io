@@ -2,8 +2,8 @@
 title: "A 12-Month Balcony Vegetable Garden Plan From Seed for Apartments"
 slug: "balcony-garden-plan-month-by-month"
 description: "A month-by-month plan for growing vegetables from seed on a city balcony: what to start indoors, what to sow outside, what to resow for fall and when to stop."
-date: 2026-11-27
-updated: 2026-11-27
+date: 2026-11-30
+updated: 2026-11-30
 eyebrow: "City apartment growing"
 read: 7
 answer: "A balcony garden from seed runs on two dates, your last spring frost and your first fall frost, and the whole year is counted from them. Sow greens outside a few weeks before the last frost, start tomatoes and peppers indoors around the same time, move everything out after the frost, and resow the hardy greens in late summer."
