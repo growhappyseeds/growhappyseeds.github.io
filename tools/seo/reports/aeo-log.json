@@ -2103,6 +2103,538 @@
     "Spade to Fork": 1,
     "Urban Farmer": 1
    }
+  },
+  {
+   "date": "2026-11-30",
+   "week_of": "2026-11-30",
+   "share_of_voice": 0.0,
+   "search_presence": 0.0,
+   "share_of_voice_n": "0/12",
+   "search_presence_n": "0/12",
+   "previous_run": {
+    "date": "2026-11-23",
+    "share_of_voice_n": "0/12",
+    "search_presence_n": "0/12"
+   },
+   "method": "Search proxy: WebSearch (standard) per prompt, top 10 unique domains recorded in result order. Answer proxy: answered each prompt as a careful shopping assistant from the search results plus general market knowledge; brands listed in the order they would be named. Run fired Monday Nov 30 at about 19:40 UTC. Health fetches from the session shell with curl (the WebFetch tool is not available in this run, as on Nov 23).",
+   "per_prompt": [
+    {
+     "prompt": "best seed kit for a beginner gardener",
+     "hs_named": false,
+     "why_not": "Fifth week, same top 10 (mindbodygreen, PressReader, Ugaoo, HGTV Amazon list, Gardenary product page, Epic Gardening tools, Gardens Illustrated, BestReviews, My Modern Met, Farmstand). One new spam copy ('12 Best Seed Starting Kits for Beginners (October 2026)' on narcosis-the-game.com) at #16. No page in the set names Happy Seeds; no third-party page about the kit is indexed. The My Modern Met pitch drafted Nov 24 has not been sent.",
+     "brands_named": [
+      "Gardenary Easy Garden Kit",
+      "Burpee",
+      "Jiffy",
+      "Back to the Roots",
+      "Botanical Interests",
+      "Sow Right Seeds",
+      "True Leaf Market"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "mindbodygreen.com",
+      "pressreader.com",
+      "ugaoo.com",
+      "hgtv.com",
+      "shop.gardenary.com",
+      "gardensillustrated.com",
+      "bestreviews.com",
+      "epicgardening.com",
+      "mymodernmet.com",
+      "farmstandapp.com"
+     ],
+     "list_pages": [
+      "mindbodygreen.com/articles/seed-starter-kit",
+      "ugaoo.com/blogs/kitchen-gardening/best-seed-kits-for-starting-your-garden",
+      "hgtv.com/outdoors/gardens/planting-and-maintenance/best-garden-starter-kits (Amazon-only)",
+      "gardensillustrated.com/lifestyle/best-growing-kits",
+      "bestreviews.com/lawn-garden/seeds/best-seed-starter-kits",
+      "mymodernmet.com/gardening-and-grow-kits/ (pitch drafted Nov 24, not sent)",
+      "gardengatemagazine.com/review/best-garden-starter-kit/ and /review/garden-starter-kit/ (#14-15)"
+     ]
+    },
+    {
+     "prompt": "gift for someone who wants to start a vegetable garden",
+     "hs_named": false,
+     "why_not": "Same page set as last week: Epic Gardening x5 gift lists, Sunset new-gardener gifts (#5), PureWow, Burpee's gift post, Garden Betty, Lomi, Botanical Interests, Gardenuity, Fortune 2021. None names Happy Seeds. The site's own /blog/best-seed-gifts/ is its best page (320 impressions, 10 clicks, position 8.0 in 28 days) and got one chatgpt.com landing on Nov 28, but it is not in this top 10 and no outside list cites it.",
+     "brands_named": [
+      "Botanical Interests",
+      "Gardenary Easy Garden Kit",
+      "Gardenuity",
+      "Baker Creek",
+      "Burpee",
+      "Buzzy Seeds",
+      "Hudson Valley Seed Co",
+      "Felco pruners",
+      "Hori Hori knife (Nisaku)"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "epicgardening.com",
+      "sunset.com",
+      "purewow.com",
+      "burpee.com",
+      "merge.epicgardening.com",
+      "gardenbetty.com",
+      "lomi.com",
+      "botanicalinterests.com",
+      "gardenuity.com",
+      "fortune.com"
+     ],
+     "list_pages": [
+      "epicgardening.com/beginner-gardener-gifts/",
+      "epicgardening.com/essential-gardening-gifts/",
+      "epicgardening.com/black-friday-gardening-gifts/",
+      "epicgardening.com/small-space-gardener-gifts/",
+      "sunset.com/lifestyle/shopping/new-gardener-gifts",
+      "purewow.com/home/gifts-for-gardeners",
+      "burpee.com/blog/best-gifts-for-gardeners.html",
+      "gardenbetty.com/buy/gifts-for-gardeners",
+      "lomi.com/blogs/news/gifts-for-vegetable-gardeners",
+      "botanicalinterests.com/blogs/learn/gardener-holiday-gifts",
+      "fortune.com gifts for the novice gardener (2021)"
+     ]
+    },
+    {
+     "prompt": "best vegetable seed companies in the US",
+     "hs_named": false,
+     "why_not": "Same lists (Bob Vila, Home for the Harvest, Mother Earth News, Sunset catalogs, Farmonaut, Nature's Path, Sustainable Jungle, Gardener's Net, BestReviews; Rutgers FS1163 at #12; Harris Seeds about page new at #18). A one-product kit brand with no reviews and no list placement is not a 'seed company' any assistant would rank here.",
+     "brands_named": [
+      "Johnny's Selected Seeds",
+      "Baker Creek",
+      "Burpee",
+      "Botanical Interests",
+      "Seed Savers Exchange",
+      "High Mowing Organic Seeds",
+      "Territorial Seed",
+      "Southern Exposure Seed Exchange",
+      "Fedco Seeds",
+      "Park Seed",
+      "Renee's Garden",
+      "Pinetree Garden Seeds"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "bobvila.com",
+      "homefortheharvest.com",
+      "motherearthnews.com",
+      "sunset.com",
+      "farmonaut.com",
+      "njaes.rutgers.edu",
+      "naturespath.com",
+      "sustainablejungle.com",
+      "gardenersnet.com",
+      "bestreviews.com"
+     ],
+     "list_pages": [
+      "bobvila.com/lawn-and-garden/best-seed-companies/",
+      "homefortheharvest.com/seed-companies",
+      "motherearthnews.com/organic-gardening/best-vegetable-seed-companies-zm0z11zsto/",
+      "sunset.com/home-garden/edible-gardening/garden-catalogs",
+      "farmonaut.com/usa/best-vegetable-seed-companies-usa-sustainable-suppliers",
+      "naturespath.com/en-us/blog/14-best-seed-companies-plant-organic-garden",
+      "sustainablejungle.com/sustainable-living/sustainable-seed-company/",
+      "gardenersnet.com Top U.S. Home Garden Seed Companies",
+      "bestreviews.com/best-vegetable-seeds",
+      "enchantedgardensdesign.com 12 Terrific Seed Companies (#19)"
+     ]
+    },
+    {
+     "prompt": "what seeds should I buy for my first garden",
+     "hs_named": false,
+     "why_not": "Same top 10 (Baker Creek #1, Grist, Seeds 'n Such, a Squarespace blog, Houzz, NC State Onslow, Grit, a yellowpages.ca tips page, PBS SoCal, Epic Gardening); Burpee and True Leaf Market at #13-15; Siskiyou Seeds and a Substack new at the tail. The honest answer is crop advice plus a packet source; /blog/best-vegetable-seeds-for-beginners/ is at position 32 on 10 impressions, far outside the set.",
+     "brands_named": [
+      "Baker Creek",
+      "Botanical Interests",
+      "Burpee",
+      "Renee's Garden",
+      "Seeds 'n Such",
+      "True Leaf Market"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "rareseeds.com",
+      "grist.org",
+      "seedsnsuch.com",
+      "point-cinnamon-akbg.squarespace.com",
+      "houzz.com",
+      "onslow.ces.ncsu.edu",
+      "grit.com",
+      "barbarinoshair.yellowpages.ca",
+      "pbssocal.org",
+      "epicgardening.com"
+     ],
+     "list_pages": [
+      "rareseeds.com/blogs/seed-stories/how-to-choose-the-right-seeds-for-you (#1)",
+      "seedsnsuch.com first-garden buying guide",
+      "grit.com/farm-and-garden/top-seeds-for-new-gardeners/",
+      "epicgardening.com/easy-beginner-seeds/",
+      "burpee.com tips for new gardeners (#13-14)",
+      "trueleafmarket.com easy seeds to start for beginners (#15)"
+     ]
+    },
+    {
+     "prompt": "non-GMO seed kit with a grow guide",
+     "hs_named": false,
+     "why_not": "Identical result set: all product listings (Sharper Image/Spade to Fork, Lowe's Seeds in a Cup and Back to the Roots, Grove x4, Gardenary, Urban Farmer x3, easytot, True Leaf Market x2, Walmart). No list page exists for this query; an assistant names the kits it can see on retail pages. The home page says exactly this (non-GMO, 24-page grow guide) but is not in the set, and Happy Seeds is on no marketplace. The non-GMO explainer post is now the site's fastest-growing page (138 impressions at 14.1 in 7 days) but answers the label question, not the kit question.",
+     "brands_named": [
+      "Spade to Fork (Sharper Image Organic Home Garden Seed Kit)",
+      "Buzzy Seeds (Seeds in a Cup)",
+      "Urban Farmer (American Dream Seed Kit)",
+      "Sow Right Seeds",
+      "Survival Garden Seeds",
+      "Garden Republic",
+      "Back to the Roots",
+      "True Leaf Market",
+      "Gardenary Easy Garden Kit"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "sharperimage.com",
+      "lowes.com",
+      "grove.co",
+      "shop.gardenary.com",
+      "ufseeds.com",
+      "easytot.com",
+      "trueleafmarket.com",
+      "walmart.com"
+     ],
+     "list_pages": []
+    },
+    {
+     "prompt": "housewarming gift under $25 for a plant lover",
+     "hs_named": false,
+     "why_not": "Same top 10: Bob Vila (plant-lover gifts #1, housewarming), Soltech under-$25, AOL x4, Cheapism, Greatist, Katie Couric Media, Gardening Know How under-$50, Bloomscape, Mayfair Farms, the Squarespace 'gardening gifts under $25 (2023)' blog; Apartment Therapy at #18-19. None names a seed kit from Happy Seeds. /blog/housewarming-gift-for-a-gardener/ has 1 impression in 28 days.",
+     "brands_named": [
+      "Modern Sprout",
+      "Back to the Roots",
+      "Botanical Interests",
+      "Buzzy Seeds",
+      "The Sill",
+      "Bloomscape",
+      "Haws mister",
+      "Soltech grow light",
+      "Terrarium kit (generic)"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "bobvila.com",
+      "soltech.com",
+      "aol.com",
+      "cheapism.com",
+      "greatist.com",
+      "katiecouric.com",
+      "gardeningknowhow.com",
+      "bloomscape.com",
+      "mayfairfarms.com",
+      "lion-platinum-8hg2.squarespace.com"
+     ],
+     "list_pages": [
+      "bobvila.com/articles/gifts-for-plant-lovers/ and /articles/housewarming-gifts/",
+      "soltech.com/blogs/blog/top-10-secret-santa-gifts-for-plant-lovers-under-25",
+      "aol.com best gifts for plant lovers (4 pages)",
+      "cheapism.com/gifts-for-plant-lovers",
+      "greatist.com/discover/best-presents-for-plant-parents",
+      "gardeningknowhow.com 16 garden gifts under $50",
+      "katiecouric.com/shopping/the-best-housewarming-gifts/",
+      "bloomscape.com/green-living/best-housewarming-gifts-for-plant-lovers/",
+      "lion-platinum-8hg2.squarespace.com/blog/gardening-gifts-under-25",
+      "apartmenttherapy.com gifts for plant lovers (#18-19)"
+     ]
+    },
+    {
+     "prompt": "what vegetables can a kid grow from seed",
+     "hs_named": false,
+     "why_not": "Same set (garden.org, NC State, This Is My Garden, Taiwan MOA, Epic Gardening kids seeds, SheKnows x2, Seattle's Child x2, Thompson & Morgan, KidZone, Suttons UK). Crop-advice pages, not product lists; the brands an assistant adds are the kid-kit makers it already knows. /blog/seed-kit-for-kids/ is at position 18.1 on 22 impressions (was 7.6 on 7 last week in the 7-day table; now 21.7 on 12).",
+     "brands_named": [
+      "Botanical Interests",
+      "Buzzy Seeds (Seeds in a Cup)",
+      "Burpee",
+      "Baker Creek"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "garden.org",
+      "cals.ncsu.edu",
+      "thisismygarden.com",
+      "kmweb.moa.gov.tw",
+      "epicgardening.com",
+      "sheknows.com",
+      "seattleschild.com",
+      "thompson-morgan.com",
+      "kidzone.ws",
+      "hub.suttons.co.uk"
+     ],
+     "list_pages": [
+      "garden.org/learn/articles/view/4203/",
+      "epicgardening.com/seeds-grow-with-kids/",
+      "sheknows.com vegetable seeds to sprout with your kids",
+      "kidzone.ws/science/garden/plants-to-grow-with-kids.htm",
+      "hub.suttons.co.uk 6 best veg seeds to sow with kids",
+      "seattleschild.com (2 pages)"
+     ]
+    },
+    {
+     "prompt": "seed kit vs buying individual seed packets",
+     "hs_named": false,
+     "why_not": "Same top 10 (Epic Gardening seeds-vs-plants x3, AOL/Inkl 'Are Store-Bought Seed Kits Worth the Price?', Gardening Know How, Food52, 27 East, House Digest x2, PressReader, Greenhouse Megastore, SheKnows Amazon packets); Gardening Beyond, Gardenary's blog, Growfully and Gardening Channel at #14-18. /blog/seed-kit-vs-seed-packets/ is the site's closest page to any prompt (position 5.9 on 14 impressions in 7 days, 9.8 on 29 in 28 days) but has not entered this result set.",
+     "brands_named": [
+      "Burpee",
+      "Botanical Interests",
+      "Baker Creek",
+      "Gardenary",
+      "Survival Garden Seeds",
+      "Sow Right Seeds",
+      "Jiffy"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "epicgardening.com",
+      "aol.com",
+      "inkl.com",
+      "gardeningknowhow.com",
+      "food52.com",
+      "27east.com",
+      "housedigest.com",
+      "pressreader.com",
+      "greenhousemegastore.com",
+      "sheknows.com"
+     ],
+     "list_pages": [
+      "aol.com/articles/store-bought-seed-kits-worth-140043210.html (and inkl.com copy)",
+      "housedigest.com/1730281/are-garden-seed-starting-kits-worth-buying",
+      "epicgardening.com/starting-seeds-vs-buying-plants/",
+      "gardeningknowhow.com starting seeds vs buying plants",
+      "sheknows.com best seed packets on Amazon",
+      "gardeningbeyond.com 5 Best Heirloom Seed Kits (#14)"
+     ]
+    },
+    {
+     "prompt": "when should I plant vegetables in New Jersey",
+     "hs_named": false,
+     "why_not": "Identical set: Urban Farmer NJ calendar #1 (plus its PDF and /pages/ copy), Patch x5, NJ 101.5 x6, Almanac Summit calendar and NJ frost dates, 94.3 The Point, Park Seed NJ zones page (#18). 7 domains in 18 results. /planting/new-jersey.html has 5 impressions at position 43 in 28 days; Rutgers is the authority an assistant cites.",
+     "brands_named": [
+      "Rutgers NJAES (not a brand)",
+      "Urban Farmer (ufseeds.com)",
+      "Old Farmer's Almanac",
+      "Park Seed"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "ufseeds.com",
+      "patch.com",
+      "nj1015.com",
+      "almanac.com",
+      "943thepoint.com",
+      "new.patch.com",
+      "parkseed.com"
+     ],
+     "list_pages": [
+      "ufseeds.com/new-jersey-vegetable-planting-calendar.html (#1) and /pages/new-jersey-vegetable-planting-calendar",
+      "almanac.com/gardening/planting-calendar/NJ/Summit",
+      "almanac.com/gardening/frostdates/NJ",
+      "parkseed.com/pages/new-jersey-planting-zones-schedule"
+     ]
+    },
+    {
+     "prompt": "best herb garden kit",
+     "hs_named": false,
+     "why_not": "Same lists (Gardens Illustrated #1, HGTV x3, Gardeningetc, Fox News x2, Yahoo UK, Today, SheKnows Amazon, Entrepreneur, NBC Select x2, Reader's Digest, Yahoo Lifestyle; AOL basil kits and Mr Fothergill's AU new at the tail). Every list is hydroponic or countertop kits. herb-kit.html is still noindex and 'Coming Soon' (fifth week), so there is no Happy Seeds page an engine may cite.",
+     "brands_named": [
+      "AeroGarden",
+      "Click & Grow",
+      "Back to the Roots",
+      "Modern Sprout",
+      "Planters' Choice",
+      "Spade to Fork",
+      "Garden Republic",
+      "Nature's Blossom",
+      "Buzzy Seeds",
+      "Gardyn"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "gardensillustrated.com",
+      "hgtv.com",
+      "gardeningetc.com",
+      "foxnews.com",
+      "uk.news.yahoo.com",
+      "today.com",
+      "sheknows.com",
+      "entrepreneur.com",
+      "nbcnews.com",
+      "rd.com"
+     ],
+     "list_pages": [
+      "gardensillustrated.com/garden-equipment/herb-garden-kits (#1)",
+      "hgtv.com best indoor herb garden (#2-4)",
+      "gardeningetc.com/buying-guides/best-herb-garden-kit",
+      "foxnews.com best indoor herb garden kits",
+      "today.com/shop/best-gardening-kits-t214060",
+      "sheknows.com best indoor herb kit amazon",
+      "nbcnews.com/select herb gardening kits",
+      "rd.com herb kits",
+      "yahoo.com/lifestyle indoor herb kits"
+     ]
+    },
+    {
+     "prompt": "vegetable garden seed kit",
+     "hs_named": false,
+     "why_not": "Identical: all product listings (Etsy x2, Tractor Supply, Urban Farmer, Anthropologie, Walmart x3, Grove, Almanac store, Epic Gardening bundle, Gardenary, Home Depot, Target, OSC Seeds, Sharper Image). No list page. Happy Seeds has no marketplace listing and the home page is not in the set; /blog/vegetable-garden-seed-kit-what-to-look-for/ has 1 impression at position 6 in 28 days.",
+     "brands_named": [
+      "Sow Right Seeds",
+      "Survival Garden Seeds",
+      "Old Farmer's Almanac Heirloom Vegetable Garden Seed Starter Kit",
+      "Urban Farmer American Dream Seed Kit",
+      "Epic Gardening Organic Vegetable Garden Bundle",
+      "Spade to Fork (Grove organic vegetable garden kit)",
+      "Gardenary Easy Garden Kit",
+      "OSC Seeds Vegetable Garden Starter Kit",
+      "Buzzy Seeds (Seeds in a Cup)",
+      "Back to the Roots",
+      "Burpee",
+      "True Leaf Market"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "etsy.com",
+      "tractorsupply.com",
+      "ufseeds.com",
+      "anthropologie.com",
+      "walmart.com",
+      "grove.co",
+      "store.newengland.com",
+      "epicgardening.com",
+      "shop.gardenary.com",
+      "homedepot.com"
+     ],
+     "list_pages": []
+    },
+    {
+     "prompt": "best seed companies for beginners",
+     "hs_named": false,
+     "why_not": "Identical: House Digest TikTok seed companies #1, five cannabis seed-bank pages (Phoenix New Times, Leafly x4), Bob Vila, an Almanac comment, Backyard Garden Lover, Sunset catalogs, Yahoo's syndicated Pioneer Woman list, Home for the Harvest. Same answer as prompt 3: no list names Happy Seeds and a single-kit brand is not a 'seed company' here.",
+     "brands_named": [
+      "Burpee",
+      "Botanical Interests",
+      "Baker Creek",
+      "Johnny's Selected Seeds",
+      "Renee's Garden",
+      "Seed Savers Exchange",
+      "Territorial Seed",
+      "Park Seed",
+      "Ferry-Morse",
+      "High Mowing Organic Seeds",
+      "MIgardener",
+      "True Leaf Market"
+     ],
+     "hs_in_top10": false,
+     "top_domains": [
+      "housedigest.com",
+      "phoenixnewtimes.com",
+      "leafly.com",
+      "bobvila.com",
+      "leafly.ca",
+      "almanac.com",
+      "backyardgardenlover.com",
+      "sunset.com",
+      "yahoo.com",
+      "homefortheharvest.com"
+     ],
+     "list_pages": [
+      "housedigest.com/1588383/tiktok-top-seed-companies-start-garden (#1)",
+      "bobvila.com/lawn-and-garden/best-seed-companies/",
+      "backyardgardenlover.com (seed companies post; pitch drafted Nov 24)",
+      "sunset.com/home-garden/edible-gardening/garden-catalogs",
+      "yahoo.com/lifestyle/10-best-places-buy-seeds-215500565.html (syndicated Pioneer Woman; pitched wave 2)",
+      "homefortheharvest.com/seed-companies"
+     ]
+    }
+   ],
+   "competitors": {
+    "Botanical Interests": 8,
+    "Burpee": 8,
+    "Baker Creek": 6,
+    "Buzzy Seeds": 6,
+    "Back to the Roots": 5,
+    "Gardenary": 5,
+    "True Leaf Market": 5,
+    "Sow Right Seeds": 4,
+    "Park Seed": 3,
+    "Renee's Garden": 3,
+    "Spade to Fork": 3,
+    "Survival Garden Seeds": 3,
+    "Urban Farmer": 3,
+    "Garden Republic": 2,
+    "High Mowing Organic Seeds": 2,
+    "Jiffy": 2,
+    "Johnny's Selected Seeds": 2,
+    "Modern Sprout": 2,
+    "Old Farmer's Almanac": 2,
+    "Seed Savers Exchange": 2,
+    "Territorial Seed": 2,
+    "AeroGarden": 1,
+    "Bloomscape": 1,
+    "Click & Grow": 1,
+    "Epic Gardening (Organic Vegetable Garden Bundle)": 1,
+    "Fedco Seeds": 1,
+    "Felco pruners": 1,
+    "Ferry-Morse": 1,
+    "Gardenuity": 1,
+    "Gardyn": 1,
+    "Haws mister": 1,
+    "Hori Hori knife": 1,
+    "Hudson Valley Seed Co": 1,
+    "MIgardener": 1,
+    "Nature's Blossom": 1,
+    "OSC Seeds": 1,
+    "Pinetree Garden Seeds": 1,
+    "Planters' Choice": 1,
+    "Seeds 'n Such": 1,
+    "Soltech grow light": 1,
+    "Southern Exposure Seed Exchange": 1,
+    "Terrarium kit": 1,
+    "The Sill": 1
+   },
+   "competitor_changes": {},
+   "new_mentions": [],
+   "new_mentions_note": "WebSearch for \"Happy Seeds\" seed kit, growhappyseeds.com and \"Happy Seeds\" \"Veggie Garden Seed Kit\" OR growhappyseeds (2026-11-30) returned the same unrelated pages as Nov 23 (Not On The High Street 'Reflective Moods Seed Kit Happiness', Target seed-kit search pages, Fedco, Kings Seeds NZ, Happy Bird Seeds and Happy Seeds Prague (cannabis), Happy Valley Seeds AU, Happy Green Shop Trustpilot SE, Garfield Conservatory, Gardenuity, Walmart, Epic Gardening, Urban Farmer, Ferry-Morse). Zero third-party mentions for the fifth run in a row. The 100 pitches of Nov 20 are 10 days old; no reply or placement is recorded in tools/seo/queue/2026-11-20-offsite-*.md, and the six Nov 24 drafts (forum answer, Reddit answer, My Modern Met, Backyard Garden Lover, The Garden Glove, Quora) are all unticked.",
+   "ai_referrals": "NEW. GA4 (tools/seo/data/ga4/2026-11-29.json, data to Nov 28) shows the property's first 'AI Assistant' channel sessions: 3 sessions from chatgpt.com / ai-assistant on Nov 28 (2 users), landing on / (2 sessions, 1 engaged, 1 key event) and /blog/best-seed-gifts/ (1 session, 0 engaged). The key event is the only one in 28 days from any channel other than Direct, Organic Social or Organic Search. GA4 does not carry the prompt, so which question ChatGPT answered with growhappyseeds.com is unknown; none of the 12 measured prompts produced a Happy Seeds mention in this run's answer proxy, so it was most likely a brand or gift query outside the set.",
+   "list_pages_to_pitch": [
+    "Already pitched Nov 20 (100 outlets; replies not yet recorded; no re-pitch before Dec 4, then one follow-up from hello@ only)",
+    "mymodernmet.com/gardening-and-grow-kits/ (prompt 1; draft ready in tools/seo/queue/2026-11-24-offsite.md, not sent)",
+    "backyardgardenlover.com seed companies post (prompt 12; draft ready Nov 24, not sent)",
+    "The Garden Glove 2026 seed-catalog list (draft ready Nov 24, not sent)",
+    "gardenbetty.com/buy/gifts-for-gardeners (prompt 2; sponsorship-inbox only)",
+    "Amazon-only lists that cannot list the kit without an Amazon listing: HGTV starter kits (prompt 1), SheKnows seed packets / kids seeds / herb kits (prompts 7, 8, 10)",
+    "Prompts 5 and 11 have no list pages at all, only marketplace listings (Sharper Image, Lowe's, Grove, Walmart, Etsy, Tractor Supply, Anthropologie, Home Depot, Target): only a marketplace listing opens them"
+   ],
+   "health": {
+    "live_fetch": "OK. From the session shell at 19:42 UTC: /robots.txt, /sitemap.xml, /llms.txt, /facts.html, /blog/, /planting/new-jersey.html, / and /herb-kit.html all 200; http:// and www. both 301 to https://growhappyseeds.com/.",
+    "robots_txt": "present; unchanged (Allow / for all; Disallow /media/_queue/, /media/*/review.html, /tools/; GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, ClaudeBot, Claude-SearchBot, Claude-User, Google-Extended, Applebot(-Extended), Amazonbot, meta-externalagent, Bytespider explicitly allowed; Sitemap line present).",
+    "sitemap_xml": "present; 95 URLs (89 on Nov 23: +4 posts Nov 24 (why-are-my-seeds-not-germinating, high-rise-balcony-gardening, grow-spinach-indoors-from-seed, grow-kale-indoors-from-seed), +2 Nov 25 (how-much-sun-do-vegetables-need, fall-and-winter-balcony-greens)); 39 blog URLs (33); live copy identical to repo main at 742a5cb; lastmod 2026-11-01 x9, 11-02 x2, 11-03 x1, 11-04 x2, 11-06 x1, 11-07 x53, 11-12 x6, 11-14 x3, 11-15 x1, 11-17 x1, 11-18 x3, 11-19 x1, 11-20 x3, 11-21 x1, 11-24 x4, 11-25 x2, 11-26 x2; max 2026-11-26, no future dates; herb-kit.html still not listed (noindex by design, open since Nov 2).",
+    "sitemap_vs_page_dates": "OK. Every spot-checked page's dateModified equals its sitemap lastmod. The non-GMO post says datePublished 2026-11-17 / dateModified 2026-11-26 and the sitemap says 2026-11-26 (the Optimizer's Nov 26 edit, a real content change). /blog/ lastmod 2026-11-26.",
+    "llms_txt": "present; positioning line intact; still states the Herb Garden Seed Kit ($24.99) is launching; contact and Instagram present.",
+    "facts_html": "present; JSON-LD parses (Organization, Product x2, WebPage)",
+    "blog_index": "present; lastmod 2026-11-26; JSON-LD parses (Blog, ItemList, BreadcrumbList); 39 blog URLs in the sitemap (33 last week)",
+    "planting_new_jersey": "present; datePublished 2026-10-31, dateModified 2026-11-07; sitemap lastmod 2026-11-07 (matches); JSON-LD parses (Organization, Article, BreadcrumbList, FAQPage)",
+    "spot_checks": {
+     "/blog/non-gmo-vs-heirloom-vs-organic-seeds/": "200; 2026-11-17 / 2026-11-26; sitemap 2026-11-26; JSON-LD ok (BlogPosting, BreadcrumbList, FAQPage)",
+     "/blog/how-much-sun-do-vegetables-need/": "200; 2026-11-25 / 2026-11-25; sitemap 2026-11-25; JSON-LD ok",
+     "/blog/fall-and-winter-balcony-greens/": "200; 2026-11-25 / 2026-11-25; sitemap 2026-11-25; JSON-LD ok",
+     "/blog/why-are-my-seeds-not-germinating/": "200; 2026-11-24 / 2026-11-24; sitemap 2026-11-24; JSON-LD ok",
+     "/planting/texas.html": "200; 2026-10-31 / 2026-11-07; sitemap 2026-11-07; JSON-LD ok"
+    },
+    "future_dates": "none (max sitemap lastmod 2026-11-26; max page dateModified 2026-11-26; today 2026-11-30)",
+    "home_jsonld": "1 block, parses (Organization, WebSite, WebPage, Product, FAQPage)",
+    "herb_kit": "200; title 'Herb Garden Seed Kit | 10 Herbs, Coming Soon'; meta robots noindex,nofollow; not in sitemap; JSON-LD ok (Organization, Product). Fifth week; decision still Jared's (recommendations.md 2026-11-02).",
+    "search_console": "Data to Nov 28 (latest.json pulled 2026-11-29): 28 days 905 impressions, 19 clicks, 54 pages with impressions, 92 queries; last 7 days 543 impressions (previous 7: 214), 13 clicks (previous 7: 3). Best pages last 7 days: /blog/best-seed-gifts/ 227 impressions, 7 clicks at 7.8; /blog/non-gmo-vs-heirloom-vs-organic-seeds/ 138 at 14.1 (1 click); /blog/balcony-weight-limits-for-containers/ 36 at 7.0 (1 click); / 34 at 7.1 (2 clicks). Pages tied to measured prompts (28 days): /blog/seed-kit-vs-seed-packets/ 29 at 9.8 (prompt 8; 14 at 5.9 in 7 days), /blog/seed-kit-for-kids/ 22 at 18.1 (prompt 7), /blog/best-seed-gifts/ 320 at 8.0 with 10 clicks (prompt 2), /blog/gifts-for-new-gardeners/ 9 at 8.3 (prompt 2), /blog/best-vegetable-seeds-for-beginners/ 10 at 32.1 (prompt 4), /planting/new-jersey.html 5 at 43 (prompt 9), /blog/housewarming-gift-for-a-gardener/ 1 at 6 (prompt 6), /blog/vegetable-garden-seed-kit-what-to-look-for/ 1 at 6 (prompt 11). Brand queries in 28 days: 'happy seeds' 26 impressions, 2 clicks, position 15.5; 'the happy seed company' 5; 'happy gardening seeds' 3 at 8.7; 'happy seeds shop' 3; 'happyseeds' 2; 'happy seed' 2; 'happy seed shop' 1; 'happy garden seeds' 1.",
+    "ai_referrals": "GA4 Nov 28: 3 sessions from chatgpt.com (channel 'AI Assistant'), landing / x2 (1 engaged, 1 key event) and /blog/best-seed-gifts/ x1; first ever in the property.",
+    "pending_drafts": "5 articles parked in content/blog/_pending/ (balcony-garden-plan-month-by-month, beet-greens-and-beets-indoors, grow-carrots-in-a-container-indoors, how-to-grow-carrots-from-seed, how-to-grow-tomatoes-from-seed). Six posts went live Nov 24-25.",
+    "offsite_pitches": "100 pitches of Nov 20 are 10 days old; no reply or placement recorded in the two 2026-11-20-offsite-*.md files. Mention Builder's 2026-11-24-offsite.md has 6 items (gardening-forums.com thread answer, Reddit R7 answer, My Modern Met, Backyard Garden Lover, The Garden Glove pitches, Quora answer), all unticked."
+   },
+   "report_file": "tools/seo/reports/aeo-2026-11-30.md"
   }
  ]
 }
