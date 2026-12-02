@@ -26,7 +26,7 @@ Slugs below are suggestions; keep them unless the research shows people search a
 - [x] live /blog/grow-spinach-indoors-from-seed/ `grow-spinach-indoors-from-seed` How to grow spinach indoors from seed without it bolting (drafted 2026-11-24)
 - [x] live /blog/grow-carrots-in-a-container-indoors/ `grow-carrots-in-a-container-indoors` Can you grow carrots in a pot indoors? (depth, variety, patience) (drafted 2026-11-26)
 - [x] live /blog/beet-greens-and-beets-indoors/ `beet-greens-and-beets-indoors` Growing beets indoors from seed: greens first, roots if you have the light (drafted 2026-11-28)
-- [ ] `indoor-seed-starting-without-a-mess` Starting seeds indoors without the mess: soil, water and drainage in a rental
+- [~] `indoor-seed-starting-without-a-mess` Starting seeds indoors without the mess: soil, water and drainage in a rental (drafted 2026-12-02, pending)
 - [ ] `fungus-gnats-indoor-seedlings` Fungus gnats on indoor seedlings: why they show up in apartments and how to stop them
 - [ ] `succession-sowing-indoors` Succession sowing on a windowsill: how to keep greens coming in a small space
 - [ ] `apartment-gardening-with-pets` Growing vegetables from seed in an apartment with cats or dogs (placement and which plants to keep out of reach; cite the ASPCA list)
