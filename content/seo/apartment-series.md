@@ -27,7 +27,7 @@ Slugs below are suggestions; keep them unless the research shows people search a
 - [x] live /blog/grow-carrots-in-a-container-indoors/ `grow-carrots-in-a-container-indoors` Can you grow carrots in a pot indoors? (depth, variety, patience) (drafted 2026-11-26)
 - [x] live /blog/beet-greens-and-beets-indoors/ `beet-greens-and-beets-indoors` Growing beets indoors from seed: greens first, roots if you have the light (drafted 2026-11-28)
 - [~] `indoor-seed-starting-without-a-mess` Starting seeds indoors without the mess: soil, water and drainage in a rental (drafted 2026-12-02, pending)
-- [ ] `fungus-gnats-indoor-seedlings` Fungus gnats on indoor seedlings: why they show up in apartments and how to stop them
+- [~] `fungus-gnats-indoor-seedlings` Fungus gnats on indoor seedlings: why they show up in apartments and how to stop them (drafted 2026-12-03, pending)
 - [ ] `succession-sowing-indoors` Succession sowing on a windowsill: how to keep greens coming in a small space
 - [ ] `apartment-gardening-with-pets` Growing vegetables from seed in an apartment with cats or dogs (placement and which plants to keep out of reach; cite the ASPCA list)
 
@@ -42,6 +42,14 @@ Slugs below are suggestions; keep them unless the research shows people search a
 - [x] live /blog/high-rise-balcony-gardening/ `high-rise-balcony-gardening` Gardening on a high-rise balcony: wind, pollination and what changes above the 10th floor (drafted 2026-11-23)
 - [x] live /blog/fall-and-winter-balcony-greens/ `fall-and-winter-balcony-greens` Fall and winter greens on a balcony: what survives the cold and when to bring pots in (drafted 2026-11-25)
 - [x] live /blog/balcony-garden-plan-month-by-month/ `balcony-garden-plan-month-by-month` A 12-month balcony garden plan from seed for a city apartment (drafted 2026-11-27)
+- [ ] `self-watering-containers-balcony` Self-watering containers for a balcony vegetable garden: how the reservoir works, which kit crops suit them and what to watch in a heat wave
+- [ ] `railing-planters-vegetables` Railing planters for vegetables: what grows in a shallow box, how to secure it and what drips on the neighbor below
+- [ ] `vertical-balcony-vegetable-garden` Vertical growing on a small balcony: wall pockets, shelves and tiered planters for greens from seed
+- [ ] `grow-bags-vs-pots-balcony` Grow bags, plastic pots or terracotta on a balcony: weight, drying speed and what each does to roots
+- [ ] `soil-for-a-balcony-garden-city` How much potting mix a balcony garden needs, carrying it up without a car, and what to do with spent mix in a city
+- [ ] `fertilizing-container-vegetables-balcony` Feeding container vegetables on a balcony: why potting mix runs out of food and a simple monthly routine
+- [ ] `balcony-garden-while-traveling` Keeping balcony and window pots alive while you travel: a week away with no plant sitter
+- [ ] `pigeons-squirrels-balcony-pots` Pigeons, squirrels and other city wildlife in balcony pots: netting, covers and what actually deters them
 
 ## Both
 - [~] `city-apartment-garden-budget` What it costs to start a vegetable garden from seed in an apartment (a realistic shopping list; the kit's $24.99 is the seed line only) (drafted 2026-12-01, pending)
@@ -49,3 +57,5 @@ Slugs below are suggestions; keep them unless the research shows people search a
 - [ ] `community-garden-plot-city` Getting a community garden plot in the city when your apartment has no outdoor space
 - [ ] `apartment-composting-for-container-gardens` Small-space composting in an apartment for container vegetables
 - [ ] `first-apartment-garden-mistakes` 10 mistakes first-time apartment gardeners make with seeds (and the fix for each)
+- [ ] `cut-and-come-again-greens-apartment` Cut-and-come-again harvesting of kale, spinach and beet greens in a window pot or balcony planter
+- [ ] `aphids-on-indoor-seedlings-apartment` Aphids on indoor seedlings and window pots: where they come from in winter and how to wash them off
