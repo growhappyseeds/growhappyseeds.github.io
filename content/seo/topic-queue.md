@@ -24,7 +24,7 @@ Rules for every article: the `answer` field is a two-sentence direct answer; eve
 - [x] `how-to-grow-tomatoes-from-seed` How to grow tomatoes from seed (Floradade as the worked example) (drafted 2026-11-27, live /blog/how-to-grow-tomatoes-from-seed/)
 - [x] `how-to-grow-carrots-from-seed` How to grow carrots from seed (why they are slow to germinate, thinning) (drafted 2026-11-30, live /blog/how-to-grow-carrots-from-seed/)
 - [~] `how-to-grow-kale-from-seed` How to grow Red Russian kale from seed, spring and fall (drafted 2026-12-02, parked in content/blog/_pending/ awaiting Jared's approval)
-- [ ] `how-to-grow-spinach-from-seed` How to grow spinach from seed without it bolting
+- [~] `how-to-grow-spinach-from-seed` How to grow spinach from seed without it bolting (drafted 2026-12-04, parked in content/blog/_pending/ awaiting Jared's approval)
 - [ ] `how-to-grow-cucumbers-from-seed` How to grow cucumbers from seed on a trellis
 - [ ] `how-to-grow-beets-from-seed` How to grow Chioggia beets from seed (one seed is a cluster)
 - [ ] `how-to-grow-peppers-from-seed` How to grow Anaheim peppers from seed (heat and patience)
