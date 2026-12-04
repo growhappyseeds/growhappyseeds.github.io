@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-04",
  "design": "chatgpt",
  "statics": [
   {
@@ -52,6 +52,32 @@
    "canva": "chatgpt https://chatgpt.com/c/6b115b53-b58c-83e9-ac5a-989045d5e18b",
    "note": "Promotes https://growhappyseeds.com/blog/how-to-grow-tomatoes-from-seed/. Independent reviewer 8.5/10. Farmer in side profile, 218 px against at least 1290 px of each plant (16.9 percent or less). Drive file 1soef8WAcIgAUWhvoFeTohz99Rc-ixV4b.",
    "url": "https://growhappyseeds.com/media/2026-12/statics/blog-tomatoes-from-seed.jpg",
+   "status": "Pending"
+  },
+  {
+   "key": "blog-spinach-indoors-v2",
+   "ct": "CT-20261204-01",
+   "aq": "AQ-20261204-02",
+   "angle": "blog",
+   "hook": "Can spinach grow indoors without bolting?",
+   "time": "2026-12-05 15:30",
+   "caption": "Can spinach grow indoors without bolting?\nYes. Give Spinach 'Bloomsdale' a box 6 to 8 inches deep by a south or west window, and keep the room at 60 to 70 degrees F, away from the radiator.\nFull guide on the blog. Link in bio.\ngrowhappyseeds.com/blog/grow-spinach-indoors-from-seed\n\n#gardeningtips #indoorgarden #spinach #seedstarting #bloomsdalespinach",
+   "canva": "chatgpt https://chatgpt.com/c/6b12aa8c-5e10-83e9-be21-ab136bd4fa5e",
+   "note": "Promotes https://growhappyseeds.com/blog/grow-spinach-indoors-from-seed/. Independent reviewer 8/10 on the one re-review (first image 7: three leaves bent over, farmer 22.5 percent). This image: farmer about 190 px against at least 955 px of spinach (20 percent or less; the leaves run past the frame), back view, all leaves upright, clay look, hummingbird with yellow flower, bandana, overalls, boots. Every caption claim is in the post's short answer; hook 6 words, new. Points off: farmer at the top of the size band, spinach stems thick and pale, head a touch large.",
+   "url": "https://growhappyseeds.com/media/2026-12/statics/blog-spinach-indoors-v2.jpg",
+   "status": "Pending"
+  },
+  {
+   "key": "blog-carrots-from-seed",
+   "ct": "CT-20261203-02",
+   "aq": "AQ-20261204-03",
+   "angle": "blog",
+   "hook": "How do you grow carrots from seed?",
+   "time": "2026-12-06 11:30",
+   "caption": "How do you grow carrots from seed?\nSow Carrot 'Danvers 126' a quarter inch deep in loose soil and keep the row damp until it sprouts, which takes 2 to 3 weeks. Then thin the seedlings to 2 to 3 inches apart.\nFull guide on the blog. Link in bio.\ngrowhappyseeds.com/blog/how-to-grow-carrots-from-seed\n\n#gardeningtips #seedstarting #carrots #growyourown",
+   "canva": "chatgpt https://chatgpt.com/c/6b115976-18c8-83ea-941a-b5e00bb47f54",
+   "note": "Promotes https://growhappyseeds.com/blog/how-to-grow-carrots-from-seed/. Independent reviewer 8/10. Farmer 223 px bent over, sowing, against at least 1110 px of carrot (20 percent; the fronds run past the frame), side profile; fronds upright and healthy, clay look, carrots only. Every caption claim is in the post's short answer; no days-to-harvest figure; hook 7 words. Points off: hat brim smaller and flatter than the sheet, hair a lighter brown, seeds large and bright, farmer at the top of the size band.",
+   "url": "https://growhappyseeds.com/media/2026-12/statics/blog-carrots-from-seed.jpg",
    "status": "Pending"
   }
  ]
