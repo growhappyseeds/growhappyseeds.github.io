@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://growhappyseeds.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="media/site/apple-touch-icon.png">
-<meta name="theme-color" content="#F6BE35">
+<meta name="theme-color" content="#EA2527">
 <!-- Social cards -->
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="Happy Seeds">
@@ -117,7 +117,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@400;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,900,100,1&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <!-- Google Analytics 4 (G-Z51LD2VZH1) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z51LD2VZH1"></script>
 <script>
@@ -148,294 +148,315 @@ fbq('track', 'ViewContent', {
 src="https://www.facebook.com/tr?id=1606389660991888&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel -->
 <style>
-  @font-face{font-family:'Lilita One';src:url('fonts/LilitaOne.ttf') format('truetype');font-display:swap}
-  :root{--sun:#F6BE35;--sun-tint:#FFF3D6;--ketchup:#D6362B;--ketchup-deep:#B72A20;--leaf:#2E6B34;--bg:#FFFFFF;--card:#FFFFFF;--line:#ECE6DA;--ink:#26211A;--muted:#6B6254;--herb:#FCD007;--tile:#F6F1E6}
-  *{margin:0;padding:0;box-sizing:border-box}
-  img{max-width:100%;height:auto;display:block}
-  body{font-family:'Jost','Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.6}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-  h1,h2,h3{font-family:'Lilita One','Old Standard TT',Georgia,serif;font-weight:400;line-height:1.06}
-  h1{font-size:clamp(42px,5.6vw,74px);margin:14px 0 16px}
-  h1 em{font-style:normal;color:#2E6B34}
-  h2{font-size:clamp(31px,3.8vw,48px);margin-bottom:14px}
-  .eyebrow{font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:#B8820F}
-  .sub{font-size:19px;color:var(--muted);max-width:540px}
-  .btn{display:inline-block;font-family:'Lilita One','Old Standard TT',Georgia,serif;font-weight:400;letter-spacing:.02em;font-size:21px;background:var(--sun);color:var(--ink);text-decoration:none;padding:14px 30px 15px;border-radius:999px;border:0;cursor:pointer;text-align:center;box-shadow:0 5px 0 #C98F13,0 12px 22px rgba(246,190,53,.35);transition:transform .12s ease}
-  .btn:hover{transform:translateY(-2px)}
-  .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-  .cut{filter:drop-shadow(0 16px 22px rgba(38,33,26,.16))}
-  .clay{border-radius:34px;box-shadow:inset 0 -6px 0 rgba(38,33,26,.06),inset 0 3px 0 rgba(255,255,255,.7),0 14px 30px rgba(38,33,26,.10)}
-  /* header */
-  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(6px)}
-  .top{display:flex;align-items:center;justify-content:space-between;padding:14px 24px}
-  .brand svg{height:40px;width:auto;color:var(--sun);display:block}
-  .navlinks{display:flex;gap:24px;align-items:center}
-  .navlinks .tlink{color:var(--ink);text-decoration:none;font-weight:600}
-  .navlinks .tlink:hover{color:var(--ink)}
-  .newpill{font-size:11px;font-weight:600;letter-spacing:.06em;background:var(--sun);color:var(--ink);border-radius:999px;padding:2px 8px;margin-left:4px;vertical-align:2px}
-  .top .btn{font-size:17px;padding:9px 20px 10px;box-shadow:0 4px 0 #C98F13}
-  /* hero */
-  .hero{padding:24px 0 70px}
-  .hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
-  .cta-row{display:flex;gap:18px;align-items:center;margin-top:28px;flex-wrap:wrap}
-  .price{font-family:'Lilita One',serif;font-size:30px;line-height:1}
-  .price small{display:block;font-family:'Jost',sans-serif;font-size:13px;color:var(--muted);margin-top:4px}
-  .assure{margin-top:16px;font-size:14px;color:var(--muted)}
-  .assure b{color:var(--sun)}
-  .art img{border-radius:40px}
-  /* values */
-  .values{padding:56px 0}
-  .values .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-  .vcard{background:var(--tile);padding:18px 18px 24px;text-align:center}
-  .vcard img{width:160px;margin:0 auto -6px}
-  .vcard .n{font-family:'Lilita One',serif;font-size:42px;color:var(--ink);line-height:1}
-  .vcard p{font-weight:600}
-  /* bands */
-  .band{padding:80px 0}
-  .split{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-  .split.flip .art{order:2}
-  .checks{list-style:none;margin-top:18px}
-  .checks li{padding:10px 0 10px 40px;position:relative;font-size:18px}
-  .checks li::before{content:"";position:absolute;left:0;top:11px;width:26px;height:26px;border-radius:50%;background:#2E6B34 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>') center/13px no-repeat;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
-  .lineup{background:#fff}
-  .lineup .center{text-align:center;max-width:720px;margin:0 auto 30px}
-  .lineup .img{background:#F5E2C4;overflow:hidden}
-  .lineup .img img{width:100%;height:330px;object-fit:cover;object-position:50% 58%}
-  .vgrid{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:22px}
-  .vgrid li{background:var(--bg);border-radius:20px;padding:14px 14px 12px;text-align:center;font-size:15px}
-  .vgrid b{display:block;font-size:17px}
-  .vgrid span{color:var(--muted)}
-  .vgrid img{width:100%;max-width:130px;height:110px;object-fit:contain;margin:0 auto 8px;display:block}
-  .gift{background:#FDEBE7}
-  .herbband{background:var(--herb)}
-  .herbband .eyebrow,.herbband .sub{color:var(--ink)}
-  /* wholesale */
-  .wholesale{background:var(--sun-tint);padding:80px 0}
-  .terms{list-style:none;margin:18px 0}
-  .terms li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:2px dashed #E7CF95}
-  .terms b{color:var(--ink);white-space:nowrap}
-  .wholesale .art{margin-top:28px}
-  .wform{background:var(--card);padding:28px;border-radius:34px;box-shadow:inset 0 -6px 0 rgba(38,33,26,.06),0 14px 30px rgba(38,33,26,.10)}
-  .wform h3{font-size:28px;margin-bottom:4px}
-  .wform .hint{font-size:15px;color:var(--muted);margin-bottom:16px}
-  .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
-  .fgrid .full{grid-column:1/-1}
-  .wform label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
-  .wform label .req{color:var(--ink)}
-  .wform input,.wform select,.wform textarea{width:100%;font:inherit;font-size:16px;padding:11px 14px;border:2px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink)}
-  .wform input:focus,.wform select:focus,.wform textarea:focus{outline:none;border-color:var(--sun);box-shadow:0 0 0 3px var(--sun-tint)}
-  .wform textarea{min-height:84px;resize:vertical}
-  .wform .btn{width:100%;margin-top:18px}
-  .wform .btn[disabled]{opacity:.6;cursor:wait}
-  .wform .fine{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
-  .wform .err{color:var(--ink);font-size:14px;margin-top:10px;display:none}
-  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-  .wdone{display:none;text-align:center;padding:10px 4px}
-  .wdone h3{font-size:30px;margin-bottom:8px}
-  .wdone p{color:var(--muted);margin-bottom:18px}
-  /* faq */
-  .faq{padding:80px 0}
-  .faq .inner{max-width:760px;margin:0 auto}
-  .faq h2{text-align:center;margin-bottom:24px}
-  .faq details{background:#fff;padding:18px 24px;margin-bottom:14px;border-radius:28px;box-shadow:inset 0 -5px 0 rgba(38,33,26,.06),0 10px 22px rgba(38,33,26,.08)}
-  .faq summary{font-weight:600;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::after{content:"+";color:var(--ink);font-family:'Lilita One',serif;font-size:26px;line-height:1}
-  .faq details[open] summary::after{content:"−"}
-  .faq p{margin-top:10px;color:var(--muted);font-size:16px}
-  /* footer */
-  .final{background:var(--ketchup);color:#FFF6E3;text-align:center;padding:70px 24px 56px;border-radius:48px 48px 0 0}
-  .final .logo{display:block;width:min(380px,80%);margin:0 auto 14px;color:var(--sun)}
-  .final .logo svg{width:100%;height:auto;display:block}
-  .final p{max-width:460px;margin:0 auto 22px;opacity:.95}
-  .final .btn{background:#FFF6E3;color:var(--ink);box-shadow:0 5px 0 rgba(0,0,0,.2)}
-  footer{background:var(--ketchup);color:#FFE9D6;text-align:center;font-size:13.5px;padding:0 24px 100px}
-  footer a{color:inherit}
-  .stickycta{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid var(--line);display:none;z-index:50}
-  @media (max-width:900px){
-    .hero .wrap,.split{grid-template-columns:1fr;gap:28px}
-    .split.flip .art{order:0}
-    .values .grid{grid-template-columns:1fr 1fr}
-    .vgrid{grid-template-columns:1fr 1fr}
-    .band,.wholesale,.faq{padding:56px 0}
-    .lineup .img img{height:200px}
-  }
-  @media (max-width:640px){
-    .navlinks{gap:14px}
-    .navlinks .tlink.ws,.top .btn,.navlong{display:none}
-    .brand svg{height:32px}
-    .fgrid{grid-template-columns:1fr}
-    .wform{padding:22px 18px}
-    .vcard img{width:110px}
-    .stickycta{display:block}.stickycta .btn{display:block}
-  }
+:root{
+  --cream:#FBEBDB; --paper:#FDF2E0; --red:#EA2527; --red-deep:#C21A1C; --sun:#FCD105; --leaf:#55AB45;
+  --forest:#036133; --forest-deep:#024826; --carrot:#F4702A; --sky:#66B4E0; --sage:#EAEACE; --ink:#1E2A1F; --muted:#5B5A4C;
+  --display:'Fraunces', 'Cooper Black', Georgia, serif; --body:'Lora', Georgia, serif;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--display);font-weight:900;font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1.02;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(44px,5.6vw,80px);color:var(--forest)}
+h2{font-size:clamp(34px,4.2vw,58px);color:var(--forest)}
+h3{font-size:26px}
+.eyebrow{font-family:var(--body);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-family:var(--body);font-weight:700;font-size:17px;padding:15px 28px;border-radius:999px;border:3px solid var(--red);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:var(--red-deep);border-color:var(--red-deep)}
+.btn.ghost{background:transparent;color:var(--forest);border-color:var(--forest)}
+.btn.ghost:hover{background:var(--forest);color:#fff}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:var(--ink)}
 
-  /* Full-bleed scenes (Jared, Nov 2 2026). Rules: the Happy Farmer is never under the copy card; on phones the image is never cropped. */
-  .bleed{padding:0!important;background:none!important}
-  .bleed .wrap{display:block;max-width:none;padding:0;position:relative}
-  .bleed .art{margin:0}
-  .bleed .art a{display:block}
-  .bleed .art img{width:100%;height:auto;max-width:none;border-radius:0;filter:none;box-shadow:none;display:block}
-  .bleed .copy{background:#fff;padding:28px 24px 36px}
-  .hero.bleed .copy h1{margin-top:4px}
-  .hero.bleed .cta-row{margin-top:14px}
-  @media (min-width:901px){
-    .bleed .art img{height:78vh;min-height:540px;max-height:900px;object-fit:cover}
-    .hero.bleed .art img{height:auto;max-height:none;aspect-ratio:16/9;object-fit:cover;object-position:center}  /* panoramic hero, no cropping needed at 2:1 */
-    .farmerband.bleed .art img{object-position:center 62%}                   /* farmer bottom-left */
-    .gift.bleed .art img{object-position:center 58%}                         /* farmer left */
-    .herbband.bleed .art img{object-position:center 60%}                     /* farmer centre-left */
-    .bleed .copy{position:absolute;z-index:2;bottom:48px;max-width:520px;width:40vw;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);padding:30px 32px;border-radius:26px;box-shadow:0 18px 40px rgba(38,33,26,.18)}
-    .hero.bleed .copy{left:5vw;max-width:560px;width:42vw}                   /* farmer is on the right */
-    .farmerband.bleed .copy,.gift.bleed .copy,.herbband.bleed .copy{right:5vw;left:auto}  /* farmer is on the left */
-  }
-  @media (min-width:901px) and (max-width:1180px){.bleed .copy{width:44vw;bottom:32px}}
+/* announcement */
+.announce{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.announce .track{display:inline-flex;gap:48px;padding:10px 0;animation:marq 38s linear infinite}
+.announce span::after{content:"\2605";color:var(--sun);margin-left:48px}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.announce .track{animation:none}}
 
-  .steps{padding:72px 0;background:#fff}
-  .steps .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
-  .steps .step{background:var(--tile);border-radius:26px;padding:0 0 22px;text-align:center;overflow:hidden}
-  .steps .step img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:16px}
-  .steps .step b{display:block;font-size:20px;margin:0 18px 4px}
-  .steps .step p{color:var(--muted);font-size:15px;margin:0 18px}
-  .steps .num{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;border-radius:999px;padding:2px 12px;font-size:13px;margin-bottom:8px}
-  @media (max-width:900px){.steps{padding:48px 0}.steps .grid{grid-template-columns:1fr}}
+/* header */
+header.site{background:var(--cream);border-bottom:2px solid var(--red)}
+header.site .wrap{display:flex;align-items:center;gap:28px;padding-top:14px;padding-bottom:14px}
+.logo{color:var(--red);width:170px;flex:none}
+.logo svg{width:100%;height:auto;display:block}
+nav.main{display:flex;gap:26px;flex:1;justify-content:center;font-weight:600;font-size:16px}
+nav.main a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.main a:hover{border-color:var(--red)}
+.pill{background:var(--sun);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+header.site .btn{padding:11px 22px;font-size:15px}
+
+/* hero */
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hero .art{width:100%;aspect-ratio:1672/941;max-height:760px;object-fit:cover;object-position:right center}
+.hero .copy{position:absolute;inset:0;display:flex;align-items:center}
+.hero .copy .inner{max-width:560px}
+.hero .sub{font-size:21px;color:var(--ink);margin:18px 0 28px;max-width:440px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+
+/* badges */
+.badges{background:var(--paper);padding:56px 0 30px}
+.badges .row{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+.badge{display:flex;flex-direction:column;align-items:center}
+.badge .shape{width:150px;height:150px;display:grid;place-items:center;position:relative}
+.badge .shape svg{position:absolute;inset:0;width:100%;height:100%}
+.badge .shape b{position:relative;font-family:var(--display);font-weight:900;font-size:40px;line-height:1;color:var(--ink)}
+.badge .shape b small{display:block;font-size:15px;font-family:var(--body);letter-spacing:.06em}
+.badge p{margin:14px 0 0;font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:var(--forest)}
+
+/* kits */
+.kits{padding:70px 0 90px}
+.kits .head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+.kits .head p{max-width:420px;margin:0;color:var(--muted)}
+.kitgrid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.kit{border-radius:34px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:transform .2s}
+.kit:hover{transform:translateY(-4px)}
+.kit .tile{padding:44px 30px 30px;display:grid;place-items:center;min-height:440px;position:relative}
+.kit .tile img{max-height:380px;width:auto;filter:drop-shadow(0 22px 26px rgba(0,0,0,.25))}
+.kit.veg .tile{background:var(--sun)}
+.kit.herb .tile{background:var(--leaf)}
+.kit .tag{position:absolute;top:22px;left:22px;background:var(--paper);color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.kit .info{background:#fff;padding:26px 30px 30px;flex:1;display:flex;flex-direction:column;gap:6px}
+.kit .info h3{color:var(--forest)}
+.kit .info p{margin:0 0 16px;color:var(--muted)}
+.kit .info .btn{align-self:flex-start;margin-top:auto}
+
+/* inside */
+.inside{background:var(--sage);padding:90px 0}
+.inside .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.inside img{border-radius:30px}
+.inside ul{list-style:none;padding:0;margin:22px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:6px 22px}
+.inside li{padding-left:24px;position:relative;font-size:17px}
+.inside li::before{content:"";position:absolute;left:0;top:10px;width:11px;height:11px;border-radius:50%;background:var(--red)}
+.inside li em{color:var(--muted);font-style:normal}
+
+/* tony */
+.tony{background:var(--forest);color:var(--paper);padding:100px 0;position:relative;overflow:hidden}
+.tony .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.tony h2{color:var(--sun)}
+.tony p{font-size:19px;max-width:560px}
+.tony .eyebrow{color:var(--sun)}
+.tony .art{position:relative}
+.tony .art .badgeimg{width:min(420px,100%);border-radius:50%;margin:0 auto;box-shadow:0 0 0 14px var(--forest-deep)}
+.tony .notes{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.tony .notes span{border:2px solid var(--sun);color:var(--sun);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+
+/* pillars */
+.pillars{padding:100px 0}
+.pillars .center{text-align:center;max-width:760px;margin:0 auto 46px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.pcard{border-radius:28px;padding:30px 26px 32px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:300px;transition:transform .2s}
+.pcard:hover{transform:translateY(-4px)}
+.pcard h3{font-size:44px}
+.pcard p{margin:0;flex:1}
+.pcard .go{font-weight:700}
+.pcard.grow{background:var(--leaf);color:#fff}.pcard.grow h3{color:var(--sun)}
+.pcard.disc{background:var(--sky);color:var(--ink)}.pcard.disc h3{color:var(--forest)}
+.pcard.enjoy{background:var(--carrot);color:#fff}.pcard.enjoy h3{color:var(--paper)}
+.pcard.share{background:var(--sun);color:var(--ink)}.pcard.share h3{color:var(--red)}
+
+/* grow scene */
+.scene{background:#F9EFE5;padding:0}
+.scene .grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:80px 0}
+.scene img{width:100%;max-width:560px;margin:0 auto}
+.grid>*,.kitgrid>*,.pgrid>*{min-width:0}
+
+/* compare */
+.compare{padding:100px 0;background:var(--paper)}
+.compare .center{text-align:center;margin-bottom:40px}
+.ctable{width:100%;max-width:960px;margin:0 auto;border-collapse:separate;border-spacing:0;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 18px 40px rgba(30,42,31,.08)}
+.ctable th,.ctable td{padding:18px 22px;text-align:left;border-bottom:1px solid #EFE3CC;font-size:17px}
+.ctable thead th{font-family:var(--display);font-weight:900;font-size:22px}
+.ctable thead th.us{background:var(--red);color:#fff}
+.ctable td.us{background:#FFF5EE;font-weight:600}
+.ctable tr:last-child td{border-bottom:0}
+.yes{color:var(--forest);font-weight:700}.no{color:#9A8F7C}
+
+/* faq */
+.faq{background:var(--sun);padding:100px 0}
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.faq h2{color:var(--forest)}
+.faq details{background:var(--paper);border-radius:20px;margin-bottom:14px;padding:4px 24px}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:19px;padding:18px 30px 18px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:30px;font-family:var(--display);color:var(--red)}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{margin:0 0 20px}
+
+/* club */
+.club{background:var(--paper);padding:90px 0;text-align:center}
+.club p.sub{max-width:560px;margin:14px auto 26px}
+
+/* wholesale */
+.ws{background:var(--red);color:#fff;padding:70px 0}
+.ws .grid{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.ws h2{color:var(--sun)}
+.ws p{margin:10px 0 0;max-width:560px}
+
+footer.site{background:var(--forest-deep);color:var(--paper);padding:60px 0 90px}
+footer.site .grid{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:40px}
+footer.site .logo{color:var(--sun);width:190px}
+footer.site h4{font-family:var(--body);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);margin:0 0 12px}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:16px}
+footer.site a{text-decoration:none}footer.site a:hover{text-decoration:underline}
+footer.site .fine{margin-top:44px;font-size:14px;opacity:.75}
+
+.stickycta{display:none}
+@media (max-width:980px){
+  nav.main{display:none}
+  header.site .wrap{justify-content:space-between}
+  .hero .art{aspect-ratio:5/4;height:auto;max-height:none;object-fit:cover;object-position:80% 40%}
+  .hero .copy{position:static;background:var(--cream);padding:8px 0 44px}
+  .hero{display:flex;flex-direction:column-reverse}
+  .badges .row{grid-template-columns:repeat(2,1fr);gap:30px 10px}
+  .kitgrid,.inside .grid,.tony .grid,.scene .grid,.faq .grid,footer.site .grid{grid-template-columns:1fr}
+  .pgrid{grid-template-columns:1fr 1fr}
+  .kits .head{flex-direction:column;align-items:start}
+  .tony .art{order:-1}
+  .ctable th,.ctable td{padding:14px 12px;font-size:15px}
+  .stickycta{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:50;transform:translateY(140%);transition:transform .25s}
+  .stickycta.on{transform:none}
+  .pcard{min-height:0}
+  .stickycta .btn{width:100%;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .wrap{padding:0 20px}
+  .logo{width:130px}
+  .badge .shape{width:128px;height:128px}
+  .badge .shape b{font-size:34px}
+  .pgrid{grid-template-columns:1fr}
+  .inside ul{grid-template-columns:1fr}
+  .kit .tile{min-height:340px}.kit .tile img{max-height:290px}
+}
 </style>
 </head>
 <body>
+<div class="announce" aria-label="Announcements"><div class="track">
+  <span>10 curated varieties in every kit</span><span>1,000+ lab-tested seeds</span><span>24-page grow guide included</span><span>Meet Tony, our guide to discovery</span><span>The Herb Garden Kit is coming soon</span>
+  <span aria-hidden="true">10 curated varieties in every kit</span><span aria-hidden="true">1,000+ lab-tested seeds</span><span aria-hidden="true">24-page grow guide included</span><span aria-hidden="true">Meet Tony, our guide to discovery</span><span aria-hidden="true">The Herb Garden Kit is coming soon</span>
+</div></div>
 
-<header><div class="wrap top">
-  <a class="brand" href="#" aria-label="Happy Seeds home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2496 587" role="img" aria-label="Happy Seeds"><g transform="translate(0.000000,587.000000) scale(0.100000,-0.100000)" fill="currentColor"><path d="M5500 5763 c-397 -46 -877 -503 -1237 -1180 -123 -230 -407 -845 -455 -983 -4 -12 -68 -24 -284 -54 -154 -21 -286 -42 -296 -47 -9 -5 -55 -15 -103 -23 l-87 -14 6 45 c7 55 130 384 233 628 87 203 214 457 357 713 113 202 135 268 117 348 -26 117 -109 179 -236 178 -78 0 -122 -18 -250 -99 -101 -64 -304 -153 -411 -181 -147 -37 -253 -40 -568 -14 -418 34 -579 13 -846 -109 -418 -192 -672 -525 -687 -901 -20 -477 365 -812 821 -715 189 40 405 212 495 395 130 264 68 442 -124 354 -220 -101 -385 115 -276 360 39 90 184 208 299 243 136 42 370 20 640 -62 46 -13 134 -30 197 -36 l113 -12 -83 -126 c-160 -243 -269 -452 -429 -816 -136 -311 -129 -299 -205 -349 -138 -92 -176 -158 -176 -306 0 -85 3 -101 29 -152 l29 -57 -33 -93 c-132 -370 -293 -677 -406 -777 -56 -49 -157 -101 -196 -101 -66 0 -143 52 -179 122 -55 108 17 283 138 336 142 61 180 218 76 313 -329 302 -970 36 -1247 -517 -143 -286 -178 -656 -89 -939 106 -334 366 -585 698 -672 145 -37 355 -37 500 0 438 114 829 502 1081 1071 113 256 196 521 387 1235 l33 125 270 47 c148 26 280 51 294 57 33 13 170 35 176 29 3 -3 -53 -184 -124 -404 -199 -609 -235 -770 -236 -1063 -1 -359 86 -592 304 -811 127 -128 166 -152 340 -209 218 -71 382 -53 612 67 189 99 373 350 339 463 -23 77 -84 91 -191 44 -98 -43 -250 -43 -329 1 -151 83 -221 260 -229 578 -9 380 80 828 273 1372 65 182 73 197 123 220 20 10 51 27 67 39 17 12 76 50 133 84 256 154 587 430 813 678 440 483 642 966 550 1316 -52 199 -190 331 -377 358 -70 10 -90 10 -154 3z m109 -579 c60 -50 64 -149 12 -293 -101 -278 -508 -760 -816 -968 -33 -22 -87 -62 -120 -87 -74 -58 -80 -47 -32 61 20 43 56 130 82 193 115 283 330 686 459 857 172 230 322 316 415 237z M16097 5554 c-361 -56 -734 -296 -946 -607 -175 -259 -251 -492 -251 -773 0 -359 132 -656 514 -1157 198 -260 293 -421 343 -584 40 -132 41 -371 0 -486 -94 -269 -328 -423 -589 -387 -321 44 -502 410 -352 709 44 89 87 131 185 182 128 67 161 137 110 237 -66 130 -340 213 -554 167 -228 -48 -375 -112 -532 -230 -493 -371 -665 -970 -426 -1480 93 -199 129 -245 332 -419 346 -298 871 -398 1408 -270 391 93 843 413 1081 764 238 351 343 662 343 1015 0 391 -111 661 -440 1071 -65 82 -166 208 -224 279 -353 439 -435 718 -296 1008 153 322 547 416 677 161 55 -108 27 -185 -87 -239 -138 -65 -187 -131 -187 -255 0 -60 5 -86 25 -130 154 -333 626 -316 903 31 250 315 239 780 -26 1064 -247 264 -629 389 -1011 329z M23460 5137 c-80 -24 -125 -52 -159 -98 -12 -17 -166 -343 -341 -726 -176 -382 -322 -698 -325 -701 -3 -3 -27 17 -53 46 -83 90 -204 129 -372 119 -174 -10 -271 -48 -460 -180 -326 -227 -585 -577 -794 -1073 -81 -192 -147 -269 -371 -433 -167 -122 -189 -135 -345 -201 -175 -75 -210 -83 -318 -78 -167 9 -296 114 -327 265 l-7 33 75 0 c282 0 676 200 931 473 238 254 334 451 344 703 14 368 -220 566 -623 524 -209 -22 -355 -78 -544 -212 -391 -276 -663 -652 -816 -1131 l-38 -118 -112 -98 c-166 -146 -349 -270 -520 -352 -172 -82 -212 -92 -348 -87 -103 3 -103 3 -171 47 -84 55 -112 91 -136 177 -11 38 -20 69 -20 70 0 0 53 4 118 7 125 7 262 35 290 59 9 9 42 23 72 33 226 73 536 331 707 590 265 400 232 824 -75 968 -297 139 -757 10 -1124 -315 -772 -683 -906 -1727 -268 -2080 129 -71 184 -83 385 -82 232 0 407 49 634 176 118 66 464 339 529 418 43 52 48 51 62 -12 60 -261 283 -488 549 -560 99 -27 330 -30 437 -5 225 51 549 239 794 460 l105 95 17 -69 c62 -248 242 -422 479 -460 180 -29 428 94 652 325 26 27 49 47 50 45 2 -2 11 -31 21 -64 52 -172 174 -287 334 -317 93 -17 163 -1 317 76 185 92 338 226 528 464 50 62 91 111 92 110 2 -2 -1 -30 -6 -63 -39 -260 120 -512 378 -602 102 -36 335 -40 443 -9 297 87 518 307 597 596 26 97 24 299 -5 405 -37 138 -83 244 -195 448 -215 391 -229 426 -231 567 -1 111 19 163 77 199 80 49 129 20 157 -93 26 -104 57 -136 130 -136 162 0 254 237 165 425 -174 367 -773 312 -970 -88 -47 -95 -77 -209 -90 -341 -6 -58 -17 -88 -67 -185 -72 -138 -239 -406 -318 -511 -31 -41 -81 -109 -112 -151 -127 -171 -350 -398 -438 -444 -104 -54 -197 3 -175 108 15 70 386 877 1015 2205 376 794 357 738 275 819 l-42 43 -184 -1 c-160 0 -194 -3 -259 -22z m-3131 -1841 c70 -36 67 -178 -6 -306 -138 -240 -395 -427 -625 -455 -69 -9 -70 -5 -37 96 128 394 492 756 668 665z m-1972 -16 c81 -49 49 -247 -63 -379 -15 -18 -39 -51 -54 -73 -37 -55 -207 -189 -294 -232 -114 -56 -286 -87 -286 -52 0 8 14 54 31 103 146 412 491 740 666 633z m3958 -16 c52 -34 59 -166 16 -294 -66 -191 -245 -575 -352 -754 -191 -317 -427 -381 -464 -125 -33 223 206 759 456 1024 151 159 258 205 344 149z m1648 -711 c111 -329 129 -417 109 -534 -14 -83 -61 -179 -99 -207 -97 -69 -230 -35 -249 63 -8 44 0 66 48 133 105 150 -63 264 -246 167 -37 -19 -71 -35 -77 -35 -17 0 0 41 46 110 74 111 136 218 245 423 80 150 107 193 115 183 6 -8 55 -144 108 -303z M10416 3734 c-72 -16 -160 -53 -233 -99 l-43 -26 0 31 c0 59 -55 100 -131 100 -151 0 -402 -21 -430 -36 -40 -20 -85 -113 -273 -562 -225 -537 -292 -659 -438 -798 -67 -63 -244 -192 -252 -183 -2 2 26 72 61 154 150 349 207 569 207 810 1 177 -13 244 -76 369 -131 259 -479 328 -742 147 -57 -39 -62 -39 -70 7 -13 86 -46 96 -292 82 -308 -16 -291 -4 -408 -291 -46 -112 -133 -326 -193 -474 -151 -370 -196 -457 -304 -585 -237 -284 -476 -450 -572 -398 -59 31 -61 87 -8 229 35 94 375 880 499 1154 87 191 96 265 42 319 -19 19 -32 21 -168 21 -81 0 -192 -4 -247 -9 -109 -9 -121 -16 -198 -116 l-26 -35 -68 66 c-182 179 -400 175 -690 -13 -600 -388 -1029 -1379 -828 -1914 93 -246 298 -359 549 -300 134 32 321 153 435 283 23 25 43 44 44 42 2 -2 15 -35 30 -74 55 -142 137 -212 277 -237 78 -13 195 2 282 37 71 29 259 153 355 234 l72 61 -33 -98 c-18 -53 -96 -252 -174 -442 -388 -954 -368 -893 -302 -952 35 -32 78 -35 317 -18 162 11 205 22 248 63 34 33 218 449 476 1075 l104 253 34 -38 c104 -117 127 -137 185 -164 201 -94 476 -38 697 142 90 74 82 69 199 108 115 39 283 117 359 169 31 21 62 42 69 46 15 9 20 22 -183 -469 -501 -1213 -462 -1100 -401 -1161 l34 -34 163 0 c188 0 280 16 348 58 l45 27 273 635 c150 349 277 645 283 658 10 23 11 23 49 -25 239 -303 715 -246 1010 122 l50 63 124 41 c69 23 133 51 142 61 16 17 217 140 230 140 3 0 5 -37 5 -82 1 -284 141 -470 368 -485 130 -9 283 35 370 107 30 25 72 40 72 27 0 -54 -109 -285 -202 -427 -209 -319 -460 -510 -723 -551 -191 -29 -315 40 -315 175 0 98 35 133 147 146 112 12 157 66 138 166 -11 59 -106 149 -173 163 -146 30 -268 -12 -409 -143 -215 -199 -216 -555 -4 -766 165 -164 352 -228 641 -217 195 7 290 32 491 130 336 163 619 463 867 917 93 171 666 1441 958 2126 138 324 149 366 107 422 -39 52 -49 54 -288 47 -340 -10 -305 22 -494 -453 -208 -523 -340 -795 -487 -1005 -170 -244 -321 -350 -394 -277 -74 74 -33 195 414 1224 159 367 164 380 145 434 -23 66 -49 71 -306 63 -319 -11 -276 36 -523 -581 -218 -546 -264 -634 -394 -769 -90 -92 -156 -145 -156 -124 0 4 36 97 80 208 84 213 121 335 145 480 86 525 -176 877 -589 789z m-4545 -480 c58 -29 75 -126 43 -247 -46 -178 -262 -648 -378 -822 -123 -184 -222 -265 -324 -265 -194 0 -182 294 29 720 226 456 472 696 630 614z m2289 -17 c103 -52 95 -238 -25 -552 -195 -513 -479 -830 -662 -737 -125 64 -88 238 172 797 110 236 284 465 375 492 49 15 110 15 140 0z m2131 -3 c70 -36 86 -149 44 -319 -101 -413 -364 -859 -564 -958 -99 -49 -188 -30 -225 48 -45 94 2 250 214 710 182 396 386 595 531 519z"/></g></svg></a>
-  <nav class="navlinks" aria-label="Main"><a class="tlink" href="herb-kit.html">Herb Kit <span class="newpill">NEW</span></a><a class="tlink" href="blog/">Blog</a><a class="tlink" href="planting/">Planting<span class="navlong"> by State</span></a><a class="tlink ws" href="wholesale/">Wholesale</a><a class="tlink ws" href="about/">About</a><a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a></nav>
+<header class="site"><div class="wrap">
+  <a class="logo" href="/" aria-label="Happy Seeds home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2496 587" role="img" aria-label="Happy Seeds"><g transform="translate(0.000000,587.000000) scale(0.100000,-0.100000)" fill="currentColor"><path d="M5500 5763 c-397 -46 -877 -503 -1237 -1180 -123 -230 -407 -845 -455 -983 -4 -12 -68 -24 -284 -54 -154 -21 -286 -42 -296 -47 -9 -5 -55 -15 -103 -23 l-87 -14 6 45 c7 55 130 384 233 628 87 203 214 457 357 713 113 202 135 268 117 348 -26 117 -109 179 -236 178 -78 0 -122 -18 -250 -99 -101 -64 -304 -153 -411 -181 -147 -37 -253 -40 -568 -14 -418 34 -579 13 -846 -109 -418 -192 -672 -525 -687 -901 -20 -477 365 -812 821 -715 189 40 405 212 495 395 130 264 68 442 -124 354 -220 -101 -385 115 -276 360 39 90 184 208 299 243 136 42 370 20 640 -62 46 -13 134 -30 197 -36 l113 -12 -83 -126 c-160 -243 -269 -452 -429 -816 -136 -311 -129 -299 -205 -349 -138 -92 -176 -158 -176 -306 0 -85 3 -101 29 -152 l29 -57 -33 -93 c-132 -370 -293 -677 -406 -777 -56 -49 -157 -101 -196 -101 -66 0 -143 52 -179 122 -55 108 17 283 138 336 142 61 180 218 76 313 -329 302 -970 36 -1247 -517 -143 -286 -178 -656 -89 -939 106 -334 366 -585 698 -672 145 -37 355 -37 500 0 438 114 829 502 1081 1071 113 256 196 521 387 1235 l33 125 270 47 c148 26 280 51 294 57 33 13 170 35 176 29 3 -3 -53 -184 -124 -404 -199 -609 -235 -770 -236 -1063 -1 -359 86 -592 304 -811 127 -128 166 -152 340 -209 218 -71 382 -53 612 67 189 99 373 350 339 463 -23 77 -84 91 -191 44 -98 -43 -250 -43 -329 1 -151 83 -221 260 -229 578 -9 380 80 828 273 1372 65 182 73 197 123 220 20 10 51 27 67 39 17 12 76 50 133 84 256 154 587 430 813 678 440 483 642 966 550 1316 -52 199 -190 331 -377 358 -70 10 -90 10 -154 3z m109 -579 c60 -50 64 -149 12 -293 -101 -278 -508 -760 -816 -968 -33 -22 -87 -62 -120 -87 -74 -58 -80 -47 -32 61 20 43 56 130 82 193 115 283 330 686 459 857 172 230 322 316 415 237z M16097 5554 c-361 -56 -734 -296 -946 -607 -175 -259 -251 -492 -251 -773 0 -359 132 -656 514 -1157 198 -260 293 -421 343 -584 40 -132 41 -371 0 -486 -94 -269 -328 -423 -589 -387 -321 44 -502 410 -352 709 44 89 87 131 185 182 128 67 161 137 110 237 -66 130 -340 213 -554 167 -228 -48 -375 -112 -532 -230 -493 -371 -665 -970 -426 -1480 93 -199 129 -245 332 -419 346 -298 871 -398 1408 -270 391 93 843 413 1081 764 238 351 343 662 343 1015 0 391 -111 661 -440 1071 -65 82 -166 208 -224 279 -353 439 -435 718 -296 1008 153 322 547 416 677 161 55 -108 27 -185 -87 -239 -138 -65 -187 -131 -187 -255 0 -60 5 -86 25 -130 154 -333 626 -316 903 31 250 315 239 780 -26 1064 -247 264 -629 389 -1011 329z M23460 5137 c-80 -24 -125 -52 -159 -98 -12 -17 -166 -343 -341 -726 -176 -382 -322 -698 -325 -701 -3 -3 -27 17 -53 46 -83 90 -204 129 -372 119 -174 -10 -271 -48 -460 -180 -326 -227 -585 -577 -794 -1073 -81 -192 -147 -269 -371 -433 -167 -122 -189 -135 -345 -201 -175 -75 -210 -83 -318 -78 -167 9 -296 114 -327 265 l-7 33 75 0 c282 0 676 200 931 473 238 254 334 451 344 703 14 368 -220 566 -623 524 -209 -22 -355 -78 -544 -212 -391 -276 -663 -652 -816 -1131 l-38 -118 -112 -98 c-166 -146 -349 -270 -520 -352 -172 -82 -212 -92 -348 -87 -103 3 -103 3 -171 47 -84 55 -112 91 -136 177 -11 38 -20 69 -20 70 0 0 53 4 118 7 125 7 262 35 290 59 9 9 42 23 72 33 226 73 536 331 707 590 265 400 232 824 -75 968 -297 139 -757 10 -1124 -315 -772 -683 -906 -1727 -268 -2080 129 -71 184 -83 385 -82 232 0 407 49 634 176 118 66 464 339 529 418 43 52 48 51 62 -12 60 -261 283 -488 549 -560 99 -27 330 -30 437 -5 225 51 549 239 794 460 l105 95 17 -69 c62 -248 242 -422 479 -460 180 -29 428 94 652 325 26 27 49 47 50 45 2 -2 11 -31 21 -64 52 -172 174 -287 334 -317 93 -17 163 -1 317 76 185 92 338 226 528 464 50 62 91 111 92 110 2 -2 -1 -30 -6 -63 -39 -260 120 -512 378 -602 102 -36 335 -40 443 -9 297 87 518 307 597 596 26 97 24 299 -5 405 -37 138 -83 244 -195 448 -215 391 -229 426 -231 567 -1 111 19 163 77 199 80 49 129 20 157 -93 26 -104 57 -136 130 -136 162 0 254 237 165 425 -174 367 -773 312 -970 -88 -47 -95 -77 -209 -90 -341 -6 -58 -17 -88 -67 -185 -72 -138 -239 -406 -318 -511 -31 -41 -81 -109 -112 -151 -127 -171 -350 -398 -438 -444 -104 -54 -197 3 -175 108 15 70 386 877 1015 2205 376 794 357 738 275 819 l-42 43 -184 -1 c-160 0 -194 -3 -259 -22z m-3131 -1841 c70 -36 67 -178 -6 -306 -138 -240 -395 -427 -625 -455 -69 -9 -70 -5 -37 96 128 394 492 756 668 665z m-1972 -16 c81 -49 49 -247 -63 -379 -15 -18 -39 -51 -54 -73 -37 -55 -207 -189 -294 -232 -114 -56 -286 -87 -286 -52 0 8 14 54 31 103 146 412 491 740 666 633z m3958 -16 c52 -34 59 -166 16 -294 -66 -191 -245 -575 -352 -754 -191 -317 -427 -381 -464 -125 -33 223 206 759 456 1024 151 159 258 205 344 149z m1648 -711 c111 -329 129 -417 109 -534 -14 -83 -61 -179 -99 -207 -97 -69 -230 -35 -249 63 -8 44 0 66 48 133 105 150 -63 264 -246 167 -37 -19 -71 -35 -77 -35 -17 0 0 41 46 110 74 111 136 218 245 423 80 150 107 193 115 183 6 -8 55 -144 108 -303z M10416 3734 c-72 -16 -160 -53 -233 -99 l-43 -26 0 31 c0 59 -55 100 -131 100 -151 0 -402 -21 -430 -36 -40 -20 -85 -113 -273 -562 -225 -537 -292 -659 -438 -798 -67 -63 -244 -192 -252 -183 -2 2 26 72 61 154 150 349 207 569 207 810 1 177 -13 244 -76 369 -131 259 -479 328 -742 147 -57 -39 -62 -39 -70 7 -13 86 -46 96 -292 82 -308 -16 -291 -4 -408 -291 -46 -112 -133 -326 -193 -474 -151 -370 -196 -457 -304 -585 -237 -284 -476 -450 -572 -398 -59 31 -61 87 -8 229 35 94 375 880 499 1154 87 191 96 265 42 319 -19 19 -32 21 -168 21 -81 0 -192 -4 -247 -9 -109 -9 -121 -16 -198 -116 l-26 -35 -68 66 c-182 179 -400 175 -690 -13 -600 -388 -1029 -1379 -828 -1914 93 -246 298 -359 549 -300 134 32 321 153 435 283 23 25 43 44 44 42 2 -2 15 -35 30 -74 55 -142 137 -212 277 -237 78 -13 195 2 282 37 71 29 259 153 355 234 l72 61 -33 -98 c-18 -53 -96 -252 -174 -442 -388 -954 -368 -893 -302 -952 35 -32 78 -35 317 -18 162 11 205 22 248 63 34 33 218 449 476 1075 l104 253 34 -38 c104 -117 127 -137 185 -164 201 -94 476 -38 697 142 90 74 82 69 199 108 115 39 283 117 359 169 31 21 62 42 69 46 15 9 20 22 -183 -469 -501 -1213 -462 -1100 -401 -1161 l34 -34 163 0 c188 0 280 16 348 58 l45 27 273 635 c150 349 277 645 283 658 10 23 11 23 49 -25 239 -303 715 -246 1010 122 l50 63 124 41 c69 23 133 51 142 61 16 17 217 140 230 140 3 0 5 -37 5 -82 1 -284 141 -470 368 -485 130 -9 283 35 370 107 30 25 72 40 72 27 0 -54 -109 -285 -202 -427 -209 -319 -460 -510 -723 -551 -191 -29 -315 40 -315 175 0 98 35 133 147 146 112 12 157 66 138 166 -11 59 -106 149 -173 163 -146 30 -268 -12 -409 -143 -215 -199 -216 -555 -4 -766 165 -164 352 -228 641 -217 195 7 290 32 491 130 336 163 619 463 867 917 93 171 666 1441 958 2126 138 324 149 366 107 422 -39 52 -49 54 -288 47 -340 -10 -305 22 -494 -453 -208 -523 -340 -795 -487 -1005 -170 -244 -321 -350 -394 -277 -74 74 -33 195 414 1224 159 367 164 380 145 434 -23 66 -49 71 -306 63 -319 -11 -276 36 -523 -581 -218 -546 -264 -634 -394 -769 -90 -92 -156 -145 -156 -124 0 4 36 97 80 208 84 213 121 335 145 480 86 525 -176 877 -589 789z m-4545 -480 c58 -29 75 -126 43 -247 -46 -178 -262 -648 -378 -822 -123 -184 -222 -265 -324 -265 -194 0 -182 294 29 720 226 456 472 696 630 614z m2289 -17 c103 -52 95 -238 -25 -552 -195 -513 -479 -830 -662 -737 -125 64 -88 238 172 797 110 236 284 465 375 492 49 15 110 15 140 0z m2131 -3 c70 -36 86 -149 44 -319 -101 -413 -364 -859 -564 -958 -99 -49 -188 -30 -225 48 -45 94 2 250 214 710 182 396 386 595 531 519z"/></g></svg></a>
+  <nav class="main" aria-label="Main">
+    <a href="#kits">Shop the Kits</a>
+    <a href="herb-kit.html">Herb Kit<span class="pill">SOON</span></a>
+    <a href="blog/">Field Notes</a>
+    <a href="planting/">Planting Calendars</a>
+    <a href="wholesale/">Wholesale</a>
+    <a href="about/">About</a>
+  </nav>
+  <a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a>
 </div></header>
 
-<section class="hero bleed">
-  <div class="wrap">
-    <div class="copy">
-      <p class="eyebrow">Veggie Garden Kit · 10 Seed Packets</p>
-      <h1>Grow something <em>happy.</em></h1>
-      <p class="sub">10 curated varieties, 1,000+ seeds, and a 24-page grow guide that walks you from packet to plate, in a keepsake box made to be gifted. The Happy Farmer will show you the way.</p>
-      <div class="cta-row">
-        <a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a>
-      </div>
-    </div>
-    <div class="art"><picture><source media="(min-width:901px)" srcset="media/site/farmer/farmer-hero-wide-1x.webp 1x, media/site/farmer/farmer-hero-wide.webp 2x" width="3200" height="1800"><img class="cut" src="media/site/farmer/farmer-hero.webp" srcset="media/site/farmer/farmer-hero.webp 1x, media/site/farmer/farmer-hero@2x.webp 2x" width="1448" height="1086" alt="Claymation scene: the Happy Farmer, a tiny clay farmer with a hummingbird on his hat, watering seedlings under giant tomato plants, kale and a sunflower" fetchpriority="high"></picture></div>
-  </div>
+<section class="hero" aria-label="Grow something wonderful">
+  <img class="art" src="media/site/home/hero-tony.webp" srcset="media/site/home/hero-tony.webp 836w, media/site/home/hero-tony@2x.webp 1672w" sizes="100vw" width="1672" height="941" alt="Tony, the Happy Seeds farmer, relaxing against a tomato plant with a wheat sprig in his mouth while a hummingbird visits a flower" fetchpriority="high">
+  <div class="copy"><div class="wrap" style="width:100%"><div class="inner">
+    <p class="eyebrow">Rooted in curiosity</p>
+    <h1>Grow something wonderful.</h1>
+    <p class="sub">Beautiful seed kits, stories behind your food, and a farmer named Tony to show you the way.</p>
+    <div class="ctas"><a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop the Veggie Kit</a><a class="btn ghost" href="herb-kit.html">Meet the Herb Kit</a></div>
+  </div></div></div>
 </section>
 
-<section class="values" aria-label="What you get">
-  <div class="wrap grid">
-    <div class="vcard clay"><img src="media/site/icon-varieties.webp" width="320" height="320" alt="" loading="lazy"><div class="n">10</div><p>Curated varieties</p></div>
-    <div class="vcard clay"><img src="media/site/icon-guide.webp" width="320" height="320" alt="" loading="lazy"><div class="n">24</div><p>Page grow guide</p></div>
-    <div class="vcard clay"><img src="media/site/icon-box.webp" width="320" height="320" alt="" loading="lazy"><div class="n">1</div><p>Keepsake box</p></div>
-    <div class="vcard clay"><img src="media/site/icon-seeds.webp" width="320" height="320" alt="" loading="lazy"><div class="n">1,000+</div><p>Seeds</p></div>
-  </div>
-</section>
+<section class="badges" aria-label="What's in every kit"><div class="wrap row">
+  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#FCD105"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>10</b></div><p>Curated varieties</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#F9B9C8"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>1,000<small>+ SEEDS</small></b></div><p>Lab tested</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#C9B8F0"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>24<small>PAGES</small></b></div><p>Grow guide</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#9FD98F"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>100%<small>NON-GMO</small></b></div><p>All natural</p></div>
+</div></section>
 
-<section class="band farmerband bleed" id="happy-farmer">
-  <div class="wrap">
-    <div class="copy">
-      <p class="eyebrow">Meet the Happy Farmer</p>
-      <h2>Small farmer. Big plants.</h2>
-      <p class="sub">He is the little clay farmer from our logo, hummingbird and all, and he lives inside the world of the plants: sowing, watering, and admiring whatever is coming up. Every packet in the box starts the same way his garden does, with one seed and a little patience.</p>
-      <div class="cta-row"><a class="btn" href="grow/">Track your own plants free</a> <a class="btn" href="blog/how-to-start-a-vegetable-garden-for-beginners/">Start your first garden</a></div>
-    </div>
-    <div class="art"><img class="cut" src="media/site/farmer/farmer-sprout-wide.webp" srcset="media/site/farmer/farmer-sprout-wide.webp 1x, media/site/farmer/farmer-sprout-wide@2x.webp 2x" width="1200" height="900" loading="lazy" alt="Claymation scene: the Happy Farmer sitting on the edge of a seed tray, looking up at a giant seedling in a greenhouse"></div>
+<section class="kits" id="kits"><div class="wrap">
+  <div class="head"><div><p class="eyebrow">The collection</p><h2>Two kits. Twenty stories.</h2></div><p>Each keepsake box holds ten paper seed packets, 1,000+ seeds and a grow guide with the history of every variety.</p></div>
+  <div class="kitgrid">
+    <a class="kit veg" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">
+      <div class="tile"><span class="tag">Available now</span><img src="media/site/home/veggie-box.webp" width="800" height="1142" alt="The orange Happy Seeds Veggie Garden Kit box with a tomato vine and Tony's badge on the side"></div>
+      <div class="info"><h3>Veggie Garden Kit</h3><p>Tomato, carrot, cucumber, kale, spinach, beet, turnip, eggplant, pepper and melon.</p><span class="btn">Shop Now</span></div>
+    </a>
+    <a class="kit herb" href="herb-kit.html">
+      <div class="tile"><span class="tag">Coming soon</span><img src="media/site/home/herb-box.webp" width="600" height="854" alt="The green Happy Seeds Herb Garden Kit box with an herb illustration and Tony's badge on the side"></div>
+      <div class="info"><h3>Herb Garden Kit</h3><p>Basil, oregano, sage, rosemary, chives, parsley, cilantro, mint, thyme and dill.</p><span class="btn ghost">Meet the Herb Kit</span></div>
+    </a>
   </div>
-</section>
+</div></section>
 
-<section class="band">
-  <div class="wrap split">
-    <div>
-      <p class="eyebrow">What's inside</p>
-      <h2>Everything a first garden needs.</h2>
-      <ul class="checks">
-        <li><b>10 paper seed packets</b>, 1,000+ seeds</li>
-        <li><b>24-page grow guide</b> for every variety</li>
-        <li><b>Slide-out keepsake box</b> with foam insert</li>
-      </ul>
-    </div>
-    <div class="art"><img class="clay" src="media/site/farmer/farmer-inside.webp" srcset="media/site/farmer/farmer-inside.webp 1x, media/site/farmer/farmer-inside@2x.webp 2x" width="960" height="1200" loading="lazy" alt="Claymation scene: the Happy Seeds box standing upright with its drawer pulled out of the short end, ten colorful seed packets and the grow guide inside, and the Happy Farmer admiring it"></div>
+<section class="inside" id="inside"><div class="wrap grid">
+  <img src="media/site/home/veggie-varieties.webp" width="1041" height="1041" loading="lazy" alt="Ten curated vegetable seed varieties: the orange Veggie Garden box with its ten illustrated seed packets">
+  <div>
+    <p class="eyebrow">What's inside</p>
+    <h2>Ten varieties, each with a story.</h2>
+    <ul>
+      <li>Tomato <em>'Floradade'</em></li><li>Carrot <em>'Danvers 126'</em></li><li>Cucumber <em>'Marketmore 76'</em></li><li>Kale <em>'Red Russian'</em></li><li>Spinach <em>'Bloomsdale'</em></li><li>Beet <em>'Chioggia'</em></li><li>Turnip <em>'Purple Top'</em></li><li>Eggplant <em>'Black Beauty'</em></li><li>Pepper <em>'Anaheim Chili'</em></li><li>Melon <em>'Honeydew Orange'</em></li>
+    </ul>
+    <a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a>
   </div>
-</section>
+</div></section>
 
-<section class="band lineup">
-  <div class="wrap">
-    <div class="center"><p class="eyebrow">The lineup</p><h2>Ten varieties, from classic to conversation piece</h2></div>
-    <ul class="vgrid"><li><img class="cut" src="media/site/veg/tomato.webp" srcset="media/site/veg/tomato.webp 1x, media/site/veg/tomato@2x.webp 2x" width="360" height="360" loading="lazy" alt="Clay model of a Floradade tomato"><b>Tomato</b> <span>'Floradade'</span></li><li><img class="cut" src="media/site/veg/carrot.webp" width="360" height="360" loading="lazy" alt="Clay model of a Danvers 126 carrot"><b>Carrot</b> <span>'Danvers 126'</span></li><li><img class="cut" src="media/site/veg/cucumber.webp" width="360" height="360" loading="lazy" alt="Clay model of a Marketmore 76 cucumber"><b>Cucumber</b> <span>'Marketmore 76'</span></li><li><img class="cut" src="media/site/veg/kale.webp" width="360" height="360" loading="lazy" alt="Clay model of Red Russian kale"><b>Kale</b> <span>'Red Russian'</span></li><li><img class="cut" src="media/site/veg/spinach.webp" width="360" height="360" loading="lazy" alt="Clay model of Bloomsdale spinach"><b>Spinach</b> <span>'Bloomsdale'</span></li><li><img class="cut" src="media/site/veg/beet.webp" width="360" height="360" loading="lazy" alt="Clay model of a Chioggia beet"><b>Beet</b> <span>'Chioggia'</span></li><li><img class="cut" src="media/site/veg/turnip.webp" width="360" height="360" loading="lazy" alt="Clay model of a Purple Top turnip"><b>Turnip</b> <span>'Purple Top'</span></li><li><img class="cut" src="media/site/veg/eggplant.webp" width="360" height="360" loading="lazy" alt="Clay model of a Black Beauty eggplant"><b>Eggplant</b> <span>'Black Beauty'</span></li><li><img class="cut" src="media/site/veg/pepper.webp" width="360" height="360" loading="lazy" alt="Clay model of an Anaheim chili pepper"><b>Pepper</b> <span>'Anaheim Chili'</span></li><li><img class="cut" src="media/site/veg/melon.webp" width="360" height="360" loading="lazy" alt="Clay model of a Honeydew Orange melon"><b>Melon</b> <span>'Honeydew Orange'</span></li></ul>
+<section class="tony" id="tony"><div class="wrap grid">
+  <div>
+    <p class="eyebrow">Our guide to discovery</p>
+    <h2>Meet Tony.</h2>
+    <p>Part farmer, part explorer, part storyteller. Tony knows his way around a garden, and he's endlessly curious about where our food comes from: the history of the tomato, why basil tastes the way it does, what a seed needs to wake up.</p>
+    <p>He doesn't pretend to know everything. He just loves finding out, and he'd like you to come along.</p>
+    <div class="notes"><span>Tony's Field Notes</span><span>Seed Stories</span><span>Grow Along</span><span>Garden to Table</span></div>
   </div>
-</section>
+  <div class="art"><img class="badgeimg" src="media/site/home/tony-badge.webp" width="600" height="600" loading="lazy" alt="Tony in profile with a hummingbird on his hat and a wheat sprig in his mouth"></div>
+</div></section>
 
-<section class="band gift bleed" id="gift">
-  <div class="wrap">
-    <div class="copy">
-      <p class="eyebrow">For giving</p>
-      <h2>The gift that turns into dinner.</h2>
-      <p class="sub">Housewarmings, holidays, and the friend whose apartment could use a windowsill garden. Not sure? Read our guides to <a href="blog/best-seed-gifts/" style="color:var(--ink)">the best seed gifts</a> and <a href="blog/gifts-for-new-gardeners/" style="color:var(--ink)">gifts for new gardeners</a>.</p>
-      <div class="cta-row"><a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Gift the kit</a></div>
-    </div>
-    <div class="art"><img class="cut" src="media/site/farmer/farmer-gift.webp" srcset="media/site/farmer/farmer-gift.webp 1x, media/site/farmer/farmer-gift@2x.webp 2x" width="1448" height="1086" loading="lazy" alt="Claymation scene: the Happy Farmer carrying a small wrapped gift toward giant potted seedlings by a snowy window"></div>
+<section class="pillars"><div class="wrap">
+  <div class="center"><p class="eyebrow">There's more to discover</p><h2>Start in the garden. End up anywhere.</h2></div>
+  <div class="pgrid">
+    <a class="pcard grow" href="blog/how-to-start-a-vegetable-garden-for-beginners/"><h3>Grow</h3><p>Simple, step-by-step guidance from first seed to first harvest.</p><span class="go">Grow along &rarr;</span></a>
+    <a class="pcard disc" href="blog/"><h3>Discover</h3><p>The origins of the food we eat: heirlooms, history and how plants work.</p><span class="go">Read Seed Stories &rarr;</span></a>
+    <a class="pcard enjoy" href="blog/"><h3>Enjoy</h3><p>Garden to table: what to cook with what you grew, season by season.</p><span class="go">Get cooking &rarr;</span></a>
+    <a class="pcard share" href="#club"><h3>Share</h3><p>Show us your first harvest and join the growing challenges.</p><span class="go">Join the club &rarr;</span></a>
   </div>
-</section>
+</div></section>
 
-<section class="steps" id="how-it-works">
-  <div class="wrap">
-    <div class="center"><p class="eyebrow">Packet to plate</p><h2>Three steps. No green thumb needed.</h2></div>
-    <div class="grid">
-      <div class="step"><img src="media/site/farmer/farmer-sowing.webp" srcset="media/site/farmer/farmer-sowing.webp 1x, media/site/farmer/farmer-sowing@2x.webp 2x" width="1200" height="900" loading="lazy" alt="The Happy Farmer sowing seeds into a garden row"><span class="num">1</span><b>Sow a packet</b><p>Pick a variety, follow the depth and spacing in the guide, and water it in.</p></div>
-      <div class="step"><img src="media/site/farmer/farmer-sprout-wide.webp" srcset="media/site/farmer/farmer-sprout-wide.webp 1x, media/site/farmer/farmer-sprout-wide@2x.webp 2x" width="1200" height="900" loading="lazy" alt="The Happy Farmer looking up at a first sprout"><span class="num">2</span><b>Watch it sprout</b><p>Most seeds show in 5 to 14 days. The free Grow Helper reminds you what comes next.</p></div>
-      <div class="step"><img src="media/2026-11/statics/farmer-harvest.jpg" width="1080" height="1350" loading="lazy" alt="The Happy Farmer with a basket of harvested vegetables"><span class="num">3</span><b>Pick dinner</b><p>Ten varieties, from the first kale leaves to a ripe tomato off the vine.</p></div>
-    </div>
-    <div class="center" style="margin-top:28px"><a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a></div>
+<section class="scene"><div class="wrap grid">
+  <img src="media/site/home/tony-carrot.webp" width="600" height="676" loading="lazy" alt="Tony proudly holding up a freshly pulled carrot while a hummingbird flies beside him">
+  <div>
+    <p class="eyebrow">Grow along with Tony</p>
+    <h2>Never grown a thing? Perfect.</h2>
+    <p>Every kit comes with a 24-page grow guide: when to sow, how deep, how much water, and the story of each variety. Our free planting calendars tell you exactly when to start in your zip code.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:24px"><a class="btn" href="planting/">Find your planting dates</a><a class="btn ghost" href="grow/">Try the Grow Helper</a></div>
   </div>
-</section>
+</div></section>
 
-<section class="band herbband bleed" id="herb-kit">
-  <div class="wrap">
-    <div class="art"><a href="herb-kit.html"><img class="clay" src="media/site/farmer/farmer-herbs.webp" srcset="media/site/farmer/farmer-herbs.webp 1x, media/site/farmer/farmer-herbs@2x.webp 2x" width="900" height="900" loading="lazy" alt="Claymation scene: the Happy Farmer walking between giant potted herbs: basil, chives, dill, rosemary and mint"></a></div>
-    <div class="copy">
-      <p class="eyebrow">New · Coming soon</p>
-      <h2>Meet the Herb Garden Kit</h2>
-      <p class="sub">Ten culinary herbs in the same keepsake box. Perfect to grow year round, and easy apartment growing.</p>
-      <div class="cta-row"><a class="btn" href="herb-kit.html">See the herb kit</a></div>
-    </div>
-  </div>
-</section>
+<section class="compare"><div class="wrap">
+  <div class="center"><p class="eyebrow">Why a kit?</p><h2>More than a rack of seed packets.</h2></div>
+  <table class="ctable">
+    <thead><tr><th></th><th class="us">Happy Seeds kit</th><th>Loose seed packets</th></tr></thead>
+    <tbody>
+      <tr><td>Varieties chosen to work together</td><td class="us yes">10, curated</td><td class="no">You pick, you guess</td></tr>
+      <tr><td>Grow guide with every variety</td><td class="us yes">24 pages</td><td class="no">Back of the packet</td></tr>
+      <tr><td>The story behind each seed</td><td class="us yes">Included</td><td class="no">No</td></tr>
+      <tr><td>Lab tested for purity and germination</td><td class="us yes">Yes</td><td class="no">Varies</td></tr>
+      <tr><td>Ready to give as a gift</td><td class="us yes">Keepsake box</td><td class="no">No</td></tr>
+    </tbody>
+  </table>
+  <p style="text-align:center;margin-top:24px"><a href="blog/seed-kit-vs-seed-packets/" style="font-weight:700">Read the full comparison &rarr;</a></p>
+</div></section>
 
-<section class="wholesale" id="wholesale">
-  <div class="wrap split">
-    <div>
-      <p class="eyebrow">For shops &amp; garden centers</p>
-      <h2>Carry Happy Seeds in your store</h2>
-      <p class="sub">We like partnering with boutique stores, plant shops and garden centers. A gift-ready kit with the footprint of a paperback: no seed rack, no wall of packets.</p>
-      <div class="cta-row"><a class="btn" href="wholesale/">See the wholesale menu</a></div>
-      <p class="assure">Questions? Email <a href="mailto:hello@growhappyseeds.com" style="color:var(--ink)">hello@growhappyseeds.com</a></p>
-    </div>
-    <div class="art"><img class="cut" src="media/site/farmer/farmer-wholesale.webp" srcset="media/site/farmer/farmer-wholesale.webp 1x, media/site/farmer/farmer-wholesale@2x.webp 2x" width="1600" height="1067" loading="lazy" alt="Claymation scene: three Happy Seeds boxes on a garden-shop counter with the Happy Farmer admiring giant potted seedlings"></div>
-  </div>
-</section>
-
-<section class="faq">
-  <div class="wrap inner">
-    <h2>Common questions</h2>
-    <details><summary>What is in the Happy Seeds Veggie Garden Kit?</summary><p>Ten paper seed packets with 1,000+ seeds (Tomato 'Floradade', Carrot 'Danvers 126', Cucumber 'Marketmore 76', Kale 'Red Russian', Spinach 'Bloomsdale', Beet 'Chioggia', Turnip 'Purple Top', Eggplant 'Black Beauty', Pepper 'Anaheim Chili' and Melon 'Honeydew Orange'), a 24-page grow guide, and a slide-out keepsake box with a foam insert. It costs $24.99, which works out to $2.50 per packet.</p></details>
+<section class="faq" id="faq"><div class="wrap grid">
+  <div><p class="eyebrow" style="color:var(--forest)">Good to know</p><h2>Questions, answered.</h2></div>
+  <div><details><summary>What is in the Happy Seeds Veggie Garden Kit?</summary><p>Ten paper seed packets with 1,000+ seeds (Tomato 'Floradade', Carrot 'Danvers 126', Cucumber 'Marketmore 76', Kale 'Red Russian', Spinach 'Bloomsdale', Beet 'Chioggia', Turnip 'Purple Top', Eggplant 'Black Beauty', Pepper 'Anaheim Chili' and Melon 'Honeydew Orange'), a 24-page grow guide, and a slide-out keepsake box with a foam insert. It costs $24.99, which works out to $2.50 per packet.</p></details>
     <details><summary>Is this good for total beginners?</summary><p>It was built for them. Every variety comes with step-by-step instructions in the grow guide, and the ten vegetables were chosen for reliability, not difficulty.</p></details>
 <details><summary>Are the seeds non-GMO?</summary><p>Yes. Every seed is <a href="/blog/non-gmo-vs-heirloom-vs-organic-seeds/">non-GMO and open-pollinated</a>, and every lot is lab tested, with the germination rate printed right on the packet.</p></details>
 <details><summary>Can I grow indoors or on a balcony?</summary><p>Yes. The kit works in containers, balcony planters, raised beds, and backyard plots. The grow guide covers spacing and light for each variety.</p></details>
 <details><summary>When should I plant?</summary><p>Spring for the full kit, and late summer is prime time to sow the cool-season five (kale, spinach, carrot, beet, turnip) for a fall harvest.</p></details>
 <details><summary>Is the Veggie Garden Kit a good gift?</summary><p>That is what the box is for. The ten packets and the grow guide sit in a slide-out keepsake box with the footprint of a paperback, so it wraps like a book and works for housewarmings, holidays, Mother's Day and Father's Day.</p></details>
 <details><summary>Where is Happy Seeds made?</summary><p>The kit is packed in the USA.</p></details>
-<details><summary>Can shops buy the kit wholesale?</summary><p>Yes. We partner with independent shops, plant stores and garden centers. The wholesale menu, terms and pricing guide are at <a href="wholesale/">growhappyseeds.com/wholesale</a>.</p></details>
-    <p class="assure" style="text-align:center;margin-top:22px">Want the longer answers? Read the <a href="blog/" style="color:var(--ink)">Happy Seeds blog</a>: how to start a first garden, <a href="blog/best-vegetables-to-grow-on-a-balcony/" style="color:var(--ink)">what to grow on a balcony</a>, and when to sow each packet.</p>
-  </div>
-</section>
+<details><summary>Can shops buy the kit wholesale?</summary><p>Yes. We partner with independent shops, plant stores and garden centers. The wholesale menu, terms and pricing guide are at <a href="wholesale/">growhappyseeds.com/wholesale</a>.</p></details></div>
+</div></section>
 
-<!-- Happy Seeds Grow Club signup (Laylo drop 6Bcp7, email + SMS) -->
-<section class="growclub" id="grow-club" style="padding:56px 24px;background:#FFF6E3">
-  <div class="wrap" style="max-width:720px;margin:0 auto;text-align:center">
-    <p style="margin:0 0 6px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;opacity:.7">Happy Seeds Grow Club</p>
-    <h2 style="margin:0 0 10px">Grow with us, all year.</h2>
-    <p style="margin:0 0 22px;max-width:560px;margin-left:auto;margin-right:auto">Monthly grow-alongs, first access to new kits, member pricing, and a place to show off what you grew. Email or text, your call.</p>
-    <script src="https://embed.laylo.com/laylo-sdk.js"></script>
+<section class="club" id="club"><div class="wrap">
+  <p class="eyebrow">The Curious Community</p>
+  <h2>Grow with us, all year.</h2>
+  <p class="sub">Monthly grow-alongs, Tony's Field Notes, first access to new kits, and a place to show off what you grew.</p>
+  <script src="https://embed.laylo.com/laylo-sdk.js"></script>
 <iframe
   id="laylo-drop-6Bcp7"
   title="Join the Happy Seeds Grow Club"
@@ -446,18 +467,22 @@ src="https://www.facebook.com/tr?id=1606389660991888&ev=PageView&noscript=1"/></
   style="width: 1px; min-width: 100%; max-width: 1000px"
   src="https://embed.laylo.com?dropId=6Bcp7&color=6cc97a&minimal=false&theme=light&customTitle=Join%20The%20Community%20%F0%9F%8C%B1&submitButtonText=Let's%20Grow">
 </iframe>
-  </div>
-</section>
+</div></section>
 
-<section class="final" id="final">
-  <div class="wrap">
-    <span class="logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2496 587" role="img" aria-label="Happy Seeds"><g transform="translate(0.000000,587.000000) scale(0.100000,-0.100000)" fill="currentColor"><path d="M5500 5763 c-397 -46 -877 -503 -1237 -1180 -123 -230 -407 -845 -455 -983 -4 -12 -68 -24 -284 -54 -154 -21 -286 -42 -296 -47 -9 -5 -55 -15 -103 -23 l-87 -14 6 45 c7 55 130 384 233 628 87 203 214 457 357 713 113 202 135 268 117 348 -26 117 -109 179 -236 178 -78 0 -122 -18 -250 -99 -101 -64 -304 -153 -411 -181 -147 -37 -253 -40 -568 -14 -418 34 -579 13 -846 -109 -418 -192 -672 -525 -687 -901 -20 -477 365 -812 821 -715 189 40 405 212 495 395 130 264 68 442 -124 354 -220 -101 -385 115 -276 360 39 90 184 208 299 243 136 42 370 20 640 -62 46 -13 134 -30 197 -36 l113 -12 -83 -126 c-160 -243 -269 -452 -429 -816 -136 -311 -129 -299 -205 -349 -138 -92 -176 -158 -176 -306 0 -85 3 -101 29 -152 l29 -57 -33 -93 c-132 -370 -293 -677 -406 -777 -56 -49 -157 -101 -196 -101 -66 0 -143 52 -179 122 -55 108 17 283 138 336 142 61 180 218 76 313 -329 302 -970 36 -1247 -517 -143 -286 -178 -656 -89 -939 106 -334 366 -585 698 -672 145 -37 355 -37 500 0 438 114 829 502 1081 1071 113 256 196 521 387 1235 l33 125 270 47 c148 26 280 51 294 57 33 13 170 35 176 29 3 -3 -53 -184 -124 -404 -199 -609 -235 -770 -236 -1063 -1 -359 86 -592 304 -811 127 -128 166 -152 340 -209 218 -71 382 -53 612 67 189 99 373 350 339 463 -23 77 -84 91 -191 44 -98 -43 -250 -43 -329 1 -151 83 -221 260 -229 578 -9 380 80 828 273 1372 65 182 73 197 123 220 20 10 51 27 67 39 17 12 76 50 133 84 256 154 587 430 813 678 440 483 642 966 550 1316 -52 199 -190 331 -377 358 -70 10 -90 10 -154 3z m109 -579 c60 -50 64 -149 12 -293 -101 -278 -508 -760 -816 -968 -33 -22 -87 -62 -120 -87 -74 -58 -80 -47 -32 61 20 43 56 130 82 193 115 283 330 686 459 857 172 230 322 316 415 237z M16097 5554 c-361 -56 -734 -296 -946 -607 -175 -259 -251 -492 -251 -773 0 -359 132 -656 514 -1157 198 -260 293 -421 343 -584 40 -132 41 -371 0 -486 -94 -269 -328 -423 -589 -387 -321 44 -502 410 -352 709 44 89 87 131 185 182 128 67 161 137 110 237 -66 130 -340 213 -554 167 -228 -48 -375 -112 -532 -230 -493 -371 -665 -970 -426 -1480 93 -199 129 -245 332 -419 346 -298 871 -398 1408 -270 391 93 843 413 1081 764 238 351 343 662 343 1015 0 391 -111 661 -440 1071 -65 82 -166 208 -224 279 -353 439 -435 718 -296 1008 153 322 547 416 677 161 55 -108 27 -185 -87 -239 -138 -65 -187 -131 -187 -255 0 -60 5 -86 25 -130 154 -333 626 -316 903 31 250 315 239 780 -26 1064 -247 264 -629 389 -1011 329z M23460 5137 c-80 -24 -125 -52 -159 -98 -12 -17 -166 -343 -341 -726 -176 -382 -322 -698 -325 -701 -3 -3 -27 17 -53 46 -83 90 -204 129 -372 119 -174 -10 -271 -48 -460 -180 -326 -227 -585 -577 -794 -1073 -81 -192 -147 -269 -371 -433 -167 -122 -189 -135 -345 -201 -175 -75 -210 -83 -318 -78 -167 9 -296 114 -327 265 l-7 33 75 0 c282 0 676 200 931 473 238 254 334 451 344 703 14 368 -220 566 -623 524 -209 -22 -355 -78 -544 -212 -391 -276 -663 -652 -816 -1131 l-38 -118 -112 -98 c-166 -146 -349 -270 -520 -352 -172 -82 -212 -92 -348 -87 -103 3 -103 3 -171 47 -84 55 -112 91 -136 177 -11 38 -20 69 -20 70 0 0 53 4 118 7 125 7 262 35 290 59 9 9 42 23 72 33 226 73 536 331 707 590 265 400 232 824 -75 968 -297 139 -757 10 -1124 -315 -772 -683 -906 -1727 -268 -2080 129 -71 184 -83 385 -82 232 0 407 49 634 176 118 66 464 339 529 418 43 52 48 51 62 -12 60 -261 283 -488 549 -560 99 -27 330 -30 437 -5 225 51 549 239 794 460 l105 95 17 -69 c62 -248 242 -422 479 -460 180 -29 428 94 652 325 26 27 49 47 50 45 2 -2 11 -31 21 -64 52 -172 174 -287 334 -317 93 -17 163 -1 317 76 185 92 338 226 528 464 50 62 91 111 92 110 2 -2 -1 -30 -6 -63 -39 -260 120 -512 378 -602 102 -36 335 -40 443 -9 297 87 518 307 597 596 26 97 24 299 -5 405 -37 138 -83 244 -195 448 -215 391 -229 426 -231 567 -1 111 19 163 77 199 80 49 129 20 157 -93 26 -104 57 -136 130 -136 162 0 254 237 165 425 -174 367 -773 312 -970 -88 -47 -95 -77 -209 -90 -341 -6 -58 -17 -88 -67 -185 -72 -138 -239 -406 -318 -511 -31 -41 -81 -109 -112 -151 -127 -171 -350 -398 -438 -444 -104 -54 -197 3 -175 108 15 70 386 877 1015 2205 376 794 357 738 275 819 l-42 43 -184 -1 c-160 0 -194 -3 -259 -22z m-3131 -1841 c70 -36 67 -178 -6 -306 -138 -240 -395 -427 -625 -455 -69 -9 -70 -5 -37 96 128 394 492 756 668 665z m-1972 -16 c81 -49 49 -247 -63 -379 -15 -18 -39 -51 -54 -73 -37 -55 -207 -189 -294 -232 -114 -56 -286 -87 -286 -52 0 8 14 54 31 103 146 412 491 740 666 633z m3958 -16 c52 -34 59 -166 16 -294 -66 -191 -245 -575 -352 -754 -191 -317 -427 -381 -464 -125 -33 223 206 759 456 1024 151 159 258 205 344 149z m1648 -711 c111 -329 129 -417 109 -534 -14 -83 -61 -179 -99 -207 -97 -69 -230 -35 -249 63 -8 44 0 66 48 133 105 150 -63 264 -246 167 -37 -19 -71 -35 -77 -35 -17 0 0 41 46 110 74 111 136 218 245 423 80 150 107 193 115 183 6 -8 55 -144 108 -303z M10416 3734 c-72 -16 -160 -53 -233 -99 l-43 -26 0 31 c0 59 -55 100 -131 100 -151 0 -402 -21 -430 -36 -40 -20 -85 -113 -273 -562 -225 -537 -292 -659 -438 -798 -67 -63 -244 -192 -252 -183 -2 2 26 72 61 154 150 349 207 569 207 810 1 177 -13 244 -76 369 -131 259 -479 328 -742 147 -57 -39 -62 -39 -70 7 -13 86 -46 96 -292 82 -308 -16 -291 -4 -408 -291 -46 -112 -133 -326 -193 -474 -151 -370 -196 -457 -304 -585 -237 -284 -476 -450 -572 -398 -59 31 -61 87 -8 229 35 94 375 880 499 1154 87 191 96 265 42 319 -19 19 -32 21 -168 21 -81 0 -192 -4 -247 -9 -109 -9 -121 -16 -198 -116 l-26 -35 -68 66 c-182 179 -400 175 -690 -13 -600 -388 -1029 -1379 -828 -1914 93 -246 298 -359 549 -300 134 32 321 153 435 283 23 25 43 44 44 42 2 -2 15 -35 30 -74 55 -142 137 -212 277 -237 78 -13 195 2 282 37 71 29 259 153 355 234 l72 61 -33 -98 c-18 -53 -96 -252 -174 -442 -388 -954 -368 -893 -302 -952 35 -32 78 -35 317 -18 162 11 205 22 248 63 34 33 218 449 476 1075 l104 253 34 -38 c104 -117 127 -137 185 -164 201 -94 476 -38 697 142 90 74 82 69 199 108 115 39 283 117 359 169 31 21 62 42 69 46 15 9 20 22 -183 -469 -501 -1213 -462 -1100 -401 -1161 l34 -34 163 0 c188 0 280 16 348 58 l45 27 273 635 c150 349 277 645 283 658 10 23 11 23 49 -25 239 -303 715 -246 1010 122 l50 63 124 41 c69 23 133 51 142 61 16 17 217 140 230 140 3 0 5 -37 5 -82 1 -284 141 -470 368 -485 130 -9 283 35 370 107 30 25 72 40 72 27 0 -54 -109 -285 -202 -427 -209 -319 -460 -510 -723 -551 -191 -29 -315 40 -315 175 0 98 35 133 147 146 112 12 157 66 138 166 -11 59 -106 149 -173 163 -146 30 -268 -12 -409 -143 -215 -199 -216 -555 -4 -766 165 -164 352 -228 641 -217 195 7 290 32 491 130 336 163 619 463 867 917 93 171 666 1441 958 2126 138 324 149 366 107 422 -39 52 -49 54 -288 47 -340 -10 -305 22 -494 -453 -208 -523 -340 -795 -487 -1005 -170 -244 -321 -350 -394 -277 -74 74 -33 195 414 1224 159 367 164 380 145 434 -23 66 -49 71 -306 63 -319 -11 -276 36 -523 -581 -218 -546 -264 -634 -394 -769 -90 -92 -156 -145 -156 -124 0 4 36 97 80 208 84 213 121 335 145 480 86 525 -176 877 -589 789z m-4545 -480 c58 -29 75 -126 43 -247 -46 -178 -262 -648 -378 -822 -123 -184 -222 -265 -324 -265 -194 0 -182 294 29 720 226 456 472 696 630 614z m2289 -17 c103 -52 95 -238 -25 -552 -195 -513 -479 -830 -662 -737 -125 64 -88 238 172 797 110 236 284 465 375 492 49 15 110 15 140 0z m2131 -3 c70 -36 86 -149 44 -319 -101 -413 -364 -859 -564 -958 -99 -49 -188 -30 -225 48 -45 94 2 250 214 710 182 396 386 595 531 519z"/></g></svg></span>
-    <p>Plant a packet this weekend.</p>
-    <div class="cta-row" style="justify-content:center"><a class="btn" style="background:var(--sun);color:var(--ink)" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a></div>
-  </div>
-</section>
+<section class="ws" id="wholesale"><div class="wrap grid">
+  <div><h2>Carry Happy Seeds in your shop.</h2><p>Independent garden centers, plant shops and gift stores: see the wholesale menu, terms and pricing guide.</p></div>
+  <a class="btn sun" href="wholesale/">See wholesale</a>
+</div></section>
 
-<footer><div class="wrap">© 2026 Happy Seeds · growhappyseeds.com · <a href="blog/">Blog</a> · <a href="planting/">Planting calendars</a> · <a href="grow/">Grow Helper</a> · <a href="wholesale/">Wholesale</a> · <a href="about/">About us</a> · <a href="herb-kit.html">Herb kit (coming soon)</a> · <a href="https://www.instagram.com/growhappyseeds/" rel="me">Instagram</a> · <a href="mailto:hello@growhappyseeds.com">hello@growhappyseeds.com</a></div></footer>
+<footer class="site"><div class="wrap">
+  <div class="grid">
+    <div><a class="logo" href="/" aria-label="Happy Seeds home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2496 587" role="img" aria-label="Happy Seeds"><g transform="translate(0.000000,587.000000) scale(0.100000,-0.100000)" fill="currentColor"><path d="M5500 5763 c-397 -46 -877 -503 -1237 -1180 -123 -230 -407 -845 -455 -983 -4 -12 -68 -24 -284 -54 -154 -21 -286 -42 -296 -47 -9 -5 -55 -15 -103 -23 l-87 -14 6 45 c7 55 130 384 233 628 87 203 214 457 357 713 113 202 135 268 117 348 -26 117 -109 179 -236 178 -78 0 -122 -18 -250 -99 -101 -64 -304 -153 -411 -181 -147 -37 -253 -40 -568 -14 -418 34 -579 13 -846 -109 -418 -192 -672 -525 -687 -901 -20 -477 365 -812 821 -715 189 40 405 212 495 395 130 264 68 442 -124 354 -220 -101 -385 115 -276 360 39 90 184 208 299 243 136 42 370 20 640 -62 46 -13 134 -30 197 -36 l113 -12 -83 -126 c-160 -243 -269 -452 -429 -816 -136 -311 -129 -299 -205 -349 -138 -92 -176 -158 -176 -306 0 -85 3 -101 29 -152 l29 -57 -33 -93 c-132 -370 -293 -677 -406 -777 -56 -49 -157 -101 -196 -101 -66 0 -143 52 -179 122 -55 108 17 283 138 336 142 61 180 218 76 313 -329 302 -970 36 -1247 -517 -143 -286 -178 -656 -89 -939 106 -334 366 -585 698 -672 145 -37 355 -37 500 0 438 114 829 502 1081 1071 113 256 196 521 387 1235 l33 125 270 47 c148 26 280 51 294 57 33 13 170 35 176 29 3 -3 -53 -184 -124 -404 -199 -609 -235 -770 -236 -1063 -1 -359 86 -592 304 -811 127 -128 166 -152 340 -209 218 -71 382 -53 612 67 189 99 373 350 339 463 -23 77 -84 91 -191 44 -98 -43 -250 -43 -329 1 -151 83 -221 260 -229 578 -9 380 80 828 273 1372 65 182 73 197 123 220 20 10 51 27 67 39 17 12 76 50 133 84 256 154 587 430 813 678 440 483 642 966 550 1316 -52 199 -190 331 -377 358 -70 10 -90 10 -154 3z m109 -579 c60 -50 64 -149 12 -293 -101 -278 -508 -760 -816 -968 -33 -22 -87 -62 -120 -87 -74 -58 -80 -47 -32 61 20 43 56 130 82 193 115 283 330 686 459 857 172 230 322 316 415 237z M16097 5554 c-361 -56 -734 -296 -946 -607 -175 -259 -251 -492 -251 -773 0 -359 132 -656 514 -1157 198 -260 293 -421 343 -584 40 -132 41 -371 0 -486 -94 -269 -328 -423 -589 -387 -321 44 -502 410 -352 709 44 89 87 131 185 182 128 67 161 137 110 237 -66 130 -340 213 -554 167 -228 -48 -375 -112 -532 -230 -493 -371 -665 -970 -426 -1480 93 -199 129 -245 332 -419 346 -298 871 -398 1408 -270 391 93 843 413 1081 764 238 351 343 662 343 1015 0 391 -111 661 -440 1071 -65 82 -166 208 -224 279 -353 439 -435 718 -296 1008 153 322 547 416 677 161 55 -108 27 -185 -87 -239 -138 -65 -187 -131 -187 -255 0 -60 5 -86 25 -130 154 -333 626 -316 903 31 250 315 239 780 -26 1064 -247 264 -629 389 -1011 329z M23460 5137 c-80 -24 -125 -52 -159 -98 -12 -17 -166 -343 -341 -726 -176 -382 -322 -698 -325 -701 -3 -3 -27 17 -53 46 -83 90 -204 129 -372 119 -174 -10 -271 -48 -460 -180 -326 -227 -585 -577 -794 -1073 -81 -192 -147 -269 -371 -433 -167 -122 -189 -135 -345 -201 -175 -75 -210 -83 -318 -78 -167 9 -296 114 -327 265 l-7 33 75 0 c282 0 676 200 931 473 238 254 334 451 344 703 14 368 -220 566 -623 524 -209 -22 -355 -78 -544 -212 -391 -276 -663 -652 -816 -1131 l-38 -118 -112 -98 c-166 -146 -349 -270 -520 -352 -172 -82 -212 -92 -348 -87 -103 3 -103 3 -171 47 -84 55 -112 91 -136 177 -11 38 -20 69 -20 70 0 0 53 4 118 7 125 7 262 35 290 59 9 9 42 23 72 33 226 73 536 331 707 590 265 400 232 824 -75 968 -297 139 -757 10 -1124 -315 -772 -683 -906 -1727 -268 -2080 129 -71 184 -83 385 -82 232 0 407 49 634 176 118 66 464 339 529 418 43 52 48 51 62 -12 60 -261 283 -488 549 -560 99 -27 330 -30 437 -5 225 51 549 239 794 460 l105 95 17 -69 c62 -248 242 -422 479 -460 180 -29 428 94 652 325 26 27 49 47 50 45 2 -2 11 -31 21 -64 52 -172 174 -287 334 -317 93 -17 163 -1 317 76 185 92 338 226 528 464 50 62 91 111 92 110 2 -2 -1 -30 -6 -63 -39 -260 120 -512 378 -602 102 -36 335 -40 443 -9 297 87 518 307 597 596 26 97 24 299 -5 405 -37 138 -83 244 -195 448 -215 391 -229 426 -231 567 -1 111 19 163 77 199 80 49 129 20 157 -93 26 -104 57 -136 130 -136 162 0 254 237 165 425 -174 367 -773 312 -970 -88 -47 -95 -77 -209 -90 -341 -6 -58 -17 -88 -67 -185 -72 -138 -239 -406 -318 -511 -31 -41 -81 -109 -112 -151 -127 -171 -350 -398 -438 -444 -104 -54 -197 3 -175 108 15 70 386 877 1015 2205 376 794 357 738 275 819 l-42 43 -184 -1 c-160 0 -194 -3 -259 -22z m-3131 -1841 c70 -36 67 -178 -6 -306 -138 -240 -395 -427 -625 -455 -69 -9 -70 -5 -37 96 128 394 492 756 668 665z m-1972 -16 c81 -49 49 -247 -63 -379 -15 -18 -39 -51 -54 -73 -37 -55 -207 -189 -294 -232 -114 -56 -286 -87 -286 -52 0 8 14 54 31 103 146 412 491 740 666 633z m3958 -16 c52 -34 59 -166 16 -294 -66 -191 -245 -575 -352 -754 -191 -317 -427 -381 -464 -125 -33 223 206 759 456 1024 151 159 258 205 344 149z m1648 -711 c111 -329 129 -417 109 -534 -14 -83 -61 -179 -99 -207 -97 -69 -230 -35 -249 63 -8 44 0 66 48 133 105 150 -63 264 -246 167 -37 -19 -71 -35 -77 -35 -17 0 0 41 46 110 74 111 136 218 245 423 80 150 107 193 115 183 6 -8 55 -144 108 -303z M10416 3734 c-72 -16 -160 -53 -233 -99 l-43 -26 0 31 c0 59 -55 100 -131 100 -151 0 -402 -21 -430 -36 -40 -20 -85 -113 -273 -562 -225 -537 -292 -659 -438 -798 -67 -63 -244 -192 -252 -183 -2 2 26 72 61 154 150 349 207 569 207 810 1 177 -13 244 -76 369 -131 259 -479 328 -742 147 -57 -39 -62 -39 -70 7 -13 86 -46 96 -292 82 -308 -16 -291 -4 -408 -291 -46 -112 -133 -326 -193 -474 -151 -370 -196 -457 -304 -585 -237 -284 -476 -450 -572 -398 -59 31 -61 87 -8 229 35 94 375 880 499 1154 87 191 96 265 42 319 -19 19 -32 21 -168 21 -81 0 -192 -4 -247 -9 -109 -9 -121 -16 -198 -116 l-26 -35 -68 66 c-182 179 -400 175 -690 -13 -600 -388 -1029 -1379 -828 -1914 93 -246 298 -359 549 -300 134 32 321 153 435 283 23 25 43 44 44 42 2 -2 15 -35 30 -74 55 -142 137 -212 277 -237 78 -13 195 2 282 37 71 29 259 153 355 234 l72 61 -33 -98 c-18 -53 -96 -252 -174 -442 -388 -954 -368 -893 -302 -952 35 -32 78 -35 317 -18 162 11 205 22 248 63 34 33 218 449 476 1075 l104 253 34 -38 c104 -117 127 -137 185 -164 201 -94 476 -38 697 142 90 74 82 69 199 108 115 39 283 117 359 169 31 21 62 42 69 46 15 9 20 22 -183 -469 -501 -1213 -462 -1100 -401 -1161 l34 -34 163 0 c188 0 280 16 348 58 l45 27 273 635 c150 349 277 645 283 658 10 23 11 23 49 -25 239 -303 715 -246 1010 122 l50 63 124 41 c69 23 133 51 142 61 16 17 217 140 230 140 3 0 5 -37 5 -82 1 -284 141 -470 368 -485 130 -9 283 35 370 107 30 25 72 40 72 27 0 -54 -109 -285 -202 -427 -209 -319 -460 -510 -723 -551 -191 -29 -315 40 -315 175 0 98 35 133 147 146 112 12 157 66 138 166 -11 59 -106 149 -173 163 -146 30 -268 -12 -409 -143 -215 -199 -216 -555 -4 -766 165 -164 352 -228 641 -217 195 7 290 32 491 130 336 163 619 463 867 917 93 171 666 1441 958 2126 138 324 149 366 107 422 -39 52 -49 54 -288 47 -340 -10 -305 22 -494 -453 -208 -523 -340 -795 -487 -1005 -170 -244 -321 -350 -394 -277 -74 74 -33 195 414 1224 159 367 164 380 145 434 -23 66 -49 71 -306 63 -319 -11 -276 36 -523 -581 -218 -546 -264 -634 -394 -769 -90 -92 -156 -145 -156 -124 0 4 36 97 80 208 84 213 121 335 145 480 86 525 -176 877 -589 789z m-4545 -480 c58 -29 75 -126 43 -247 -46 -178 -262 -648 -378 -822 -123 -184 -222 -265 -324 -265 -194 0 -182 294 29 720 226 456 472 696 630 614z m2289 -17 c103 -52 95 -238 -25 -552 -195 -513 -479 -830 -662 -737 -125 64 -88 238 172 797 110 236 284 465 375 492 49 15 110 15 140 0z m2131 -3 c70 -36 86 -149 44 -319 -101 -413 -364 -859 -564 -958 -99 -49 -188 -30 -225 48 -45 94 2 250 214 710 182 396 386 595 531 519z"/></g></svg></a><p style="margin-top:16px;max-width:300px">Grow something wonderful. A modern growing and food discovery brand.</p></div>
+    <div><h4>Shop</h4><ul><li><a href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Veggie Garden Kit</a></li><li><a href="herb-kit.html">Herb Garden Kit</a></li><li><a href="wholesale/">Wholesale</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="blog/">Field Notes</a></li><li><a href="planting/">Planting calendars</a></li><li><a href="grow/">Grow Helper</a></li><li><a href="facts.html">Kit facts</a></li></ul></div>
+    <div><h4>Say hi</h4><ul><li><a href="about/">About us</a></li><li><a href="https://www.instagram.com/growhappyseeds/" rel="me">Instagram</a></li><li><a href="https://www.tiktok.com/@growhappyseeds" rel="me">TikTok</a></li><li><a href="mailto:hello@growhappyseeds.com">hello@growhappyseeds.com</a></li></ul></div>
+  </div>
+  <p class="fine">&copy; 2026 Happy Seeds &middot; growhappyseeds.com</p>
+</div></footer>
 
 
 <script>
@@ -492,5 +517,6 @@ document.addEventListener('DOMContentLoaded', function () {
 })();
 </script>
 <div class="stickycta"><a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a></div>
+<script>(function(){var c=document.querySelector(".stickycta"),h=document.querySelector(".hero");function t(){if(c&&h)c.classList.toggle("on",h.getBoundingClientRect().bottom<0)}addEventListener("scroll",t,{passive:true});t()})();</script>
 </body>
 </html>
