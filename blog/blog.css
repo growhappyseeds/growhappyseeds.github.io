@@ -72,3 +72,4 @@ footer{background:var(--ketchup);color:#FFE9D6;text-align:center;font-size:13.5p
 footer a{color:inherit}
 @media (max-width:900px){.cards{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.cards,.related ul{grid-template-columns:1fr}.kit{grid-template-columns:1fr}.kit img{width:120px}.navlinks{gap:14px}.navlinks .ws{display:none}}
+.cards a:not(:has(img)) .body{border-top:8px solid var(--red);padding-top:24px}
