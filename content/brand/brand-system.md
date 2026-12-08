@@ -1,0 +1,125 @@
+# Happy Seeds brand system (from the Brand Playbook, Dec 2026; Tony face per the logo, Dec 7 2026)
+
+Every Happy Seeds agent (Strategist, Writer, Content Run, Executor, Analyst, Optimizer, AEO Monitor, Mention Builder) reads this file before producing anything. It replaces the claymation-era rules. Where this file and an older prompt disagree, this file wins. Nothing goes live without Jared's approval.
+
+## 1. Who we are
+- Line: **Grow something wonderful.** Supporting line: **Rooted in curiosity.**
+- We are **a modern growing and food discovery brand**, not a seed supplier. We start in the garden, but our curiosity takes us further.
+- Purpose: reconnect people with the origins of food and the natural world through the simple joy of growing and discovery.
+- Mission: inspire curiosity about growing, food and nature through approachable products, engaging education and shared discovery.
+- Vision: a beloved modern growing and food culture brand that brings people closer to what they eat and the world around them.
+- Belief: every seed has a story. Understanding how things grow makes us appreciate them more.
+- Cultural idea: in a fast, disposable, outsourced world, gardening is slow, hands-on and earned. Effort is the new luxury; patience is aspirational.
+
+## 2. Positioning
+For garden-curious people who enjoy food, nature and discovering new things, Happy Seeds is a modern growing and food discovery brand that makes gardening approachable and the stories behind food interesting. Unlike traditional seed brands, we pair thoughtfully designed products with entertaining education, storytelling and a welcoming community.
+
+We bring together four things: **beautiful products, approachable education, storytelling and personality, community and participation.**
+We want to be credible in gardening, relevant in food culture and recognizable in the lifestyle space.
+
+## 3. Pillars (every piece of content maps to one)
+| Pillar | Job | Examples |
+|---|---|---|
+| GROW | Make growing approachable and rewarding (the commercial foundation) | the Veggie and Herb kits, varieties, grow guides, seasonal advice, beginner tutorials |
+| DISCOVER | Make the world behind food interesting | tomato origins, the history of basil and oregano, heirloom varieties, pollinators, soil science |
+| ENJOY | Connect growing with food and everyday life | garden-to-table recipes, using fresh herbs, seasonal cooking, ingredient spotlights |
+| SHARE | Make discovery something people do together | customer gardens, growing challenges, shared recipes, seasonal projects |
+
+## 4. Audience
+1. **The curious beginner**: wants an enjoyable experience, simple guidance and the confidence to grow something successfully.
+2. **The food and culture enthusiast**: wants interesting stories, new knowledge and a deeper appreciation of ingredients.
+3. **The experienced grower and gift giver**: wants interesting varieties, trustworthy information and something beautiful enough to give.
+
+## 5. Personality
+Curious, not pretentious. Playful, not childish. Knowledgeable, not overly technical. Nostalgic, not outdated. Bold, whimsical and giftable: the knowledgeable, curious friend who always has something interesting to share.
+
+## 6. Voice (verbal identity)
+- Speak like an interesting, knowledgeable friend: curious, conversational, playful, inviting.
+- Make the interesting point quickly. Use simple language. Explain unfamiliar terms. **Never sacrifice accuracy for a clever headline.**
+- Signature phrases (use sparingly, never all at once): "Rooted in curiosity." "Grow something wonderful." "Adventures begin with a seed." "There's more to discover."
+- Website copy rules still apply: no "Amazon" in visible site text, buttons say "Shop Now" with no price, the Herb Garden Kit launch date never appears on the site.
+
+## 7. Tony (the farmer) and the hummingbird
+- The farmer is named **Tony**, publicly, everywhere. He is **our guide to discovery**: the curious farmer, explorer, educator and storyteller. Knowledgeable and warm, never pretending to know everything.
+- Inspiration: Tintin (exploration, adventure, illustrated storytelling) + Anthony Bourdain (food culture, history, people, respect for traditions) + the farmer (practical knowledge, humility, appreciation for growing).
+- Tony introduces new seeds and varieties, explores food origins and agricultural history, shares practical growing knowledge, anchors recurring content, and connects people, places and traditions. He makes complicated topics simple.
+- Tony is a storytelling asset, **not** a replacement for real farmers, experts and chefs. He can introduce a fact; facts are validated by knowledgeable sources.
+- **Look (fixed at every size, follows the logo):** adult man, fit and lean, normal proportions, a little jawline; short, straight, neat black hair (never curly or wavy); a short, thick, straight mustache shaped like the logo's (never twirled, curled or handlebar); peach skin with a round red cheek dot; cream straw cowboy hat with red band, red bandana, cream shirt with rolled sleeves, blue denim overalls, brown cowboy boots; wheat sprig in his mouth in some scenes.
+- **Face master = the logo badge (Jared, Dec 7 2026: "keep the moustache and overall branding like this").** Every Tony face copies the logo: one small curved eyebrow over each eye (two separate brows, never a unibrow); small solid black oval eyes; round red cheek dot; straight nose; peach skin; short neat black hair with a sideburn; and the logo's mustache: thick and black, a wavy top edge that dips in the middle, and two tapered lower points that flare slightly outward (not a round blob, not a handlebar, no curls or spirals). Drawing style is the logo's flat vector: solid fills, no texture, thin black line only for small details. Any image that fails one item is regenerated before Jared sees it.
+- **References attached to every ChatGPT prompt for Tony:** the logo badge (media/reference/playbook/tony-logo-badge-master.png) as the face master, plus the current approved master sheet for poses.
+- **Scale:** small in product shots (box and packets read large beside him), true to scale with the plants in educational content. He may be small in the composition but never tiny, lost or background: at least about 20% of the frame height, face readable at thumbnail size (Instagram grid, mobile blog card), in the sharpest, most contrasted area, never covered by leaves, text or the frame edge. Plants, light and the hummingbird lead the eye to him. He is always the focal character. Vary camera angles.
+- **Hummingbird:** a ruby-throated hummingbird, our companion symbol of nature, movement and energy. One per scene, either perched on Tony's hat or flying near him or what he is doing; it complements Tony without competing. The logo and round Tony badge always keep it on the hat. It may be left out only when the frame is too tight (for example a close-up of hands planting).
+- **No other characters for now** (no other gardeners or people) until Jared says otherwise.
+
+## 8. Visual identity: Modern Heritage
+- Vintage-inspired illustration and typography, contemporary composition, vibrant color. The world feels like a vintage field guide, travel journal and botanical book: rich in discovery, never overwhelming.
+- **Illustration style (Jared, Dec 5 2026):** the logo's crisp flat vector shapes mixed with the bold poster look of the website hero mockup (Tony lounging under the tomato vine): solid flat fills, very little texture, minimal dark outlines, simple geometric shapes, warm saturated color, botanical motifs (tomato vines, sunflowers, carrots, radishes, herbs, sun with rays, hummingbird). **Never claymation, 3D, or photoreal.** Every new Tony image is generated in ChatGPT using the approved Tony master sheet and the playbook pages as the style reference.
+- **Palette:** cream `#FDF2E0` (page) / `#FAE9C7`, tomato red `#EA2527`, sunflower yellow `#FCD105`, leaf green `#55AB45`, forest green `#036133`, carrot orange `#F4702A`; soft sage panel `#EAEACE`.
+- **Type:** chunky retro display serif for headlines (Cooper-style), Lora for body and editorial text. The Happy Seeds script logo is used as supplied, never redrawn.
+- **Products are drawn as they really are:** Veggie Garden Kit (orange/red box, ten colored vegetable packets, grow guide), Herb Garden Kit (green box, ten colored herb packets, green grow guide). Box always portrait, black pull tab on the short side, logo never garbled, packets colored like the real ones. Never invent products or packaging.
+- Herb pages show herb imagery only, except where a section links to the Veggie kit. Full-bleed scenes on the site; never hide or crop Tony's face.
+
+## 9. Content: five recurring franchises
+1. **Tony's Field Notes**: short observations, discoveries and interesting facts (Why do tomatoes have so many varieties? What does non-GMO or heirloom mean?).
+2. **Seed Stories**: the history and origins of seeds, vegetables and herbs (the journey of the tomato; how different cultures use basil).
+3. **Grow Along**: practical growing education (how to start basil indoors; when to start; what to do when...).
+4. **From Garden to Table**: growing connected to food and cooking (three ways to use fresh basil; taste tests).
+5. **The Curious Community**: customers as part of the story (first harvest stories, challenges, discoveries). Uses real customer content only, never invented people or quotes.
+
+Every educational story must be: accurate, useful or genuinely interesting, approachable, visually engaging, and connected to the wider Happy Seeds world.
+
+**Starting editorial mix (targets to test, not fixed rules):** education and discovery 30%, growing tutorials 25%, food and lifestyle 20%, community and participation 15%, product and promotional 10%. The Strategist reports the actual mix weekly and adjusts based on engagement, audience growth and commercial results.
+
+## 10. Community strategy
+Community is not followers; it is the number of people actively engaging with the world we are creating.
+- Start: customer features, growing challenges, social questions, user-generated content, email education.
+- Develop: seasonal campaigns, collaborations, community recipes, local workshops.
+- Long term: events, educational experiences, partnerships, community programs, a network of Happy Seeds growers.
+
+## 11. Customer journey (questions every plan should answer)
+1. Find us (Amazon, boutiques, Faire next): how do we scale without losing the story?
+2. Shelf and pack: does it explain itself in seconds? How do we sell a collection?
+3. Social: does the feed match the pack aesthetic and this playbook?
+4. Website: does it show the ethos and mission?
+5. Buy (Amazon, boutiques, direct, Faire retailers): what is the path to buy, and where do people stall?
+6. Unbox and grow (box, 10 packets, sticker, grow guide): is it easy to start? Where can we simplify or support?
+7. Tony and community: how do we feature Tony more and show growers they are not alone?
+8. Relationship: how do we follow up, hear feedback and build a relationship?
+
+## 12. Guardrails
+1. Stay credible in seeds and growing. 2. Education is accurate and approachable. 3. Keep one consistent visual identity. 4. Tony has a defined, recognizable personality. 5. Connect growing with food and discovery. 6. Products deliver on their promises. 7. Every initiative supports the mission. 8. Commercial viability matters.
+- We can experiment with animation, photography, illustration, new formats, collaborations, seasonal campaigns and new categories, if it reinforces the brand rather than fragmenting it.
+- **We are not:** a children's gardening brand; a generic seed supplier; a brand driven by AI (never mention AI in public content; AI tools are production help, not the story); a gardening instruction manual; a content company without product credibility; a trend-driven, ever-changing brand.
+
+## 13. Standing operating rules (unchanged)
+- Nothing goes live anywhere without Jared's approval; site changes go on preview branches until he says "push it".
+- Never post the same thing twice. Claymation posts are being archived and replaced with new-style versions (new art, not reposts).
+- Happy Seeds email goes only from hello@growhappyseeds.com.
+- Save every Tony image to the Drive folder 17gHsmP3cSui1OFsnOXUOv-13Zl12jJmZ, titled by what it shows.
+
+## 14. Image production (every Tony image, every agent)
+**Generator:** ChatGPT in the Claude desktop app's built-in browser (Jared is signed in there). No Canva, no other generator.
+
+**References to attach to every prompt (repo paths on main, served from https://raw.githubusercontent.com/growhappyseeds/growhappyseeds.github.io/main/<path>):**
+1. `media/brand/tony/tony-logo-badge-master.png`: THE face, mustache, hair, colour and drawing-style master (the logo badge).
+2. `media/brand/tony/tony-logo-mustache-closeup.png`: the logo's mustache close up.
+3. `media/brand/tony/tony-master-sheet-v4.png`: the approved character sheet (poses, turnaround, full body).
+4. Optional style/scene reference: `media/brand/tony/tony-hero-v4.png` (approved website hero).
+5. Product scenes only: `media/brand/products/veggie-box.png` (current ORANGE Veggie Garden Kit box), `media/brand/products/herb-box.png` (green Herb Garden Kit box), `media/brand/products/veggie-varieties.jpg`, `media/brand/products/herb-varieties.jpg`.
+
+**Prompt skeleton:** "Create an image. Draw Tony, the Happy Seeds farmer, exactly like the attached logo badge (face, mustache, hair, colours, flat vector style) and the attached character sheet (body, outfit, poses). Flat vector illustration like the logo: solid flat colour fills, no texture, no gradients, thin black line only for small details. Face: one small curved eyebrow over each eye (two separate brows, never a unibrow); small solid black oval eyes (or simple arcs when smiling or eyes closed); round red cheek dot; straight nose; peach skin; short neat black hair with a sideburn; the logo's thick black mustache with a wavy top that dips in the middle and two tapered points flaring slightly outward (not a round blob, not a handlebar, no curls). Cream cowboy hat with a red band, red bandana, cream shirt with rolled sleeves, blue denim overalls with yellow buttons, brown cowboy boots; wheat sprig in his mouth in some scenes. Fit and lean adult, normal proportions. <SCENE: what Tony is doing; what grows around him; setting>. One ruby-throated hummingbird drawn like the logo's, on his hat or flying near him. Warm cream background or a simple garden setting in the palette cream, tomato red, sunflower yellow, leaf green, forest green, carrot orange, sky blue. Tony is the clear focal point, face fully visible. No text, letters, logos or watermarks. <ASPECT: Portrait 4:5 for Instagram feed, 9:16 for stories/reels covers, 16:9 for website banners>."
+
+**Scale:** product scenes: Tony small beside the real box and packets (box reads large), but at least ~20% of the frame height and recognisable at thumbnail size. Educational scenes: true to scale with the plants. Never lost, never background.
+
+**Review checklist (fail any one = regenerate, up to 3 tries, then hold as Draft):** two separate eyebrows; logo mustache shape (dip in the middle, two flared points); short straight hair, no curls; flat logo style (not claymation, not 3D, not photoreal); full outfit incl. boots; Tony is the focal point and readable at thumbnail; exactly one hummingbird (or none in a tight close-up); only real products drawn exactly from the product references (orange Veggie box, green Herb box), box portrait, pull tab on the short side, logo lettering never garbled; no other people; no text in the image; only the kit's vegetables or herbs.
+
+**After approval:** relay the image to the hello@growhappyseeds.com Drive folder 17gHsmP3cSui1OFsnOXUOv-13Zl12jJmZ through the Zapier catch hook (multipart form POST with fields name, ext=png, file) with a plain-English title of what the image shows.
+
+## 15. Retired (do not use, do not reference)
+- Claymation / stop-motion plasticine style, the clay character sheet `media/brand/clay/*`, the claymation scenes under `media/site/farmer/*`, and every claymation static under `media/2026-10/statics/` and `media/2026-11/statics/` (none may be used as a reference, a blog hero, or re-posted).
+- The name "the Happy Farmer" (he is Tony).
+- The "10 to 20 percent of the plants' height / same size as the sprouts" scale rule.
+- "Hummingbird always perched on the hat" (it may fly).
+- The yellow Veggie Garden Kit box (the current box is orange).
+- Canva image generation.
+- Claymation posts already on Instagram are to be archived by Jared and replaced with new-style versions (new art, never a repost of the same image).
