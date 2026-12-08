@@ -1,0 +1,65 @@
+/* Happy Seeds Brand Playbook chrome (Dec 2026): tokens, announcement bar, header, footer, buttons.
+   Loaded on every page except the homepage (which inlines the same rules). */
+:root{
+  --cream:#FBEBDB;--paper:#FDF2E0;--red:#EA2527;--red-deep:#C21A1C;--sun:#FCD105;--leaf:#55AB45;
+  --forest:#036133;--forest-deep:#024826;--carrot:#F4702A;--sky:#66B4E0;--sage:#EAEACE;--ink:#1E2A1F;--muted:#5B5A4C;
+  --display:'Fraunces','Cooper Black',Georgia,serif;--body:'Lora',Georgia,serif;
+  /* legacy aliases so older page styles pick up the new palette */
+  --ketchup:#EA2527;--ketchup-deep:#C21A1C;--sun-tint:#FBEBDB;--bg:#FDF2E0;--card:#FFFDF8;--line:#EBD9BF;--tile:#FBEBDB;--leaf-deep:#036133
+}
+html{scroll-behavior:smooth}
+body{background:var(--paper)!important;color:var(--ink);font-family:var(--body)!important;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--display)!important;font-weight:900!important;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.01em;color:var(--forest)}
+h1 em,h2 em{font-style:italic;color:var(--red)}
+.eyebrow{font-family:var(--body)!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase;font-size:13px!important;color:var(--red)!important}
+.btn{display:inline-flex!important;align-items:center;gap:8px;background:var(--red)!important;color:#fff!important;text-decoration:none;font-family:var(--body)!important;font-weight:700!important;font-size:17px!important;padding:14px 28px!important;border-radius:999px!important;border:3px solid var(--red);box-shadow:none!important;transition:transform .15s,background .15s;letter-spacing:0!important}
+.btn:hover{transform:translateY(-2px);background:var(--red-deep)!important;border-color:var(--red-deep)}
+.btn.ghost{background:transparent!important;color:var(--forest)!important;border-color:var(--forest)}
+.btn.ghost:hover{background:var(--forest)!important;color:#fff!important}
+.btn.sun{background:var(--sun)!important;border-color:var(--sun);color:var(--ink)!important}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--forest);outline-offset:3px}
+
+.announce{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font-family:var(--body);font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.announce .track{display:inline-flex;gap:48px;padding:10px 0;animation:marq 38s linear infinite}
+.announce span::after{content:"\2605";color:var(--sun);margin-left:48px}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.announce .track{animation:none}}
+
+header.site{position:sticky;top:0;z-index:40;background:var(--cream);border-bottom:2px solid var(--red);backdrop-filter:none}
+header.site .bar{max-width:1240px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:28px}
+header.site .logo{width:170px;flex:none;display:block}
+header.site .logo img{width:100%;height:auto;display:block}
+header.site nav.main{display:flex;gap:26px;flex:1;justify-content:center;font-family:var(--body);font-weight:600;font-size:16px}
+header.site nav.main a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+header.site nav.main a:hover,header.site nav.main a[aria-current]{border-color:var(--red)}
+header.site .pill{background:var(--sun);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+header.site .btn{padding:11px 22px!important;font-size:15px!important}
+
+footer.site{background:var(--forest-deep)!important;color:var(--paper)!important;padding:60px 0 90px!important;margin-top:0!important;text-align:left!important;border:0!important;font-family:var(--body)!important;font-size:16px!important;border-radius:0!important}
+footer.site .fwrap{max-width:1240px;margin:0 auto;padding:0 28px}
+footer.site .grid{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:40px}
+footer.site .logo{width:190px;display:block}
+footer.site .logo img{width:100%;height:auto}
+footer.site h4{font-family:var(--body)!important;font-weight:700!important;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);margin:0 0 12px;font-variation-settings:normal}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:16px}
+footer.site li{margin:0}
+footer.site a{color:var(--paper)!important;text-decoration:none}footer.site a:hover{text-decoration:underline}
+footer.site p{color:var(--paper);margin:16px 0 0;max-width:300px}
+footer.site .fine{margin-top:44px;font-size:14px;opacity:.75;max-width:none}
+
+/* shared art treatment: flat playbook art sits on cream, no clay shading */
+.clay{box-shadow:none!important;border-radius:24px!important}
+figure.edu{margin:26px 0 30px}
+figure.edu img{width:100%;height:auto;border-radius:24px;background:var(--cream)}
+figure.edu figcaption{font-size:15px;color:var(--muted);margin-top:8px}
+
+@media (max-width:980px){
+  header.site nav.main{display:none}
+  header.site .bar{justify-content:space-between}
+  footer.site .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  header.site .bar{padding:12px 20px}
+  header.site .logo{width:130px}
+  footer.site .grid{grid-template-columns:1fr}
+}

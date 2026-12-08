@@ -115,6 +115,8 @@ Community is not followers; it is the number of people actively engaging with th
 
 **After approval:** relay the image to the hello@growhappyseeds.com Drive folder 17gHsmP3cSui1OFsnOXUOv-13Zl12jJmZ through the Zapier catch hook (multipart form POST with fields name, ext=png, file) with a plain-English title of what the image shows.
 
+**Educational imagery (Jared, Dec 7 2026, binding):** Educational content shows Tony *teaching* something drawn large and accurately: fruit cross-sections, leaf and growth stages, soil profiles and nutrients, seed depth, light angles. One lesson per image. ChatGPT draws the art with no text, and labels are added afterward in code from the article's facts. Full rules, the prompt add-on and the per-post lesson list are in content/brand/educational-image-briefs.md. Every blog hero and every educational Instagram post follows it.
+
 ## 15. Retired (do not use, do not reference)
 - Claymation / stop-motion plasticine style, the clay character sheet `media/brand/clay/*`, the claymation scenes under `media/site/farmer/*`, every static under `media/2026-10/statics/` and `media/2026-11/statics/`, and every file under `media/2026-12/statics/` committed before Dec 8 2026 (the blog-*.jpg promos, all claymation). None may be used as a reference, a blog hero, or re-posted, and every queued, held or pending row (Instagram post or blog article) that uses one of them counts as a claymation row for the Content Run's REBRAND REMAKES rule. Rule of thumb: any image that is not flat logo-style Tony art is claymation.
 - The name "the Happy Farmer" (he is Tony).

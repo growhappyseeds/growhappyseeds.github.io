@@ -8,17 +8,17 @@
 <link rel="canonical" href="https://growhappyseeds.com/grow/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/media/site/apple-touch-icon.png">
-<meta name="theme-color" content="#F6BE35">
+<meta name="theme-color" content="#FBEBDB">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Happy Seeds">
 <meta property="og:title" content="Happy Grow Helper: track your plant from seed to plate">
 <meta property="og:description" content="Photograph each milestone, see how ready your plant is, get a nudge when the next stage is due. Free from Happy Seeds.">
 <meta property="og:url" content="https://growhappyseeds.com/grow/">
-<meta property="og:image" content="https://growhappyseeds.com/media/site/farmer/farmer-sprout-wide.jpg">
+<meta property="og:image" content="https://growhappyseeds.com/media/site/home/og-tony.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..900,0..100,0..1&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
 <!-- Google Analytics 4 (G-Z51LD2VZH1) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z51LD2VZH1"></script>
 <script>
@@ -39,11 +39,10 @@ gtag('config', 'G-Z51LD2VZH1', {content_group: 'grow-helper'});
 ]}
 </script>
 <style>
-@font-face{font-family:'Lilita One';src:url('/fonts/LilitaOne.ttf') format('truetype');font-display:swap}
-:root{--sun:#F6BE35;--sun-tint:#FFF3D6;--sun-deep:#E0A41C;--ketchup:#D6362B;--ketchup-deep:#B72A20;--leaf:#2E6B34;--leaf-light:#5B9A5F;--sprout:#A7D58F;--soil:#6B4A2B;--bg:#FFFFFF;--card:#FFFFFF;--line:#ECE6DA;--ink:#26211A;--muted:#6B6254;--sky:#BFE3F7;--clay-shadow:0 10px 0 -2px rgba(107,74,43,.18),0 18px 30px -12px rgba(38,33,26,.28)}
+:root{--sun:#FCD105;--sun-tint:#FFF3D6;--sun-deep:#E0A41C;--ketchup:#EA2527;--ketchup-deep:#B72A20;--leaf:#036133;--leaf-light:#5B9A5F;--sprout:#A7D58F;--soil:#6B4A2B;--bg:#FDF2E0;--card:#FFFDF8;--line:#ECE6DA;--ink:#26211A;--muted:#6B6254;--sky:#BFE3F7;--clay-shadow:0 10px 0 -2px rgba(107,74,43,.18),0 18px 30px -12px rgba(38,33,26,.28)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;background-image:radial-gradient(circle at 20% 10%,rgba(246,190,53,.18),transparent 40%),radial-gradient(circle at 85% 90%,rgba(46,107,52,.12),transparent 40%)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Lora,Georgia,serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;background-image:radial-gradient(circle at 20% 10%,rgba(246,190,53,.18),transparent 40%),radial-gradient(circle at 85% 90%,rgba(46,107,52,.12),transparent 40%)}
 h1,h2,h3{font-family:"Old Standard TT",Georgia,serif;font-weight:700;line-height:1.08;margin:0 0 .4em;letter-spacing:-.01em}
 h1{font-size:clamp(2.2rem,6vw,3.6rem)}h2{font-size:clamp(1.5rem,3.6vw,2.1rem)}h3{font-size:1.25rem}
 h1 em,h2 em{font-style:italic;color:var(--ink)}
@@ -60,12 +59,12 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdro
 /* clay primitives */
 .clay{background:var(--card);border:3px solid var(--ink);border-radius:28px 32px 26px 30px/30px 26px 32px 28px;box-shadow:var(--clay-shadow);position:relative}
 .clay.sun{background:var(--sun)}.clay.tint{background:var(--sun-tint)}.clay.leaf{background:var(--sun);color:#fff}.clay.sky{background:var(--sky)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:400 1.15rem 'Lilita One',Georgia,serif;letter-spacing:.02em;color:var(--ink);background:var(--sun);border:3px solid var(--ink);border-radius:18px 22px 20px 24px/22px 18px 24px 20px;padding:12px 22px;cursor:pointer;text-decoration:none;box-shadow:0 5px 0 0 var(--ink);transition:transform .08s,box-shadow .08s;user-select:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:400 1.15rem 'Fraunces',Georgia,serif;letter-spacing:.02em;color:var(--ink);background:var(--sun);border:3px solid var(--ink);border-radius:18px 22px 20px 24px/22px 18px 24px 20px;padding:12px 22px;cursor:pointer;text-decoration:none;box-shadow:0 5px 0 0 var(--ink);transition:transform .08s,box-shadow .08s;user-select:none}
 .btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 0 var(--ink)}
 .btn.sun{background:var(--sun);color:var(--ink)}.btn.leaf{background:var(--sun)}.btn.ghost{background:#fff;color:var(--ink)}.btn.small{padding:8px 14px;font-size:.9rem;border-width:2px;box-shadow:0 3px 0 0 var(--ink)}
 .btn:disabled{opacity:.5;cursor:default;transform:none}
-.eyebrow{font:600 .78rem Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);margin:0 0 8px}
-input[type=text],input[type=email],input[type=date],select,textarea{width:100%;font:500 1rem Jost,sans-serif;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:14px 16px 14px 18px/16px 14px 18px 14px;padding:12px 14px;outline:none;box-shadow:inset 0 3px 0 rgba(38,33,26,.08)}
+.eyebrow{font:600 .78rem Lora,serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);margin:0 0 8px}
+input[type=text],input[type=email],input[type=date],select,textarea{width:100%;font:500 1rem Lora,serif;color:var(--ink);background:#fff;border:3px solid var(--ink);border-radius:14px 16px 14px 18px/16px 14px 18px 14px;padding:12px 14px;outline:none;box-shadow:inset 0 3px 0 rgba(38,33,26,.08)}
 input:focus,select:focus,textarea:focus{border-color:var(--ketchup);box-shadow:0 0 0 4px rgba(246,190,53,.5)}
 label{display:block;font-weight:600;margin:0 0 6px}
 .field{margin-bottom:16px}
@@ -145,12 +144,18 @@ footer a{color:inherit}
 @media(max-width:560px){.signup .row{grid-template-columns:1fr}.stage{grid-template-columns:46px 1fr}.stage .act{grid-column:1/-1;grid-auto-flow:column;justify-content:start}.stage .dot{width:46px;height:46px;font-size:1.3rem}body{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="/assets/brand.css">
 </head>
 <body>
 
-<header><div class="wrap top">
-  <a class="brand" href="/" aria-label="Happy Seeds home"><img src="/media/brand/wordmark-sun.svg" width="170" height="40" alt="Happy Seeds"></a>
-  <nav class="navlinks" aria-label="Main"><a href="/blog/">Blog</a><a href="/planting/">Planting by state</a><a class="ws" href="/#wholesale">Wholesale</a><a class="btn small" href="/">See the kit</a></nav>
+<div class="announce" aria-label="Announcements"><div class="track">
+  <span>10 curated varieties in every kit</span><span>1,000+ lab-tested seeds</span><span>24-page grow guide included</span><span>Meet Tony, our guide to discovery</span><span>The Herb Garden Kit is coming soon</span>
+  <span aria-hidden="true">10 curated varieties in every kit</span><span aria-hidden="true">1,000+ lab-tested seeds</span><span aria-hidden="true">24-page grow guide included</span><span aria-hidden="true">Meet Tony, our guide to discovery</span><span aria-hidden="true">The Herb Garden Kit is coming soon</span>
+</div></div>
+<header class="site"><div class="bar">
+  <a class="logo" href="/" aria-label="Happy Seeds home"><img src="/assets/logo-red.svg" alt="Happy Seeds" width="170" height="40"></a>
+  <nav class="main" aria-label="Main"><a href="/#kits">Shop the Kits</a><a href="/herb-kit.html">Herb Kit<span class="pill">SOON</span></a><a href="/blog/">Field Notes</a><a href="/planting/">Planting Calendars</a><a href="/wholesale/">Wholesale</a><a href="/about/">About</a></nav>
+  <a class="btn" href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Shop Now</a>
 </div></header>
 
 <main class="wrap">
@@ -168,7 +173,7 @@ footer a{color:inherit}
         <span class="pill"><img src="img/grow-guide.webp" alt="">Reminders by email</span>
       </div>
     </div>
-    <div class="scene"><img src="img/scene-farmer-sprout.webp" width="640" height="480" alt="Claymation scene: the Happy Farmer sitting on the edge of a seed tray, looking up at a giant seedling in a greenhouse" fetchpriority="high"></div>
+    <div class="scene"><img src="img/scene-farmer-sprout.webp" width="640" height="480" alt="Illustration: Tony sitting on the edge of a seed tray, looking up at a giant seedling in a greenhouse" fetchpriority="high"></div>
   </div>
 
   <div class="clay signup" id="signup">
@@ -237,7 +242,15 @@ footer a{color:inherit}
 
 </main>
 
-<footer><div class="wrap">© 2026 Happy Seeds · growhappyseeds.com · <a href="/blog/">Blog</a> · <a href="/planting/">Planting calendars</a> · <a href="/#wholesale">Wholesale</a> · <a href="https://www.instagram.com/growhappyseeds/" rel="me">Instagram</a> · <a href="mailto:hello@growhappyseeds.com">hello@growhappyseeds.com</a></div></footer>
+<footer class="site"><div class="fwrap">
+  <div class="grid">
+    <div><a class="logo" href="/" aria-label="Happy Seeds home"><img src="/assets/logo-yellow.svg" alt="Happy Seeds" width="190" height="45"></a><p>Grow something wonderful. A modern growing and food discovery brand.</p></div>
+    <div><h4>Shop</h4><ul><li><a href="https://www.amazon.com/dp/B0H1P1HGZW" target="_blank" rel="noopener">Veggie Garden Kit</a></li><li><a href="/herb-kit.html">Herb Garden Kit</a></li><li><a href="/wholesale/">Wholesale</a></li></ul></div>
+    <div><h4>Learn</h4><ul><li><a href="/blog/">Field Notes</a></li><li><a href="/planting/">Planting calendars</a></li><li><a href="/grow/">Grow Helper</a></li><li><a href="/facts.html">Kit facts</a></li></ul></div>
+    <div><h4>Say hi</h4><ul><li><a href="/about/">About us</a></li><li><a href="https://www.instagram.com/growhappyseeds/" rel="me">Instagram</a></li><li><a href="https://www.tiktok.com/@growhappyseeds" rel="me">TikTok</a></li><li><a href="mailto:hello@growhappyseeds.com">hello@growhappyseeds.com</a></li></ul></div>
+  </div>
+  <p class="fine">&copy; 2026 Happy Seeds &middot; growhappyseeds.com</p>
+</div></footer>
 
 <div id="modalRoot"></div>
 <canvas id="shareCanvas" width="1080" height="1350" style="display:none"></canvas>
@@ -419,7 +432,7 @@ function openSettings(){
 async function shareCard(plant){
   const c = $('#shareCanvas'), x = c.getContext('2d');
   x.fillStyle='#FFFBF2'; x.fillRect(0,0,1080,1350);
-  x.fillStyle='#F6BE35'; roundRect(x,40,40,1000,1270,48); x.fill(); x.lineWidth=10; x.strokeStyle='#26211A'; x.stroke();
+  x.fillStyle='#FCD105'; roundRect(x,40,40,1000,1270,48); x.fill(); x.lineWidth=10; x.strokeStyle='#26211A'; x.stroke();
   const last = (plant.events||[]).filter(e=>e.photo).slice(-1)[0];
   let img = null;
   if(last){ const b = await db.get(last.photo); if(b){ img = await createImageBitmap(b).catch(()=>null); } }
@@ -429,12 +442,12 @@ async function shareCard(plant){
   x.restore(); x.lineWidth=8; x.strokeStyle='#26211A'; roundRect(x,100,110,880,760,40); x.stroke();
   x.fillStyle='#26211A'; x.font='700 64px "Old Standard TT", Georgia, serif'; x.textAlign='center'; x.fillText(fit(x,plant.name,880),540,950);
   const r = readiness(plant), nx = nextStage(plant);
-  x.font='600 40px Jost, sans-serif'; x.fillStyle='#2E6B34'; x.fillText(`${r}% ready for harvest`,540,1010);
+  x.font='600 40px Lora, serif'; x.fillStyle='#036133'; x.fillText(`${r}% ready for harvest`,540,1010);
   x.fillStyle='#fff'; roundRect(x,140,1040,800,36,18); x.fill(); x.lineWidth=6; x.strokeStyle='#26211A'; x.stroke();
-  x.fillStyle='#2E6B34'; roundRect(x,140,1040,Math.max(36,800*r/100),36,18); x.fill();
+  x.fillStyle='#036133'; roundRect(x,140,1040,Math.max(36,800*r/100),36,18); x.fill();
   const lastEv = (plant.events||[]).slice(-1)[0]; const stg = lastEv && STAGES.concat((plant.custom||[]).map(c=>({id:c.id,name:c.name}))).find(s=>s.id===lastEv.stage);
-  x.fillStyle='#26211A'; x.font='500 34px Jost, sans-serif'; x.fillText(stg?`Latest: ${stg.name} · ${fmt(lastEv.date)}`:'Just getting started', 540, 1140);
-  x.font='600 30px Jost, sans-serif'; x.fillStyle='#B72A20'; x.fillText('Happy Grow Helper · growhappyseeds.com/grow',540,1240);
+  x.fillStyle='#26211A'; x.font='500 34px Lora, serif'; x.fillText(stg?`Latest: ${stg.name} · ${fmt(lastEv.date)}`:'Just getting started', 540, 1140);
+  x.font='600 30px Lora, serif'; x.fillStyle='#B72A20'; x.fillText('Happy Grow Helper · growhappyseeds.com/grow',540,1240);
   const blob = await new Promise(res=>c.toBlob(res,'image/jpeg',0.9));
   const file = new File([blob], `happy-grow-${plant.name.replace(/[^a-z0-9]+/gi,'-').toLowerCase()}.jpg`, {type:'image/jpeg'});
   if(navigator.canShare && navigator.canShare({files:[file]})){ try{ await navigator.share({files:[file], title:'My plant on Happy Grow Helper', text:`${plant.name}: ${r}% ready for harvest. Tracked with the Happy Grow Helper by Happy Seeds. growhappyseeds.com/grow #happygrowhelper`}); return; }catch(e){} }
