@@ -1,4 +1,4 @@
-# Happy Seeds brand system (from the Brand Playbook, Dec 2026)
+# Happy Seeds brand system (from the Brand Playbook, Dec 2026; Tony face per the logo, Dec 7 2026)
 
 Every Happy Seeds agent (Strategist, Writer, Content Run, Executor, Analyst, Optimizer, AEO Monitor, Mention Builder) reads this file before producing anything. It replaces the claymation-era rules. Where this file and an older prompt disagree, this file wins. Nothing goes live without Jared's approval.
 
@@ -96,3 +96,30 @@ Community is not followers; it is the number of people actively engaging with th
 - Never post the same thing twice. Claymation posts are being archived and replaced with new-style versions (new art, not reposts).
 - Happy Seeds email goes only from hello@growhappyseeds.com.
 - Save every Tony image to the Drive folder 17gHsmP3cSui1OFsnOXUOv-13Zl12jJmZ, titled by what it shows.
+
+## 14. Image production (every Tony image, every agent)
+**Generator:** ChatGPT in the Claude desktop app's built-in browser (Jared is signed in there). No Canva, no other generator.
+
+**References to attach to every prompt (repo paths on main, served from https://raw.githubusercontent.com/growhappyseeds/growhappyseeds.github.io/main/<path>):**
+1. `media/brand/tony/tony-logo-badge-master.png`: THE face, mustache, hair, colour and drawing-style master (the logo badge).
+2. `media/brand/tony/tony-logo-mustache-closeup.png`: the logo's mustache close up.
+3. `media/brand/tony/tony-master-sheet-v4.png`: the approved character sheet (poses, turnaround, full body).
+4. Optional style/scene reference: `media/brand/tony/tony-hero-v4.png` (approved website hero).
+5. Product scenes only: `media/brand/products/veggie-box.png` (current ORANGE Veggie Garden Kit box), `media/brand/products/herb-box.png` (green Herb Garden Kit box), `media/brand/products/veggie-varieties.jpg`, `media/brand/products/herb-varieties.jpg`.
+
+**Prompt skeleton:** "Create an image. Draw Tony, the Happy Seeds farmer, exactly like the attached logo badge (face, mustache, hair, colours, flat vector style) and the attached character sheet (body, outfit, poses). Flat vector illustration like the logo: solid flat colour fills, no texture, no gradients, thin black line only for small details. Face: one small curved eyebrow over each eye (two separate brows, never a unibrow); small solid black oval eyes (or simple arcs when smiling or eyes closed); round red cheek dot; straight nose; peach skin; short neat black hair with a sideburn; the logo's thick black mustache with a wavy top that dips in the middle and two tapered points flaring slightly outward (not a round blob, not a handlebar, no curls). Cream cowboy hat with a red band, red bandana, cream shirt with rolled sleeves, blue denim overalls with yellow buttons, brown cowboy boots; wheat sprig in his mouth in some scenes. Fit and lean adult, normal proportions. <SCENE: what Tony is doing; what grows around him; setting>. One ruby-throated hummingbird drawn like the logo's, on his hat or flying near him. Warm cream background or a simple garden setting in the palette cream, tomato red, sunflower yellow, leaf green, forest green, carrot orange, sky blue. Tony is the clear focal point, face fully visible. No text, letters, logos or watermarks. <ASPECT: Portrait 4:5 for Instagram feed, 9:16 for stories/reels covers, 16:9 for website banners>."
+
+**Scale:** product scenes: Tony small beside the real box and packets (box reads large), but at least ~20% of the frame height and recognisable at thumbnail size. Educational scenes: true to scale with the plants. Never lost, never background.
+
+**Review checklist (fail any one = regenerate, up to 3 tries, then hold as Draft):** two separate eyebrows; logo mustache shape (dip in the middle, two flared points); short straight hair, no curls; flat logo style (not claymation, not 3D, not photoreal); full outfit incl. boots; Tony is the focal point and readable at thumbnail; exactly one hummingbird (or none in a tight close-up); only real products drawn exactly from the product references (orange Veggie box, green Herb box), box portrait, pull tab on the short side, logo lettering never garbled; no other people; no text in the image; only the kit's vegetables or herbs.
+
+**After approval:** relay the image to the hello@growhappyseeds.com Drive folder 17gHsmP3cSui1OFsnOXUOv-13Zl12jJmZ through the Zapier catch hook (multipart form POST with fields name, ext=png, file) with a plain-English title of what the image shows.
+
+## 15. Retired (do not use, do not reference)
+- Claymation / stop-motion plasticine style, the clay character sheet `media/brand/clay/*`, the claymation scenes under `media/site/farmer/*`, and every claymation static under `media/2026-10/statics/` and `media/2026-11/statics/` (none may be used as a reference, a blog hero, or re-posted).
+- The name "the Happy Farmer" (he is Tony).
+- The "10 to 20 percent of the plants' height / same size as the sprouts" scale rule.
+- "Hummingbird always perched on the hat" (it may fly).
+- The yellow Veggie Garden Kit box (the current box is orange).
+- Canva image generation.
+- Claymation posts already on Instagram are to be archived by Jared and replaced with new-style versions (new art, never a repost of the same image).
