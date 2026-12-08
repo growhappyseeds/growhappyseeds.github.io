@@ -116,7 +116,7 @@ Community is not followers; it is the number of people actively engaging with th
 **After approval:** relay the image to the hello@growhappyseeds.com Drive folder 17gHsmP3cSui1OFsnOXUOv-13Zl12jJmZ through the Zapier catch hook (multipart form POST with fields name, ext=png, file) with a plain-English title of what the image shows.
 
 ## 15. Retired (do not use, do not reference)
-- Claymation / stop-motion plasticine style, the clay character sheet `media/brand/clay/*`, the claymation scenes under `media/site/farmer/*`, and every claymation static under `media/2026-10/statics/` and `media/2026-11/statics/` (none may be used as a reference, a blog hero, or re-posted).
+- Claymation / stop-motion plasticine style, the clay character sheet `media/brand/clay/*`, the claymation scenes under `media/site/farmer/*`, every static under `media/2026-10/statics/` and `media/2026-11/statics/`, and every file under `media/2026-12/statics/` committed before Dec 8 2026 (the blog-*.jpg promos, all claymation). None may be used as a reference, a blog hero, or re-posted, and every queued, held or pending row (Instagram post or blog article) that uses one of them counts as a claymation row for the Content Run's REBRAND REMAKES rule. Rule of thumb: any image that is not flat logo-style Tony art is claymation.
 - The name "the Happy Farmer" (he is Tony).
 - The "10 to 20 percent of the plants' height / same size as the sprouts" scale rule.
 - "Hummingbird always perched on the hat" (it may fly).
