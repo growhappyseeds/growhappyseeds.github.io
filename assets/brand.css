@@ -27,8 +27,9 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 
 header.site{position:sticky;top:0;z-index:40;background:var(--cream);border-bottom:2px solid var(--red);backdrop-filter:none}
 header.site .bar{max-width:min(1680px,94vw);margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:28px}
-header.site .logo{width:170px;flex:none;display:block}
-header.site .logo img{width:100%;height:auto;display:block}
+header.site .logo{flex:none;display:flex;align-items:center;gap:10px}
+header.site .logo img{width:170px;height:auto;display:block}
+header.site .logo img.mark{width:48px;height:48px}
 header.site nav.main{display:flex;gap:26px;flex:1;justify-content:center;font-family:var(--body);font-weight:600;font-size:16px}
 header.site nav.main a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
 header.site nav.main a:hover,header.site nav.main a[aria-current]{border-color:var(--red)}
@@ -38,8 +39,9 @@ header.site .btn{padding:11px 22px!important;font-size:15px!important}
 footer.site{background:var(--forest-deep)!important;color:var(--paper)!important;padding:60px 0 90px!important;margin-top:0!important;text-align:left!important;border:0!important;font-family:var(--body)!important;font-size:16px!important;border-radius:0!important}
 footer.site .fwrap{max-width:min(1680px,94vw);margin:0 auto;padding:0 28px}
 footer.site .grid{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:40px}
-footer.site .logo{width:190px;display:block}
-footer.site .logo img{width:100%;height:auto}
+footer.site .logo{display:flex;align-items:center;gap:12px}
+footer.site .logo img{width:190px;height:auto}
+footer.site .logo img.mark{width:64px;height:64px}
 footer.site h4{font-family:var(--body)!important;font-weight:700!important;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);margin:0 0 12px;font-variation-settings:normal}
 footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:16px}
 footer.site li{margin:0}
@@ -60,6 +62,9 @@ figure.edu figcaption{font-size:15px;color:var(--muted);margin-top:8px}
 }
 @media (max-width:560px){
   header.site .bar{padding:12px 20px}
-  header.site .logo{width:130px}
+  header.site .logo{gap:8px}
+  header.site .logo img{width:118px}
+  header.site .logo img.mark{width:38px;height:38px}
+  header.site .btn{white-space:nowrap;padding:10px 16px!important}
   footer.site .grid{grid-template-columns:1fr}
 }
