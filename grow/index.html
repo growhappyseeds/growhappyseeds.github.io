@@ -48,7 +48,7 @@ h1{font-size:clamp(2.2rem,6vw,3.6rem)}h2{font-size:clamp(1.5rem,3.6vw,2.1rem)}h3
 h1 em,h2 em{font-style:italic;color:var(--ink)}
 p{margin:0 0 1em}
 a{color:var(--ink)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.wrap{max-width:min(1240px,94vw);margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:2px solid var(--line)}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
 .brand img{display:block;height:36px;width:auto}
@@ -75,7 +75,7 @@ label{display:block;font-weight:600;margin:0 0 6px}
 .hero .scene img{display:block;width:100%;height:auto}
 .hero p.sub{font-size:1.15rem;color:var(--muted)}
 .trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:6px 12px;font-size:.85rem;font-weight:600}
 .pill img{width:22px;height:22px}
 /* signup */
 .signup{padding:24px 26px;max-width:560px}
@@ -173,7 +173,7 @@ footer a{color:inherit}
         <span class="pill"><img src="img/grow-guide.webp" alt="">Reminders by email</span>
       </div>
     </div>
-    <div class="scene"><img src="img/scene-farmer-sprout.webp" width="640" height="480" alt="Illustration: Tony sitting on the edge of a seed tray, looking up at a giant seedling in a greenhouse" fetchpriority="high"></div>
+    <div class="scene"><img src="img/scene-farmer-sprout.webp" width="1600" height="1200" alt="Tony, the Happy Seeds farmer, relaxing against a tomato plant" fetchpriority="high"></div>
   </div>
 
   <div class="clay signup" id="signup">

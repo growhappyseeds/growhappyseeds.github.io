@@ -156,13 +156,13 @@ src="https://www.facebook.com/tr?id=1606389660991888&ev=PageView&noscript=1"/></
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.wrap{max-width:min(1680px,94vw);margin:0 auto;padding:0 28px}
 h1,h2,h3{font-family:var(--display);font-weight:900;font-variation-settings:"SOFT" 100,"WONK" 1;line-height:1.02;margin:0;letter-spacing:-.01em}
 h1{font-size:clamp(44px,5.6vw,80px);color:var(--forest)}
 h2{font-size:clamp(34px,4.2vw,58px);color:var(--forest)}
 h3{font-size:26px}
 .eyebrow{font-family:var(--body);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin:0 0 12px}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-family:var(--body);font-weight:700;font-size:17px;padding:15px 28px;border-radius:999px;border:3px solid var(--red);transition:transform .15s,background .15s}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-family:var(--body);font-weight:700;font-size:17px;padding:15px 28px;border-radius:12px;border:3px solid var(--red);transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-2px);background:var(--red-deep);border-color:var(--red-deep)}
 .btn.ghost{background:transparent;color:var(--forest);border-color:var(--forest)}
 .btn.ghost:hover{background:var(--forest);color:#fff}
@@ -183,7 +183,7 @@ header.site .wrap{display:flex;align-items:center;gap:28px;padding-top:14px;padd
 nav.main{display:flex;gap:26px;flex:1;justify-content:center;font-weight:600;font-size:16px}
 nav.main a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
 nav.main a:hover{border-color:var(--red)}
-.pill{background:var(--sun);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.pill{background:var(--sun);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.08em;padding:2px 8px;border-radius:12px;margin-left:6px;vertical-align:2px}
 header.site .btn{padding:11px 22px;font-size:15px}
 
 /* hero */
@@ -198,7 +198,7 @@ header.site .btn{padding:11px 22px;font-size:15px}
 .badges{background:var(--paper);padding:56px 0 30px}
 .badges .row{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
 .badge{display:flex;flex-direction:column;align-items:center}
-.badge .shape{width:150px;height:150px;display:grid;place-items:center;position:relative}
+.badge .shape{width:170px;height:170px;display:grid;place-items:center;position:relative}
 .badge .shape svg{position:absolute;inset:0;width:100%;height:100%}
 .badge .shape b{position:relative;font-family:var(--display);font-weight:900;font-size:40px;line-height:1;color:var(--ink)}
 .badge .shape b small{display:block;font-size:15px;font-family:var(--body);letter-spacing:.06em}
@@ -215,7 +215,7 @@ header.site .btn{padding:11px 22px;font-size:15px}
 .kit .tile img{max-height:380px;width:auto;filter:drop-shadow(0 22px 26px rgba(0,0,0,.25))}
 .kit.veg .tile{background:var(--sun)}
 .kit.herb .tile{background:var(--leaf)}
-.kit .tag{position:absolute;top:22px;left:22px;background:var(--paper);color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.kit .tag{position:absolute;top:22px;left:22px;background:var(--paper);color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:12px}
 .kit .info{background:#fff;padding:26px 30px 30px;flex:1;display:flex;flex-direction:column;gap:6px}
 .kit .info h3{color:var(--forest)}
 .kit .info p{margin:0 0 16px;color:var(--muted)}
@@ -239,7 +239,7 @@ header.site .btn{padding:11px 22px;font-size:15px}
 .tony .art{position:relative}
 .tony .art .badgeimg{width:min(420px,100%);border-radius:50%;margin:0 auto;box-shadow:0 0 0 14px var(--forest-deep)}
 .tony .notes{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.tony .notes span{border:2px solid var(--sun);color:var(--sun);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.tony .notes span{border:2px solid var(--sun);color:var(--sun);border-radius:12px;padding:8px 16px;font-weight:600;font-size:15px}
 
 /* pillars */
 .pillars{padding:100px 0}
@@ -323,7 +323,7 @@ footer.site .fine{margin-top:44px;font-size:14px;opacity:.75}
   body{font-size:17px}
   .wrap{padding:0 20px}
   .logo{width:130px}
-  .badge .shape{width:128px;height:128px}
+  .badge .shape{width:146px;height:146px}
   .badge .shape b{font-size:34px}
   .pgrid{grid-template-columns:1fr}
   .inside ul{grid-template-columns:1fr}
@@ -351,7 +351,7 @@ footer.site .fine{margin-top:44px;font-size:14px;opacity:.75}
 </div></header>
 
 <section class="hero" aria-label="Grow something wonderful">
-  <img class="art" src="media/site/home/hero-tony.webp" srcset="media/site/home/hero-tony.webp 836w, media/site/home/hero-tony@2x.webp 1672w" sizes="100vw" width="1672" height="941" alt="Tony, the Happy Seeds farmer, relaxing against a tomato plant with a wheat sprig in his mouth while a hummingbird visits a flower" fetchpriority="high">
+  <img class="art" data-audit-crop="empty-space" src="media/site/home/hero-tony.webp" srcset="media/site/home/hero-tony.webp 1672w, media/site/home/hero-tony@2x.webp 3344w" sizes="100vw" width="1672" height="941" alt="Tony, the Happy Seeds farmer, relaxing against a tomato plant with a wheat sprig in his mouth while a hummingbird visits a flower" fetchpriority="high">
   <div class="copy"><div class="wrap" style="width:100%"><div class="inner">
     <p class="eyebrow">Rooted in curiosity</p>
     <h1>Grow something wonderful.</h1>
@@ -361,10 +361,10 @@ footer.site .fine{margin-top:44px;font-size:14px;opacity:.75}
 </section>
 
 <section class="badges" aria-label="What's in every kit"><div class="wrap row">
-  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#FCD105"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>10</b></div><p>Curated varieties</p></div>
-  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#F9B9C8"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>1,000<small>+ SEEDS</small></b></div><p>Lab tested</p></div>
-  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#C9B8F0"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>24<small>PAGES</small></b></div><p>Grow guide</p></div>
-  <div class="badge"><div class="shape"><svg viewBox="0 0 150 150" aria-hidden="true"><g fill="#9FD98F"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>100%<small>NON-GMO</small></b></div><p>All natural</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#FCD105"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>10</b></div><p>Curated varieties</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#F9B9C8"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>1,000<small>+ SEEDS</small></b></div><p>Lab tested</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#C9B8F0"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>24<small>PAGES</small></b></div><p>Grow guide</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#9FD98F"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>100%<small>NON-GMO</small></b></div><p>All natural</p></div>
 </div></section>
 
 <section class="kits" id="kits"><div class="wrap">
@@ -401,7 +401,7 @@ footer.site .fine{margin-top:44px;font-size:14px;opacity:.75}
     <p>He doesn't pretend to know everything. He just loves finding out, and he'd like you to come along.</p>
     <div class="notes"><span>Tony's Field Notes</span><span>Seed Stories</span><span>Grow Along</span><span>Garden to Table</span></div>
   </div>
-  <div class="art"><img class="badgeimg" src="media/site/home/tony-badge.webp" width="600" height="600" loading="lazy" alt="Tony in profile with a hummingbird on his hat and a wheat sprig in his mouth"></div>
+  <div class="art"><img class="badgeimg" src="media/site/home/tony-badge.webp" width="1200" height="1200" loading="lazy" alt="Tony in profile with a hummingbird on his hat and a wheat sprig in his mouth"></div>
 </div></section>
 
 <section class="pillars"><div class="wrap">
@@ -415,7 +415,7 @@ footer.site .fine{margin-top:44px;font-size:14px;opacity:.75}
 </div></section>
 
 <section class="scene"><div class="wrap grid">
-  <img src="media/site/home/tony-carrot.webp" width="600" height="617" loading="lazy" alt="Tony proudly holding up a freshly pulled carrot while a hummingbird flies beside him">
+  <img src="media/site/home/tony-carrot.webp" width="2508" height="2508" loading="lazy" alt="Tony proudly holding up a freshly pulled carrot while a hummingbird flies beside him">
   <div>
     <p class="eyebrow">Grow along with Tony</p>
     <h2>Never grown a thing? Perfect.</h2>

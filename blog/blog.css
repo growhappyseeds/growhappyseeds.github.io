@@ -2,7 +2,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 img{max-width:100%;height:auto;display:block}
 body{font-family:'Lora',Georgia,serif;background:var(--bg);color:var(--ink);font-size:18px;line-height:1.7}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.wrap{max-width:min(1680px,94vw);margin:0 auto;padding:0 24px}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.08}
 h1{font-size:clamp(36px,5vw,62px);margin:10px 0 14px}
 h1 em{font-style:normal;color:var(--ink)}
@@ -15,7 +15,7 @@ a{color:var(--ink)}
 strong{font-weight:600}
 .eyebrow{font-family:'Lora',Georgia,serif;font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--red)}
 .sub{font-family:'Lora',Georgia,serif;font-size:19px;color:var(--muted);max-width:640px}
-.btn{display:inline-block;font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:.02em;font-size:20px;background:var(--sun);color:var(--ink);text-decoration:none;padding:12px 28px 13px;border-radius:999px;box-shadow:0 5px 0 var(--red-deep),0 12px 22px rgba(246,190,53,.35)}
+.btn{display:inline-block;font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:.02em;font-size:20px;background:var(--sun);color:var(--ink);text-decoration:none;padding:12px 28px 13px;border-radius:12px;box-shadow:0 5px 0 var(--red-deep),0 12px 22px rgba(246,190,53,.35)}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .clay{border-radius:34px;box-shadow:inset 0 -6px 0 rgba(38,33,26,.06),inset 0 3px 0 rgba(255,255,255,.7),0 14px 30px rgba(38,33,26,.10)}
@@ -29,7 +29,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.93);backdro
 .navlinks a:hover,.navlinks a[aria-current]{color:var(--ink)}
 /* article */
 .post{max-width:760px;margin:0 auto;padding:28px 0 60px}
-.post .hero{margin:22px auto 30px;max-width:680px}
+.post .hero{margin:22px auto 30px;max-width:760px}
 .post .hero img{display:block;width:100%;height:auto;border-radius:24px;background:var(--cream)}
 .post .hero figcaption,.meta{font-family:'Lora',Georgia,serif;font-size:14px;color:var(--muted);margin-top:8px}
 .meta{margin:0 0 6px}
@@ -54,7 +54,7 @@ th{font-weight:700;color:var(--forest)}
 .related a{text-decoration:none;font-weight:600;color:var(--ink)}
 .related a:hover{color:var(--ink)}
 /* index */
-.cards{list-style:none;padding:0;columns:3 280px;column-gap:22px;margin:30px 0 60px}
+.cards{list-style:none;padding:0;columns:4 260px;column-gap:22px;margin:30px 0 60px}
 .cards li{break-inside:avoid;display:inline-block;width:100%;margin:0 0 22px!important;background:#fff;border-radius:30px;overflow:hidden;box-shadow:inset 0 -6px 0 rgba(38,33,26,.06),0 14px 30px rgba(38,33,26,.10);margin:0}
 .cards img{display:block;width:100%;height:auto}
 .cards .body{padding:18px 20px 22px;font-family:'Lora',Georgia,serif}
@@ -73,3 +73,11 @@ footer a{color:inherit}
 
 @media (max-width:640px){.related ul{grid-template-columns:1fr}.kit{grid-template-columns:1fr}.kit img{width:120px}.navlinks{gap:14px}.navlinks .ws{display:none}}
 .cards a:not(:has(img)) .body{border-top:8px solid var(--red);padding-top:24px}
+
+/* blog index hero: copy sits in the empty cream left side of the art */
+.bloghero{position:relative;margin:24px 0 18px;border-radius:24px;overflow:hidden;background:var(--cream)}
+.bloghero img{display:block;width:100%;height:auto}
+.bloghero .txt{padding:22px 4px 0}
+@media (min-width:900px){.bloghero .txt{position:absolute;left:4%;top:50%;transform:translateY(-50%);width:38%;padding:0}
+ .bloghero .txt h1{font-size:clamp(40px,4.2vw,72px)}}
+@media (max-width:899px){.bloghero{display:flex;flex-direction:column-reverse;background:none;border-radius:0}.bloghero img{border-radius:20px}}

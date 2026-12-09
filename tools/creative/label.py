@@ -29,12 +29,16 @@ def run(src, dst, spec):
         bb = d.textbbox((0, 0), L['text'], font=lab)
         tw, th = bb[2] - bb[0], bb[3] - bb[1]
         px, py = int(16 * s), int(10 * s)
+        # keep every chip inside the safe area: Instagram's profile grid crops the outer ~3.5% of each side
+        mx, my = 0.05 * W, 0.03 * H
+        tx = min(max(tx, mx + tw / 2 + px), W - mx - tw / 2 - px)
+        ty = min(max(ty, my + th / 2 + py), H - my - th / 2 - py)
         box = (tx - tw / 2 - px, ty - th / 2 - py, tx + tw / 2 + px, ty + th / 2 + py)
         # leader line from chip edge to point
         ex = min(max(ax, box[0]), box[2]); ey = min(max(ay, box[1]), box[3])
         d.line([(ex, ey), (ax, ay)], fill=INK, width=max(2, int(3 * s)))
         rr = int(7 * s); d.ellipse((ax - rr, ay - rr, ax + rr, ay + rr), fill=RED, outline=CREAM, width=max(2, int(3 * s)))
-        d.rounded_rectangle(box, radius=int(22 * s), fill=CREAM, outline=FOREST, width=max(2, int(3 * s)))
+        d.rounded_rectangle(box, radius=int(10 * s), fill=CREAM, outline=FOREST, width=max(2, int(3 * s)))
         d.text((tx - tw / 2 - bb[0], ty - th / 2 - bb[1]), L['text'], font=lab, fill=FOREST)
     if spec.get('title'):
         tf = ImageFont.truetype(F + 'F900.woff', int(58 * s))

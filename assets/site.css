@@ -4,7 +4,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 img{max-width:100%;height:auto;display:block}
 body{font-family:'Lora',Georgia,serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.wrap{max-width:min(1680px,94vw);margin:0 auto;padding:0 24px}
 .narrow{max-width:780px;margin:0 auto;padding:0 24px}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.1}
 h1{font-size:clamp(36px,5vw,58px);margin:10px 0 14px}
@@ -15,7 +15,7 @@ p{margin:0 0 16px}
 a{color:var(--ink)}
 .eyebrow{font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--red)}
 .sub{font-size:19px;color:var(--muted)}
-.btn{display:inline-block;font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:.02em;font-size:20px;background:var(--sun);color:var(--ink);text-decoration:none;padding:12px 26px 13px;border-radius:999px;box-shadow:0 5px 0 var(--red-deep),0 12px 22px rgba(246,190,53,.35)}
+.btn{display:inline-block;font-family:'Fraunces',Georgia,serif;font-weight:400;letter-spacing:.02em;font-size:20px;background:var(--sun);color:var(--ink);text-decoration:none;padding:12px 26px 13px;border-radius:12px;box-shadow:0 5px 0 var(--red-deep),0 12px 22px rgba(246,190,53,.35)}
 .btn:hover{transform:translateY(-2px)}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(6px)}

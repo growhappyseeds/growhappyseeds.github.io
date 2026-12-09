@@ -1,0 +1,28 @@
+# Crop and blur auditor (Jared, Dec 9 2026): after each push to main, waits for GitHub Pages,
+# then loads every sitemap page on the live site at desktop and mobile and fails the run if any
+# image is cropped, stretched or blurry. See tools/creative/audit_images.py.
+name: Image audit
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', '**.css', 'media/**', 'sitemap.xml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright
+        run: pip install playwright pillow numpy && python -m playwright install --with-deps chromium
+      - name: Wait for GitHub Pages to publish
+        run: sleep 120
+      - name: Audit live site
+        run: python tools/creative/audit_images.py --base https://growhappyseeds.com
+      - name: Audit Instagram-size blog images
+        run: python tools/creative/audit_images.py --social media/blog/*/hero.jpg
