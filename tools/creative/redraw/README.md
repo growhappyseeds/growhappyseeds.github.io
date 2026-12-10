@@ -4,4 +4,4 @@
 - For each job: full navigate to chatgpt.com, run gen2, Return, save to Drive via __hssend, download,
   re-place label points on the new art (old specs are a starting point only), label.py, audit --social, then
   write media/blog/<slug>/hero.webp + hero.jpg.
-- Done: how-to-grow-carrots-from-seed (pilot).
+- Done Dec 10 2026: all 43 lessons redrawn (carrot pilot + 42). Specs in specs/ match the new art. label.py supports title_x for off-centre titles.

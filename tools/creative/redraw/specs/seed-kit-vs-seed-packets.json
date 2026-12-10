@@ -1,4 +1,5 @@
-{"size":[1080,1350],"title":"Kit vs. loose packets","title_y":0.05,"labels":[
-{"text":"Kit: seeds + guide","at":[0.18,0.36],"to":[0.22,0.25]},
-{"text":"Grow guide","at":[0.24,0.79],"to":[0.42,0.80]},
-{"text":"Loose packets","at":[0.80,0.75],"to":[0.80,0.62]}]}
+{"size":[1080,1350],"title":"Kit vs. loose packets","title_y":0.035,"labels":[
+{"text":"Kit box","at":[0.232,0.47],"to":[0.25,0.24]},
+{"text":"Grow guide","at":[0.25,0.714],"to":[0.50,0.79]},
+{"text":"10 matched packets","at":[0.40,0.87],"to":[0.68,0.90]},
+{"text":"Loose, no guide","at":[0.75,0.657],"to":[0.80,0.82]}]}
