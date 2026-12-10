@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Root first, then shoot","title_y":0.05,"labels":[
-{"text":"Seed","at":[0.38,0.67],"to":[0.38,0.88]},
-{"text":"Root","at":[0.545,0.72],"to":[0.545,0.88]},
-{"text":"Shoot","at":[0.70,0.62],"to":[0.71,0.88]},
-{"text":"Leaves","at":[0.89,0.45],"to":[0.89,0.88]}]}
+{"size":[1080,1350],"title":"Root first, then shoot","title_y":0.035,"labels":[
+{"text":"Seed","at":[0.455,0.743],"to":[0.455,0.875]},
+{"text":"Root","at":[0.598,0.77],"to":[0.60,0.875]},
+{"text":"Shoot","at":[0.75,0.69],"to":[0.75,0.875]},
+{"text":"Leaves","at":[0.893,0.564],"to":[0.88,0.40]}]}

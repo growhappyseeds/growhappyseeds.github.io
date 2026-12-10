@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Beat the balcony heat","title_y":0.05,"labels":[
-{"text":"Heat","at":[0.38,0.43],"to":[0.44,0.27]},
-{"text":"Shade cloth","at":[0.70,0.36],"to":[0.68,0.27]},
-{"text":"Light pot, cooler roots","at":[0.44,0.88],"to":[0.40,0.965]},
-{"text":"Dark pot, hot roots","at":[0.80,0.88],"to":[0.80,0.965]}]}
+{"size":[1080,1350],"title":"Beat the balcony heat","title_y":0.035,"labels":[
+{"text":"Heat","at":[0.396,0.857],"to":[0.396,0.70]},
+{"text":"Shade cloth","at":[0.714,0.386],"to":[0.70,0.27]},
+{"text":"Light pot, cooler roots","at":[0.571,0.871],"to":[0.47,0.965]},
+{"text":"Dark pot, hot roots","at":[0.795,0.871],"to":[0.80,0.965]}]}

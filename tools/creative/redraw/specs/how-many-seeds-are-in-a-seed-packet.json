@@ -1,4 +1,4 @@
-{"size":[1080,1350],"title":"Seed size sets the count","title_y":0.05,"labels":[
-{"text":"Carrot: tiny","at":[0.72,0.31],"to":[0.72,0.165]},
-{"text":"Cucumber","at":[0.76,0.49],"to":[0.90,0.43]},
-{"text":"Melon: big","at":[0.70,0.63],"to":[0.88,0.70]}]}
+{"size":[1080,1350],"title":"Seed size sets the count","title_y":0.035,"labels":[
+{"text":"Carrot: tiny","at":[0.43,0.67],"to":[0.43,0.79]},
+{"text":"Cucumber","at":[0.625,0.67],"to":[0.62,0.79]},
+{"text":"Melon: big","at":[0.82,0.68],"to":[0.82,0.79]}]}

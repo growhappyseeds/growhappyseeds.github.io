@@ -1,4 +1,4 @@
-{"size":[1080,1350],"title":"Find the warm spots","title_y":0.045,"labels":[
-{"text":"Top of fridge","at":[0.425,0.60],"to":[0.40,0.75]},
-{"text":"Under a lamp","at":[0.82,0.56],"to":[0.75,0.68]},
-{"text":"Sunny window","at":[0.70,0.26],"to":[0.82,0.17]}]}
+{"size":[1080,1350],"title":"Find the warm spots","title_y":0.035,"labels":[
+{"text":"Top of fridge","at":[0.455,0.386],"to":[0.55,0.165]},
+{"text":"Under a lamp","at":[0.768,0.55],"to":[0.60,0.53]},
+{"text":"Sunny window","at":[0.82,0.386],"to":[0.84,0.14]}]}

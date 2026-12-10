@@ -1,4 +1,4 @@
-{"size":[1080,1350],"title":"Three labels, three meanings","title_y":0.05,"labels":[
-{"text":"Non-GMO","at":[0.435,0.53],"to":[0.43,0.745]},
-{"text":"Heirloom","at":[0.658,0.52],"to":[0.66,0.745]},
-{"text":"Organic","at":[0.872,0.52],"to":[0.87,0.745]}]}
+{"size":[1080,1350],"title":"Three labels, three meanings","title_y":0.035,"labels":[
+{"text":"Non-GMO","at":[0.473,0.507],"to":[0.47,0.76]},
+{"text":"Heirloom","at":[0.684,0.507],"to":[0.684,0.76]},
+{"text":"Organic","at":[0.875,0.507],"to":[0.875,0.76]}]}

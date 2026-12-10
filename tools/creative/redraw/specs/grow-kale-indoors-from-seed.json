@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"From seed to kale","title_y":0.12,"labels":[
-{"text":"Seed","at":[0.30,0.72],"to":[0.315,0.80]},
-{"text":"Seed leaves","at":[0.424,0.66],"to":[0.43,0.87]},
-{"text":"True leaf","at":[0.585,0.58],"to":[0.60,0.80]},
-{"text":"Harvest","at":[0.807,0.60],"to":[0.81,0.87]}]}
+{"size":[1080,1350],"title":"From seed to kale","title_y":0.035,"labels":[
+{"text":"Seed","at":[0.34,0.70],"to":[0.34,0.80]},
+{"text":"Seed leaves","at":[0.473,0.643],"to":[0.48,0.86]},
+{"text":"True leaf","at":[0.616,0.60],"to":[0.62,0.80]},
+{"text":"Harvest","at":[0.84,0.586],"to":[0.84,0.86]}]}

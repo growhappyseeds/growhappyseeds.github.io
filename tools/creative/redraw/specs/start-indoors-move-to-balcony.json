@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Harden off over 7–14 days","title_y":0.05,"labels":[
-{"text":"Shade","at":[0.335,0.74],"to":[0.335,0.885]},
-{"text":"Part sun","at":[0.522,0.74],"to":[0.522,0.935]},
-{"text":"More sun","at":[0.70,0.74],"to":[0.70,0.885]},
-{"text":"Full sun","at":[0.888,0.74],"to":[0.888,0.935]}]}
+{"size":[1080,1350],"title":"Harden off","title_x":0.27,"title_y":0.10,"labels":[
+{"text":"Shade","at":[0.86,0.255],"to":[0.86,0.255]},
+{"text":"Part sun","at":[0.86,0.49],"to":[0.86,0.49]},
+{"text":"More sun","at":[0.86,0.70],"to":[0.86,0.70]},
+{"text":"Full sun","at":[0.86,0.93],"to":[0.86,0.93]}]}

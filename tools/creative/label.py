@@ -43,7 +43,7 @@ def run(src, dst, spec):
     if spec.get('title'):
         tf = ImageFont.truetype(F + 'F900.woff', int(58 * s))
         bb = d.textbbox((0, 0), spec['title'], font=tf)
-        tx = (W - (bb[2] - bb[0])) / 2; ty = int(spec.get('title_y', 0.04) * H)
+        tx = spec.get('title_x', 0.5) * W - (bb[2] - bb[0]) / 2; ty = int(spec.get('title_y', 0.04) * H)
         d.text((tx - bb[0], ty - bb[1]), spec['title'], font=tf, fill=FOREST)
     im.save(dst, quality=90)
 

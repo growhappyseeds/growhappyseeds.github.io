@@ -1,4 +1,4 @@
-{"size":[1080,1350],"title":"Warmth, not scorching","title_y":0.05,"labels":[
-{"text":"Humidity dome","at":[0.45,0.64],"to":[0.55,0.47]},
-{"text":"Keep a gap","at":[0.66,0.706],"to":[0.66,0.82]},
-{"text":"Radiator heat","at":[0.834,0.535],"to":[0.83,0.42]}]}
+{"size":[1080,1350],"title":"Warmth, not scorching","title_y":0.035,"labels":[
+{"text":"Humidity dome","at":[0.455,0.643],"to":[0.45,0.93]},
+{"text":"Keep a gap","at":[0.66,0.707],"to":[0.66,0.82]},
+{"text":"Radiator heat","at":[0.83,0.543],"to":[0.83,0.43]}]}

@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Count back from frost","title_y":0.05,"labels":[
-{"text":"Last frost","at":[0.80,0.51],"to":[0.90,0.62]},
-{"text":"Start first","at":[0.40,0.76],"to":[0.40,0.88]},
-{"text":"Then","at":[0.64,0.76],"to":[0.64,0.88]},
-{"text":"Last","at":[0.845,0.77],"to":[0.845,0.88]}]}
+{"size":[1080,1350],"title":"Count back from frost","title_y":0.035,"labels":[
+{"text":"Last frost","at":[0.80,0.507],"to":[0.89,0.73]},
+{"text":"Start first","at":[0.384,0.843],"to":[0.40,0.955]},
+{"text":"Then","at":[0.625,0.857],"to":[0.625,0.955]},
+{"text":"Last","at":[0.87,0.857],"to":[0.87,0.955]}]}
