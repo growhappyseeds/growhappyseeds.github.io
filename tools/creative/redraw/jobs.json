@@ -1,0 +1,260 @@
+[
+ {
+  "slug": "how-to-grow-carrots-from-seed",
+  "scene": "He stands on the left third of the frame, full body, pointing at a very large carrot drawn two ways side by side: one whole carrot with its feathery green top, and the same carrot sliced lengthwise to show the paler inner core running down the middle surrounded by the brighter orange outer cortex, with fine side root hairs. Below, a simple soil row showing thinning: three crowded seedlings on the left and evenly spaced seedlings on the right.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/how-to-grow-carrots-from-seed.json"
+ },
+ {
+  "slug": "leggy-seedlings-indoors",
+  "scene": "He stands on the left third of the frame, full body, pointing at two seedlings in identical small pots side by side under two hanging grow lamps: on the left a short, sturdy, dark green seedling with thick stem directly under a lamp hung close above it; on the right a tall, thin, pale, stretched leggy seedling leaning sideways under a lamp hung far above it.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/leggy-seedlings-indoors.json"
+ },
+ {
+  "slug": "do-seeds-expire",
+  "scene": "He stands on the left third of the frame, full body, holding up a magnifying glass toward a very large bean seed cut in half lengthwise, showing the thin outer seed coat, the tiny curled embryo plant (a small root tip and two folded baby leaves) and the two large pale stored-food halves (cotyledons). Below, a row of five identical small seed packets with plain blank fronts, each one slightly more faded in colour from left to right.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/do-seeds-expire.json"
+ },
+ {
+  "slug": "how-deep-to-plant-seeds",
+  "scene": "He stands on the left third of the frame, full body, pointing at a very large cutaway of a garden bed showing the soil in cross-section with a tall wooden ruler standing in the soil. Four seeds of different sizes are buried at different depths: a tiny lettuce seed just under the surface, a carrot seed slightly deeper, a radish seed deeper, and a large bean seed the deepest. Each seed has its own small sprout arrow-shaped root starting.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/how-deep-to-plant-seeds.json"
+ },
+ {
+  "slug": "what-germination-rate-means",
+  "scene": "He kneels on the left, full body visible, gesturing with an open hand at a large damp folded paper towel laid flat on a tray, holding ten large bean seeds in two neat rows of five: nine have sprouted a small white root and a green shoot, one has not sprouted at all. A small glass of water and a spray bottle sit beside the tray.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/what-germination-rate-means.json"
+ },
+ {
+  "slug": "how-to-start-a-vegetable-garden-for-beginners",
+  "scene": "He stands on the left third of the frame, full body, pointing at a very large cutaway of soil under a healthy tomato plant, showing distinct layers from top to bottom: a thin dark layer of mulch and compost, rich dark brown topsoil full of roots and an earthworm, lighter subsoil, and pebbly bedrock at the bottom. Three simple round icons float beside the plant: a green leaf icon near the leaves, a root icon near the roots and a tomato icon near the fruit.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/how-to-start-a-vegetable-garden-for-beginners.json"
+ },
+ {
+  "slug": "apartment-vegetable-garden-from-seed",
+  "scene": "He stands on the left third, full body, pointing at a large cutaway of a sunny apartment window ledge: a seed tray of sprouts under a small clip lamp, and three pots of increasing depth side by side: a shallow wide pot of spinach, a medium pot of kale, and a deep tall pot with a staked tomato plant, the soil depth visible through the cutaway pot walls.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/apartment-vegetable-garden-from-seed.json"
+ },
+ {
+  "slug": "balcony-garden-lease-and-building-rules",
+  "scene": "He stands on the left third, full body, pointing at a large side-view diagram of a city apartment balcony: a planter box hung on the inside of the railing, a pot sitting on a drip saucer catching water, and all pots kept back from the balcony edge, with a dotted line marking the safe zone near the wall.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/balcony-garden-lease-and-building-rules.json"
+ },
+ {
+  "slug": "balcony-garden-plan-month-by-month",
+  "scene": "He stands on the left third, full body, pointing at a very large round seasonal wheel divided into twelve equal wedges coloured from winter blue through spring green, summer yellow and autumn orange; inside each wedge a tiny simple icon of a seed tray, sprout, tomato, cucumber, kale or snowflake. No numbers or letters.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/balcony-garden-plan-month-by-month.json"
+ },
+ {
+  "slug": "balcony-weight-limits-for-containers",
+  "scene": "He stands on the left third, full body, pointing at a very large old-fashioned balance scale: on one pan a big pot of dry pale soil sits high, on the other an identical pot of dark soaked soil with water drops sits low, clearly heavier.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/balcony-weight-limits-for-containers.json"
+ },
+ {
+  "slug": "beet-greens-and-beets-indoors",
+  "scene": "He stands on the left third, full body, pointing at a very large beet plant in a soil cutaway: tall green leaves with red stems above the soil line, the round swollen root below, and beside it the same beet root sliced in half showing concentric pink and white candy-stripe rings.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/beet-greens-and-beets-indoors.json"
+ },
+ {
+  "slug": "best-seed-gifts",
+  "scene": "He stands on the left third, full body, presenting with an open hand an exploded flat-lay diagram of the gift: the orange Happy Seeds Veggie Garden Kit box standing portrait, its ten coloured seed packets fanned out beside it, and the grow guide booklet, all floating slightly apart as in an exploded diagram.",
+  "prod": true,
+  "spec": "tools/creative/redraw/specs/best-seed-gifts.json"
+ },
+ {
+  "slug": "best-vegetable-seeds-for-beginners",
+  "scene": "He stands on the left third, full body, pointing along a left-to-right row of five pots arranged from fastest to slowest harvest: spinach, kale, beet, carrot, and a staked tomato with ripe fruit, each plant drawn at harvest size, with a simple dotted timeline arrow running beneath the pots.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/best-vegetable-seeds-for-beginners.json"
+ },
+ {
+  "slug": "best-vegetables-to-grow-on-a-balcony",
+  "scene": "He stands on the left third, full body, pointing at a balcony diagram arranged by height: a tall staked tomato in a big pot at the back, a pepper plant in a medium pot, a cucumber vine climbing the railing, and a low window box of spinach at the front.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/best-vegetables-to-grow-on-a-balcony.json"
+ },
+ {
+  "slug": "best-window-direction-for-growing-vegetables",
+  "scene": "He stands on the left third, full body, pointing at a large overhead floor-plan diagram of a room with a window on each of its four walls and a simple compass rose in the middle; long bright sun rays pour through the south window onto a lush tomato plant, medium rays through the east and west windows onto leafy greens, and almost no light through the north window onto a small pale seedling.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/best-window-direction-for-growing-vegetables.json"
+ },
+ {
+  "slug": "fall-and-winter-balcony-greens",
+  "scene": "He stands on the left third, full body, in a warm jacket over his outfit, pointing at three balcony pots dusted with frost crystals: a purple-stemmed Red Russian kale, a spinach rosette and a purple-top turnip with its leaves, beside a large outdoor thermometer with the red line low.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/fall-and-winter-balcony-greens.json"
+ },
+ {
+  "slug": "fall-vegetables-to-plant-in-late-summer",
+  "scene": "He stands on the left third, full body, pointing up at a large sky diagram showing two sun arcs: a high summer arc and a lower autumn arc beneath it. Below, a row of young cool-season seedlings sprouting in a raised bed: kale, spinach, beet, turnip and carrot.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/fall-vegetables-to-plant-in-late-summer.json"
+ },
+ {
+  "slug": "gifts-for-new-gardeners",
+  "scene": "He stands on the left third, full body, presenting a neat overhead flat-lay arranged on a cream surface: the orange Happy Seeds Veggie Garden Kit box standing portrait, a hand trowel, a small watering can, a pair of gardening gloves and a bundle of blank wooden plant markers.",
+  "prod": true,
+  "spec": "tools/creative/redraw/specs/gifts-for-new-gardeners.json"
+ },
+ {
+  "slug": "grow-carrots-in-a-container-indoors",
+  "scene": "He stands on the left third, full body, pointing at a very large tall pot drawn in cutaway beside a plain wooden ruler with tick marks only: loose fine soil fills the pot and three full-length straight carrots grow down nearly to the bottom, with their feathery tops above the rim.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/grow-carrots-in-a-container-indoors.json"
+ },
+ {
+  "slug": "grow-lights-for-apartment-seedlings",
+  "scene": "He stands on the left third, full body, reaching up to adjust the hanging chain of a long LED grow light bar that hangs a few inches above a tray of compact green seedlings; a soft cone of light covers the whole tray. A simple round wall clock and a plug-in timer sit nearby.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/grow-lights-for-apartment-seedlings.json"
+ },
+ {
+  "slug": "grow-spinach-indoors-from-seed",
+  "scene": "He stands on the left third, full body, pointing along a left-to-right row of four spinach stages in small pots: a sprouting seed, a seedling with two narrow seed leaves, a full harvest-size rosette of broad crinkled Bloomsdale leaves, and finally a tall bolted plant shooting up a thin flower stalk, drawn slightly faded to show it is past its best.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/grow-spinach-indoors-from-seed.json"
+ },
+ {
+  "slug": "high-rise-balcony-gardening",
+  "scene": "He stands on a high-rise balcony with city towers in the background, full body, gently brushing pollen inside a yellow tomato flower with a small paintbrush. Curved wind arrows sweep across the balcony; one tomato plant tied to a stake stands upright, another unstaked one bends over in the wind.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/high-rise-balcony-gardening.json"
+ },
+ {
+  "slug": "hot-balcony-heat-island-vegetables",
+  "scene": "He stands on the left third, full body, pointing at a sunny balcony scene: a large outdoor thermometer with the red line high, a shade cloth stretched over pepper and tomato pots, and two identical pots side by side, one light cream coloured and cool, one dark with wavy heat lines rising from it.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/hot-balcony-heat-island-vegetables.json"
+ },
+ {
+  "slug": "housewarming-gift-for-a-gardener",
+  "scene": "He stands on the left third, full body, holding out the orange Happy Seeds Veggie Garden Kit box, standing portrait and tied with a simple red ribbon bow, in front of the sunny windowsill of a freshly moved-into apartment with a couple of empty terracotta pots waiting on the sill.",
+  "prod": true,
+  "spec": "tools/creative/redraw/specs/housewarming-gift-for-a-gardener.json"
+ },
+ {
+  "slug": "how-many-seeds-are-in-a-seed-packet",
+  "scene": "He stands on the left third, full body, holding a big magnifying glass over three piles of seeds on a cream surface: a large heap of tiny dark carrot seeds, a medium heap of flat cream cucumber seeds, and a small heap of large pale melon seeds, with one plain open seed packet with a blank front beside them.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/how-many-seeds-are-in-a-seed-packet.json"
+ },
+ {
+  "slug": "how-to-read-a-seed-packet",
+  "scene": "He stands on the left third, full body, pointing at one giant seed packet drawn twice, front and back, with blank areas where words would go; the back shows simple icons only: a sun, a small calendar grid, a ruler with tick marks, two dots with a spacing arrow between them, and a sprouting seed.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/how-to-read-a-seed-packet.json"
+ },
+ {
+  "slug": "non-gmo-vs-heirloom-vs-organic-seeds",
+  "scene": "He stands on the left third, full body, pointing at three large glass jars of seeds side by side on a shelf, each with a round badge icon and no letters: the first badge shows a flower visited by a bee, the second an old red farmhouse, the third a single green leaf.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/non-gmo-vs-heirloom-vs-organic-seeds.json"
+ },
+ {
+  "slug": "radiator-heat-and-indoor-seedlings",
+  "scene": "He stands on the left third, full body, pointing at an apartment wall with an old cast-iron radiator giving off wavy heat lines; a tray of seedlings under a clear plastic humidity dome sits on a small stand a safe distance away from the radiator, with a dotted arrow showing the gap.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/radiator-heat-and-indoor-seedlings.json"
+ },
+ {
+  "slug": "seed-kit-for-kids",
+  "scene": "He kneels on the left, full body visible, pointing at a left-to-right row of four clear glass jars lined with damp paper towel, each holding a bean seed at a later stage: a plump seed, a seed with a small white root, a seed with a root and a curved shoot, and a seedling with two green leaves above the jar rim.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/seed-kit-for-kids.json"
+ },
+ {
+  "slug": "seed-kit-vs-seed-packets",
+  "scene": "He stands in the middle, full body, between two halves of the frame: on one side the orange Happy Seeds Veggie Garden Kit box standing portrait with its grow guide and ten neat coloured packets, on the other side a messy scatter of plain unbranded seed packets with blank fronts and a question-mark-shaped curl of string.",
+  "prod": true,
+  "spec": "tools/creative/redraw/specs/seed-kit-vs-seed-packets.json"
+ },
+ {
+  "slug": "starting-seeds-in-a-small-apartment",
+  "scene": "He stands on the left third, full body, pointing at a large cutaway floor plan of a small studio apartment seen from above at an angle: a seed tray sitting on top of the warm refrigerator, another tray on a bookshelf under a small lamp, and pots on a bright windowsill, each warm spot marked with a small sun-like glow.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/starting-seeds-in-a-small-apartment.json"
+ },
+ {
+  "slug": "stocking-stuffers-for-gardeners",
+  "scene": "He stands on the left third, full body, beside a large red holiday stocking hung on a cream wall, with the orange Happy Seeds Veggie Garden Kit box standing portrait peeking out of the top, a small hand trowel and a pair of gardening gloves tucked in beside it.",
+  "prod": true,
+  "spec": "tools/creative/redraw/specs/stocking-stuffers-for-gardeners.json"
+ },
+ {
+  "slug": "tomatoes-on-a-small-balcony",
+  "scene": "He stands on the left third, full body, pointing at a very large tomato plant in a big pot drawn in cutaway to show its deep roots, the main stem tied to a tall stake, ripe red fruit, and two small side shoots (suckers) growing in the joints between the main stem and the branches, each circled by a thin dashed ring.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/tomatoes-on-a-small-balcony.json"
+ },
+ {
+  "slug": "vegetable-garden-seed-kit-what-to-look-for",
+  "scene": "He stands on the left third, full body, pointing at the orange Happy Seeds Veggie Garden Kit box standing portrait, with three large round icon badges floating beside it, no letters: a sprouting seed, a fan of ten coloured seed packets, and an open grow guide booklet.",
+  "prod": true,
+  "spec": "tools/creative/redraw/specs/vegetable-garden-seed-kit-what-to-look-for.json"
+ },
+ {
+  "slug": "when-to-start-seeds-indoors",
+  "scene": "He stands on the left third, full body, pointing at a large wall calendar grid with one day marked by a blue snowflake for the last frost; below the calendar, three seed trays in a left-to-right row show what to start first: a tray of tall seedlings, a tray of medium seedlings and a tray of just-sprouted seeds, with a dotted arrow leading toward the snowflake day.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/when-to-start-seeds-indoors.json"
+ },
+ {
+  "slug": "windowsill-vegetables-from-seed",
+  "scene": "He stands on the left third, full body, gesturing at a long sunny kitchen windowsill holding five small pots in a row, each a different crop at harvest size: spinach, Red Russian kale, a Chioggia beet with its leaves, carrots with feathery tops, and a small pepper plant with green chilis.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/windowsill-vegetables-from-seed.json"
+ },
+ {
+  "slug": "grow-kale-indoors-from-seed",
+  "scene": "He stands on the left third of the frame, full body, pointing at a left-to-right row of four kale growth stages in small soil mounds: a seed just splitting with a tiny root, a sprout with two smooth oval seed leaves, a young plant with its first frilly true leaf above the seed leaves, and a full harvest-size blue-green frilly kale rosette.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/grow-kale-indoors-from-seed.json"
+ },
+ {
+  "slug": "how-much-sun-do-vegetables-need",
+  "scene": "He stands on the left third of the frame, full body, pointing at a large sun drawn in the sky with a wide arc showing its path across the day. Beneath the arc two raised garden beds: on the right a fruiting bed of tomato and pepper plants in full sun, on the left a leafy bed of lettuce and spinach in partly shaded light under a small tree.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/how-much-sun-do-vegetables-need.json"
+ },
+ {
+  "slug": "why-are-my-seeds-not-germinating",
+  "scene": "He stands on the left third of the frame, full body, scratching his head and pointing at a very large soil cutaway divided into four side-by-side panels: a seed buried far too deep with no sprout, a seed sitting in waterlogged soil with a puddle, a seed in cold soil with frost crystals and a snowflake, and a seed at the right shallow depth in warm moist soil with a healthy green sprout.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/why-are-my-seeds-not-germinating.json"
+ },
+ {
+  "slug": "peppers-and-eggplant-on-a-balcony",
+  "scene": "He stands on the left third of the frame, full body, pointing at a very large red bell pepper cut in half crosswise, showing the thick glossy outer wall, the pale ribs (membranes) dividing the inside into lobes, and the central placenta crown holding many small flat cream seeds. Beside it, a smaller purple eggplant cut lengthwise showing its pale spongy flesh dotted with tiny seeds.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/peppers-and-eggplant-on-a-balcony.json"
+ },
+ {
+  "slug": "start-indoors-move-to-balcony",
+  "scene": "He stands on the left third of the frame, full body, carrying a seedling tray, in front of a left-to-right sequence of four apartment balcony scenes showing the same tray of seedlings: first in deep shade beside the door, then in partial shade, then in morning sun, then planted in a large pot in full sun. A small sun icon grows larger in each scene.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/start-indoors-move-to-balcony.json"
+ },
+ {
+  "slug": "cucumbers-on-a-balcony-railing-trellis",
+  "scene": "He stands on the left third of the frame, full body, pointing at a large cucumber vine climbing a simple wooden trellis. Two flowers are drawn large and clear: a male yellow flower on a plain thin stem, and a female yellow flower with a tiny baby cucumber swelling behind its petals. One curly green tendril is shown wrapped around the trellis.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/cucumbers-on-a-balcony-railing-trellis.json"
+ },
+ {
+  "slug": "how-to-grow-tomatoes-from-seed",
+  "scene": "He stands on the left third of the frame, full body, pointing at a very large tomato sliced in half crosswise, showing the red outer skin and wall, the pale central core, and the seed chambers full of seeds in jelly-like gel. Below, a left-to-right row of three stages in small soil mounds: a young sprout, a plant with small yellow flowers, and a plant with a ripe red tomato.",
+  "prod": false,
+  "spec": "tools/creative/redraw/specs/how-to-grow-tomatoes-from-seed.json"
+ }
+]

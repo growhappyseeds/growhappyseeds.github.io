@@ -1,0 +1,7 @@
+{"size": [1080, 1350], "title": "Inside a carrot", "title_y": 0.035, "labels": [
+{"text": "Leafy top", "at": [0.57, 0.29], "to": [0.57, 0.15]},
+{"text": "Core", "at": [0.835, 0.52], "to": [0.92, 0.75]},
+{"text": "Outer layer", "at": [0.772, 0.50], "to": [0.66, 0.79]},
+{"text": "Root hairs", "at": [0.51, 0.64], "to": [0.45, 0.73]},
+{"text": "Crowded", "at": [0.48, 0.87], "to": [0.48, 0.955]},
+{"text": "Thinned", "at": [0.75, 0.865], "to": [0.80, 0.955]}]}

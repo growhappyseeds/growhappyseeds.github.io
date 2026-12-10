@@ -1,0 +1,8 @@
+{"size":[1080,1350],"title":"What feeds a plant","title_y":0.05,"labels":[
+{"text":"Mulch","at":[0.58,0.645],"to":[0.58,0.645]},
+{"text":"Topsoil","at":[0.45,0.715],"to":[0.45,0.715]},
+{"text":"Subsoil","at":[0.47,0.835],"to":[0.47,0.835]},
+{"text":"Bedrock","at":[0.62,0.915],"to":[0.62,0.915]},
+{"text":"Potassium","at":[0.88,0.31],"to":[0.86,0.25]},
+{"text":"Nitrogen","at":[0.88,0.50],"to":[0.88,0.455]},
+{"text":"Phosphorus","at":[0.88,0.69],"to":[0.85,0.655]}]}
