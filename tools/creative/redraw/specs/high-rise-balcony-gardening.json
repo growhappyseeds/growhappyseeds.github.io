@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Wind, stakes and a paintbrush","title_y":0.045,"labels":[
-{"text":"Hand-pollinate","at":[0.76,0.35],"to":[0.86,0.46]},
-{"text":"Staked","at":[0.48,0.62],"to":[0.48,0.47]},
-{"text":"Unstaked","at":[0.79,0.80],"to":[0.72,0.68]},
-{"text":"Wind","at":[0.86,0.58],"to":[0.94,0.53]}]}
+{"size":[1080,1350],"title":"Wind, stakes and a paintbrush","title_y":0.035,"labels":[
+{"text":"Hand-pollinate","at":[0.41,0.443],"to":[0.62,0.30]},
+{"text":"Staked","at":[0.50,0.60],"to":[0.50,0.965]},
+{"text":"Unstaked","at":[0.786,0.67],"to":[0.76,0.965]},
+{"text":"Wind","at":[0.875,0.47],"to":[0.87,0.36]}]}

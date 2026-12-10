@@ -1,4 +1,4 @@
-{"size":[1080,1350],"title":"Light close, on a timer","title_y":0.05,"labels":[
-{"text":"LED bar","at":[0.56,0.575],"to":[0.62,0.47]},
-{"text":"Seedlings","at":[0.56,0.77],"to":[0.56,0.925]},
-{"text":"Timer","at":[0.89,0.58],"to":[0.90,0.70]}]}
+{"size":[1080,1350],"title":"Light close, on a timer","title_y":0.035,"labels":[
+{"text":"LED bar","at":[0.59,0.52],"to":[0.59,0.27]},
+{"text":"Seedlings","at":[0.625,0.714],"to":[0.62,0.86]},
+{"text":"Timer","at":[0.91,0.564],"to":[0.89,0.635]}]}

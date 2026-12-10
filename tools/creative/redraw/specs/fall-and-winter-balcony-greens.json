@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Greens that shrug off frost","title_y":0.05,"labels":[
-{"text":"Kale","at":[0.383,0.64],"to":[0.38,0.965]},
-{"text":"Spinach","at":[0.606,0.685],"to":[0.606,0.965]},
-{"text":"Turnip","at":[0.834,0.735],"to":[0.834,0.965]},
-{"text":"Cold snap","at":[0.905,0.47],"to":[0.73,0.30]}]}
+{"size":[1080,1350],"title":"Greens that shrug off frost","title_y":0.035,"labels":[
+{"text":"Kale","at":[0.455,0.67],"to":[0.455,0.965]},
+{"text":"Spinach","at":[0.643,0.73],"to":[0.643,0.965]},
+{"text":"Turnip","at":[0.85,0.757],"to":[0.85,0.965]},
+{"text":"Cold snap","at":[0.84,0.48],"to":[0.68,0.20]}]}
