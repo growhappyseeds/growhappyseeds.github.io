@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Match the pot to the crop","title_y":0.05,"labels":[
-{"text":"Sprouts","at":[0.35,0.66],"to":[0.34,0.78]},
-{"text":"Shallow","at":[0.54,0.645],"to":[0.53,0.85]},
-{"text":"Medium","at":[0.70,0.64],"to":[0.70,0.78]},
-{"text":"Deep","at":[0.874,0.64],"to":[0.87,0.85]}]}
+{"size":[1080,1350],"title":"Match the pot to the crop","title_y":0.035,"labels":[
+{"text":"Sprouts","at":[0.366,0.70],"to":[0.37,0.82]},
+{"text":"Shallow","at":[0.545,0.70],"to":[0.54,0.88]},
+{"text":"Medium","at":[0.705,0.69],"to":[0.71,0.82]},
+{"text":"Deep","at":[0.875,0.67],"to":[0.87,0.88]}]}

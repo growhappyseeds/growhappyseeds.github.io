@@ -1,5 +1,5 @@
-{"size":[1080,1350],"title":"Your balcony year","title_y":0.05,"labels":[
-{"text":"Winter","at":[0.444,0.344],"to":[0.50,0.19]},
-{"text":"Spring","at":[0.78,0.42],"to":[0.88,0.19]},
-{"text":"Summer","at":[0.60,0.76],"to":[0.62,0.89]},
-{"text":"Autumn","at":[0.37,0.66],"to":[0.40,0.89]}]}
+{"size":[1080,1350],"title":"Your balcony year","title_y":0.035,"labels":[
+{"text":"Winter","at":[0.545,0.314],"to":[0.55,0.19]},
+{"text":"Spring","at":[0.786,0.40],"to":[0.87,0.24]},
+{"text":"Summer","at":[0.80,0.686],"to":[0.80,0.93]},
+{"text":"Autumn","at":[0.48,0.514],"to":[0.45,0.885]}]}

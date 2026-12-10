@@ -1,8 +1,8 @@
-{"size":[1080,1350],"title":"What feeds a plant","title_y":0.05,"labels":[
-{"text":"Mulch","at":[0.58,0.645],"to":[0.58,0.645]},
-{"text":"Topsoil","at":[0.45,0.715],"to":[0.45,0.715]},
-{"text":"Subsoil","at":[0.47,0.835],"to":[0.47,0.835]},
-{"text":"Bedrock","at":[0.62,0.915],"to":[0.62,0.915]},
-{"text":"Potassium","at":[0.88,0.31],"to":[0.86,0.25]},
-{"text":"Nitrogen","at":[0.88,0.50],"to":[0.88,0.455]},
-{"text":"Phosphorus","at":[0.88,0.69],"to":[0.85,0.655]}]}
+{"size":[1080,1350],"title":"What feeds a plant","title_y":0.035,"labels":[
+{"text":"Mulch","at":[0.46,0.643],"to":[0.46,0.643]},
+{"text":"Topsoil","at":[0.52,0.74],"to":[0.52,0.74]},
+{"text":"Subsoil","at":[0.68,0.857],"to":[0.68,0.857]},
+{"text":"Bedrock","at":[0.55,0.943],"to":[0.55,0.943]},
+{"text":"Potassium","at":[0.89,0.30],"to":[0.86,0.235]},
+{"text":"Nitrogen","at":[0.89,0.50],"to":[0.86,0.44]},
+{"text":"Phosphorus","at":[0.89,0.73],"to":[0.84,0.66]}]}

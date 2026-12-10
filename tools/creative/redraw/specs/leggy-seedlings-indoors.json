@@ -1,1 +1,5 @@
-{"size": [1080, 1350], "title_y": 0.03, "labels": [{"text": "Lamp close", "at": [0.517, 0.37], "to": [0.3, 0.14]}, {"text": "Lamp too high", "at": [0.865, 0.17], "to": [0.66, 0.1]}, {"text": "Stocky", "at": [0.52, 0.62], "to": [0.52, 0.955]}, {"text": "Leggy", "at": [0.86, 0.45], "to": [0.86, 0.955]}]}
+{"size":[1080,1350],"title":"Leggy or stocky?","title_y":0.035,"labels":[
+{"text":"Lamp close","at":[0.57,0.555],"to":[0.70,0.47]},
+{"text":"Lamp too high","at":[0.83,0.385],"to":[0.83,0.24]},
+{"text":"Stocky","at":[0.57,0.69],"to":[0.57,0.92]},
+{"text":"Leggy","at":[0.87,0.63],"to":[0.83,0.92]}]}
