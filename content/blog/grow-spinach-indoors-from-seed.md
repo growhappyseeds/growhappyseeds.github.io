@@ -3,7 +3,7 @@ title: "How to Grow Spinach Indoors From Seed Without Bolting"
 slug: "grow-spinach-indoors-from-seed"
 description: "How to grow spinach indoors from seed in a city apartment: the cool room, window or lamp, pot depth and sowing plan that keep Bloomsdale from bolting."
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-11
 eyebrow: "City apartment growing"
 read: 7
 answer: "Spinach grows indoors from seed in a box 6 to 8 inches deep by a south or west window, or under a lamp timed to 10 to 12 hours. Keep the room at 60 to 70 degrees F, away from the radiator, and cut outer leaves from about a month on to beat bolting."
@@ -26,6 +26,8 @@ faq:
     a: "Yes. Winter gives the short days and cool room spinach wants; the catch is light, so use the brightest window you have or a lamp. UC Marin Master Gardeners say growth is fastest at 60 to 65 degrees F, a temperature most apartments hold near a window in winter."
   - q: "Can the whole vegetable kit grow indoors like the spinach?"
     a: "No. Spinach, kale, carrot, beet and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and needs a balcony, an approved roof or a community plot to finish them."
+  - q: "How do you care for spinach indoors?"
+    a: "Give it a cool, bright window or a lamp on a 10 to 12 hour timer, in a room at 60 to 70 degrees F away from the radiator. Water when the top half inch of mix is dry, feed half-strength every two to three weeks after the first month, and cut outer leaves from about a month on."
 ---
 
 This guide is for the apartment with no balcony: a window or two, a radiator under one of them, and no outdoor space you are allowed to use. The constraint is light, because an indoor pot gets a fraction of what a garden bed gets. Spinach has a second constraint, bolting, and the apartment turns out to help with that one.

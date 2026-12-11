@@ -1,7 +1,7 @@
 ---
 title: "Stocking Stuffers for Gardeners: 15 Small Gifts Under $25"
 slug: "stocking-stuffers-for-gardeners"
-description: "Stocking stuffers for gardeners under $25 that get used: seeds, hand tools, gloves, labels, a journal and more, with what to check on each and what to skip."
+description: "Best stocking stuffers for gardeners: a vegetable seed kit, bypass pruners, gloves, metal labels, a soil thermometer. 15 gifts under $25 to use in spring."
 date: 2026-11-12
 updated: 2026-11-12
 eyebrow: "Gift guide"

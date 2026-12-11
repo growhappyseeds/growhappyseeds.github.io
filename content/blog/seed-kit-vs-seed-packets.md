@@ -1,7 +1,7 @@
 ---
 title: "Seed Kit vs Seed Packets: Which Is Better for a First Garden?"
 slug: "seed-kit-vs-seed-packets"
-description: "Seed kit vs individual seed packets for a first garden: an honest look at cost per variety, seed waste, curation, instructions, gifting, and when packets win."
+description: "Seed kit vs seed packets: a kit wins for a first garden, with curated crops and instructions for less per variety. Packets win once you know what to grow."
 date: 2026-11-01
 updated: 2026-11-01
 eyebrow: "Buying guide"

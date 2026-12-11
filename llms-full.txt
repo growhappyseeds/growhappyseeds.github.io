@@ -283,7 +283,7 @@ title: "How to Grow Beets Indoors From Seed: Greens First, Roots Later"
 slug: "beet-greens-and-beets-indoors"
 description: "How to grow beets indoors from seed in a city apartment: pot depth, thinning the seed clusters, cutting greens from a month on, and when a window grows a root."
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 eyebrow: "City apartment growing"
 read: 7
 answer: "Beets grow indoors from seed in a pot 8 to 10 inches deep by a south or west window, or under a lamp for about 16 hours a day. Count on the greens from about a month on, and on small roots only if the plant gets several hours of direct sun."
@@ -306,6 +306,8 @@ faq:
     a: "Take the outer leaves and leave the center. Iowa State University Extension says up to a third of the foliage can be cut without harming the root, snipped once the leaves are 6 to 8 inches long. For baby leaves, cut at 4 to 6 inches and the plants regrow once or twice."
   - q: "Can the whole vegetable kit grow indoors like the beets?"
     a: "No. Beet, kale, spinach, carrot and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and needs a balcony, an approved roof or a community plot to finish them."
+  - q: "How do you care for beets indoors?"
+    a: "Give them a south or west window with several hours of direct sun, or a lamp about 16 hours a day. Water when the top inch of mix is dry and empty the saucer, keep the room on the cool side, feed half-strength every two to three weeks after the first month, and cut outer leaves, leaving the center."
 ---
 
 This guide is for the apartment with no balcony: one or two windows, a radiator, and no outdoor space you are allowed to use. The constraint is light, and a root crop feels it more than a leaf crop. Beets fit anyway, because every beet is a leaf crop first and a root crop second.
@@ -1165,7 +1167,7 @@ title: "How to Grow Spinach Indoors From Seed Without Bolting"
 slug: "grow-spinach-indoors-from-seed"
 description: "How to grow spinach indoors from seed in a city apartment: the cool room, window or lamp, pot depth and sowing plan that keep Bloomsdale from bolting."
 date: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-11
 eyebrow: "City apartment growing"
 read: 7
 answer: "Spinach grows indoors from seed in a box 6 to 8 inches deep by a south or west window, or under a lamp timed to 10 to 12 hours. Keep the room at 60 to 70 degrees F, away from the radiator, and cut outer leaves from about a month on to beat bolting."
@@ -1188,6 +1190,8 @@ faq:
     a: "Yes. Winter gives the short days and cool room spinach wants; the catch is light, so use the brightest window you have or a lamp. UC Marin Master Gardeners say growth is fastest at 60 to 65 degrees F, a temperature most apartments hold near a window in winter."
   - q: "Can the whole vegetable kit grow indoors like the spinach?"
     a: "No. Spinach, kale, carrot, beet and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and needs a balcony, an approved roof or a community plot to finish them."
+  - q: "How do you care for spinach indoors?"
+    a: "Give it a cool, bright window or a lamp on a 10 to 12 hour timer, in a room at 60 to 70 degrees F away from the radiator. Water when the top half inch of mix is dry, feed half-strength every two to three weeks after the first month, and cut outer leaves from about a month on."
 ---
 
 This guide is for the apartment with no balcony: a window or two, a radiator under one of them, and no outdoor space you are allowed to use. The constraint is light, because an indoor pot gets a fraction of what a garden bed gets. Spinach has a second constraint, bolting, and the apartment turns out to help with that one.
@@ -2695,7 +2699,7 @@ Find your frost dates on the [state planting calendars](/planting/) and confirm 
 ---
 title: "How Many Seeds Are in a Seed Packet? Counts by Vegetable"
 slug: "how-many-seeds-are-in-a-seed-packet"
-description: "How many seeds a packet holds for tomato, carrot, kale, spinach, beet and more, why counts vary so much by crop and brand, and how many a home garden needs."
+description: "How many seeds are in a seed packet? From about 10 to over a thousand: a gram of carrot seed is about 700 seeds, a gram of cucumber about 35."
 date: 2026-11-14
 updated: 2026-11-14
 eyebrow: "Seed basics"
@@ -3410,7 +3414,7 @@ A sunny balcony is what lets an apartment gardener grow the warm-season half of 
 ---
 title: "Stocking Stuffers for Gardeners: 15 Small Gifts Under $25"
 slug: "stocking-stuffers-for-gardeners"
-description: "Stocking stuffers for gardeners under $25 that get used: seeds, hand tools, gloves, labels, a journal and more, with what to check on each and what to skip."
+description: "Best stocking stuffers for gardeners: a vegetable seed kit, bypass pruners, gloves, metal labels, a soil thermometer. 15 gifts under $25 to use in spring."
 date: 2026-11-12
 updated: 2026-11-12
 eyebrow: "Gift guide"
@@ -3955,7 +3959,7 @@ Start with the forgiving crops at the top of the table, get one full cycle of so
 ---
 title: "Seed Kit vs Seed Packets: Which Is Better for a First Garden?"
 slug: "seed-kit-vs-seed-packets"
-description: "Seed kit vs individual seed packets for a first garden: an honest look at cost per variety, seed waste, curation, instructions, gifting, and when packets win."
+description: "Seed kit vs seed packets: a kit wins for a first garden, with curated crops and instructions for less per variety. Packets win once you know what to grow."
 date: 2026-11-01
 updated: 2026-11-01
 eyebrow: "Buying guide"

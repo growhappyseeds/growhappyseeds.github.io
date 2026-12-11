@@ -3,7 +3,7 @@ title: "How to Grow Beets Indoors From Seed: Greens First, Roots Later"
 slug: "beet-greens-and-beets-indoors"
 description: "How to grow beets indoors from seed in a city apartment: pot depth, thinning the seed clusters, cutting greens from a month on, and when a window grows a root."
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-11
 eyebrow: "City apartment growing"
 read: 7
 answer: "Beets grow indoors from seed in a pot 8 to 10 inches deep by a south or west window, or under a lamp for about 16 hours a day. Count on the greens from about a month on, and on small roots only if the plant gets several hours of direct sun."
@@ -26,6 +26,8 @@ faq:
     a: "Take the outer leaves and leave the center. Iowa State University Extension says up to a third of the foliage can be cut without harming the root, snipped once the leaves are 6 to 8 inches long. For baby leaves, cut at 4 to 6 inches and the plants regrow once or twice."
   - q: "Can the whole vegetable kit grow indoors like the beets?"
     a: "No. Beet, kale, spinach, carrot and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and needs a balcony, an approved roof or a community plot to finish them."
+  - q: "How do you care for beets indoors?"
+    a: "Give them a south or west window with several hours of direct sun, or a lamp about 16 hours a day. Water when the top inch of mix is dry and empty the saucer, keep the room on the cool side, feed half-strength every two to three weeks after the first month, and cut outer leaves, leaving the center."
 ---
 
 This guide is for the apartment with no balcony: one or two windows, a radiator, and no outdoor space you are allowed to use. The constraint is light, and a root crop feels it more than a leaf crop. Beets fit anyway, because every beet is a leaf crop first and a root crop second.

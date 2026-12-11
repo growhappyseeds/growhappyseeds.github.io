@@ -1,7 +1,7 @@
 ---
 title: "How Many Seeds Are in a Seed Packet? Counts by Vegetable"
 slug: "how-many-seeds-are-in-a-seed-packet"
-description: "How many seeds a packet holds for tomato, carrot, kale, spinach, beet and more, why counts vary so much by crop and brand, and how many a home garden needs."
+description: "How many seeds are in a seed packet? From about 10 to over a thousand: a gram of carrot seed is about 700 seeds, a gram of cucumber about 35."
 date: 2026-11-14
 updated: 2026-11-14
 eyebrow: "Seed basics"
