@@ -37,22 +37,33 @@ def rounded(img, r):
 def logo(size):
     return Image.open(os.path.join(ROOT, 'media/brand/logo/happy-seeds-logo.png')).convert('RGBA').resize((size, size), Image.LANCZOS)
 
+def load_art(ref):
+    """'path' or 'sheet.jpg#k': panel k (0-3, row by row) of a 2x2 sheet, trimmed 1.2% to drop gutters."""
+    path, _, k = ref.partition('#')
+    if not os.path.isabs(path): path = os.path.join(ROOT, path)
+    im = Image.open(path).convert('RGB')
+    if not k: return im
+    k = int(k); pw, ph = im.width // 2, im.height // 2
+    x, y = (k % 2) * pw, (k // 2) * ph; t = int(pw * 0.012)
+    return im.crop((x + t, y + t, x + pw - t, y + ph - t))
+
 def step_slide(i, n, step):
     im = Image.new('RGB', (W, H), PAPER); d = ImageDraw.Draw(im)
     eb = font('Jost.ttf', 30, 700)
     tracked(d, (80, 84), f'STEP {i} OF {n}', eb, RED, 5)
     im.paste(logo(96), (W - 80 - 96, 56), logo(96))
-    hf = font('F900.woff', 82); y = 140
+    hf = font('F900.woff', 86); y = 150
     for line in wrap(d, step['head'], hf, W - 160)[:2]:
         d.text((80, y), line, font=hf, fill=FOREST); y += 92
-    bf = font('Jost.ttf', 40, 450); y += 18
+    bf = font('Jost.ttf', 44, 450); y += 22
     for line in wrap(d, step['body'], bf, W - 160)[:3]:
-        d.text((80, y), line, font=bf, fill=INK); y += 54
-    art = Image.open(step['img']).convert('RGB')
+        d.text((80, y), line, font=bf, fill=INK); y += 60
+    art = load_art(step['img'])
     aw = W - 120; ah = int(aw * art.height / art.width)
-    top = max(y + 30, H - 60 - ah)
-    if top + ah > H - 60:  # shrink to fit the space left
-        ah = H - 60 - top; aw = int(ah * art.width / art.height)
+    avail = H - 70 - (y + 40)
+    if ah > avail:  # shrink to fit the space left
+        ah = avail; aw = int(ah * art.width / art.height)
+    top = y + 40 + (avail - ah) // 2  # centre the art in the space under the text
     art = art.resize((aw, ah), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
     ra = rounded(art, 28); im.paste(ra, ((W - aw) // 2, top), ra)
     return im
@@ -78,7 +89,7 @@ def cta_slide():
 def build(spec, out):
     os.makedirs(out, exist_ok=True)
     paths = []
-    cov = Image.open(spec['cover']).convert('RGB').resize((W, H), Image.LANCZOS)
+    cov = load_art(spec['cover']).convert('RGB').resize((W, H), Image.LANCZOS)
     p = os.path.join(out, '01.jpg'); cov.save(p, quality=92); paths.append(p)
     n = len(spec['steps'])
     for i, st in enumerate(spec['steps'], 1):
