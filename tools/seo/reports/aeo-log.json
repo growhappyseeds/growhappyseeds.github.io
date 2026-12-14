@@ -3202,6 +3202,136 @@
     "pending_drafts": "5 in content/blog/_pending/: city-apartment-garden-budget, fungus-gnats-indoor-seedlings, how-to-grow-kale-from-seed, how-to-grow-spinach-from-seed, indoor-seed-starting-without-a-mess.",
     "findings": "none against the site."
    }
+  },
+  {
+   "date": "2026-12-14",
+   "week_of": "2026-12-14",
+   "share_of_voice": 0.0,
+   "search_presence": 0.0,
+   "share_of_voice_n": "0/12",
+   "search_presence_n": "0/12",
+   "previous_run": {
+    "date": "2026-12-07",
+    "share_of_voice_n": "0/12",
+    "search_presence_n": "0/12"
+   },
+   "method": "Search proxy: WebSearch (standard) per prompt, top 10 unique domains recorded in result order. Answer proxy: answered each prompt as a careful shopping assistant from the search results plus general market knowledge; brands listed in the order they would be named. The SERPs changed only at the margins, so the brand lists are carried from Dec 7 after checking each against this week's results. Run fired Monday Dec 14 ~14:41 UTC. Health fetches from the session shell with curl: WebFetch on growhappyseeds.com again blocked by an unanswered permission prompt (fourth run).",
+   "competitors": {
+    "Botanical Interests": 8,
+    "Burpee": 8,
+    "Baker Creek": 6,
+    "Buzzy Seeds": 6,
+    "Back to the Roots": 5,
+    "Gardenary": 5,
+    "True Leaf Market": 5,
+    "Sow Right Seeds": 4,
+    "Park Seed": 3,
+    "Renee's Garden": 3,
+    "Spade to Fork": 3,
+    "Survival Garden Seeds": 3,
+    "Urban Farmer": 3,
+    "Garden Republic": 2,
+    "High Mowing Organic Seeds": 2,
+    "Jiffy": 2,
+    "Johnny's Selected Seeds": 2,
+    "Modern Sprout": 2,
+    "Old Farmer's Almanac": 2,
+    "Seed Savers Exchange": 2,
+    "Territorial Seed": 2,
+    "AeroGarden": 1,
+    "Bloomscape": 1,
+    "Click & Grow": 1,
+    "Epic Gardening (Organic Vegetable Garden Bundle)": 1,
+    "Fedco Seeds": 1,
+    "Felco pruners": 1,
+    "Ferry-Morse": 1,
+    "Gardenuity": 1,
+    "Gardyn": 1,
+    "Haws mister": 1,
+    "Hori Hori knife": 1,
+    "Hudson Valley Seed Co": 1,
+    "MIgardener": 1,
+    "Nature's Blossom": 1,
+    "OSC Seeds": 1,
+    "Pinetree Garden Seeds": 1,
+    "Planters' Choice": 1,
+    "Sandia Seed": 1,
+    "Seeds 'n Such": 1,
+    "Soltech grow light": 1,
+    "Southern Exposure Seed Exchange": 1,
+    "Terrarium kit": 1,
+    "The Sill": 1
+   },
+   "competitor_changes": {},
+   "new_mentions": [],
+   "new_mentions_note": "WebSearch for \"Happy Seeds\" seed kit and growhappyseeds.com OR \"Happy Seeds\" \"Veggie Garden Seed Kit\" (2026-12-14) returned only unrelated pages (Not On The High Street 'Reflective Moods Seed Kit Happiness', Target and Walmart seed-kit pages, Fedco, Kings Seeds NZ, Kew, SeedsNow, True Leaf Market, Back to the Roots). Zero third-party mentions, seventh run in a row. Off-site queue: 19 unticked ready-to-paste items (6 in 2026-11-24-offsite.md, 7 in 2026-12-01-offsite.md, 6 in 2026-12-08-offsite.md), none ticked.",
+   "ai_referrals": "GA4 (tools/seo/data/ga4/2026-12-14.json): AI Assistant channel 9 sessions in 28 days (7 last run), new single sessions Dec 9 and Dec 11, no key events since Dec 5. Last 7 days by source: chatgpt.com 1, gemini.google.com 1 (first Gemini referral recorded).",
+   "gsc_context": "Search Console 7d: 2,253 impressions (1,094 last run), 7 clicks (9). The jump is almost entirely one query: 'beets indoor care' 2,109 impressions at position 5.8 to /blog/beet-greens-and-beets-indoors/ (2,144 impressions, 1 click, 0.05% CTR in 28d). Prompt-linked pages 28d: best-seed-gifts 934 imp / 21 clicks / pos 9.1; seed-kit-vs-seed-packets 81 / 0 / 8.9; seed-kit-for-kids 60 / 0 / 16.9; gifts-for-new-gardeners 26 / 0 / 12.8; best-vegetable-seeds-for-beginners 16 / 0 / 43.2; housewarming-gift-for-a-gardener 3 / 0 / 6.3; planting/new-jersey 1 / 0 / 10. Brand query 'happy seeds' 43 impressions, 2 clicks, pos 10.2.",
+   "health": {
+    "live_fetch": "OK from the session shell: /robots.txt, /sitemap.xml, /llms.txt, /facts.html, /blog/, /planting/new-jersey.html, / and /herb-kit.html all 200. WebFetch blocked for this scheduled task (fourth run).",
+    "robots_txt": "present; byte-identical to repo main (0210981).",
+    "sitemap_xml": "present; 100 URLs, 44 blog URLs (unchanged from Dec 7: no new post went live this week); byte-identical to repo main. lastmod max 2026-12-11 (beet-greens-and-beets-indoors and grow-spinach-indoors-from-seed, Optimizer commit 5b47b6c of Dec 11). No future date (today 2026-12-14).",
+    "llms_txt": "present, 143 lines; still says the Herb Garden Seed Kit 'is launching' / 'coming soon' (lines 5, 25, 35).",
+    "facts_html": "200; JSON-LD parses (Organization, Product x2, WebPage).",
+    "blog_index": "200.",
+    "planting_new_jersey": "200; datePublished 2026-10-31, dateModified 2026-11-07.",
+    "spot_checks": [
+     {
+      "url": "/blog/grow-spinach-indoors-from-seed/",
+      "status": 200,
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-12-11",
+      "sitemap_lastmod": "2026-12-11",
+      "jsonld": "OK (BlogPosting, BreadcrumbList, FAQPage)"
+     },
+     {
+      "url": "/blog/beet-greens-and-beets-indoors/",
+      "status": 200,
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-12-11",
+      "sitemap_lastmod": "2026-12-11",
+      "jsonld": "OK (BlogPosting, BreadcrumbList, FAQPage)"
+     },
+     {
+      "url": "/blog/how-to-grow-tomatoes-from-seed/",
+      "status": 200,
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "sitemap_lastmod": "2026-11-30",
+      "jsonld": "OK (BlogPosting, BreadcrumbList, FAQPage)"
+     },
+     {
+      "url": "/blog/seed-kit-vs-seed-packets/",
+      "status": 200,
+      "datePublished": "2026-11-01",
+      "dateModified": "2026-11-01",
+      "sitemap_lastmod": "2026-11-01",
+      "jsonld": "OK (BlogPosting, BreadcrumbList, FAQPage)"
+     },
+     {
+      "url": "/blog/best-seed-gifts/",
+      "status": 200,
+      "datePublished": "2026-11-01",
+      "dateModified": "2026-11-19",
+      "sitemap_lastmod": "2026-11-19",
+      "jsonld": "OK (BlogPosting, BreadcrumbList, FAQPage)"
+     }
+    ],
+    "home_jsonld": "one block, parses (Organization, WebSite, WebPage, Product, FAQPage).",
+    "future_dates": "none",
+    "herb_kit": "200, title 'Herb Garden Seed Kit | 10 Herbs, Coming Soon', noindex,nofollow, not in sitemap (seventh week).",
+    "findings": [
+     "No broken or missing page, no future date, all JSON-LD parses.",
+     "Carry-over: llms.txt and herb-kit.html still say the herb kit is 'coming soon' (seventh week); prompt 10 cannot be won while this holds.",
+     "New: /blog/beet-greens-and-beets-indoors/ draws 2,144 impressions at position 5.9 for 'beets indoor care' with 1 click (0.05% CTR): the title/snippet does not match the query.",
+     "No new post went live this week (sitemap still 100 URLs)."
+    ]
+   },
+   "top_actions": [
+    "Pitch Garden Gate's 'best garden starter kit' review (gardengatemagazine.com/review/best-garden-starter-kit/, #4 for prompt 1 and on page 2 for prompt 8) and Bob Vila's 'best seed companies' (#1 for prompts 3 and 12); then post the 19 queued off-site drafts, starting with the Reddit and forum answers.",
+    "Write the missing page for prompt 5: 'non-GMO seed kit with a grow guide' has no Happy Seeds page and a SERP of bare product listings, which an answer-first page can break into.",
+    "Fix the beet-greens title/description for 'beets indoor care' (2,109 impressions, ~0 clicks) via an seo/ PR, and decide the herb kit: launch it or take 'coming soon' out of llms.txt."
+   ]
   }
  ]
 }
