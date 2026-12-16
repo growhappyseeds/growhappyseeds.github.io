@@ -45,6 +45,19 @@
   .two img{border-radius:22px;width:100%;height:auto}
   details{background:#fff;border-radius:14px;padding:16px 18px;margin-bottom:10px}
   summary{font-weight:700;cursor:pointer} details p{margin:10px 0 0;color:var(--muted)}
+  .co-wrap{position:fixed;inset:0;z-index:100;display:none;background:rgba(30,42,31,.55);overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .co-wrap.open{display:block}
+  .co-panel{background:#fff;max-width:1000px;margin:4vh auto;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.25);overflow:hidden}
+  .co-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:var(--paper);border-bottom:1px solid var(--line)}
+  .co-head .t{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:900;color:var(--forest);font-size:20px}
+  .co-head .t img{width:36px;height:36px;border-radius:50%}
+  .co-head .lock{font-size:13px;color:var(--muted);font-weight:600}
+  .co-close{background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:var(--ink);padding:4px 8px;border-radius:10px}
+  .co-close:focus-visible{outline:3px solid var(--ink)}
+  #checkout{min-height:480px;padding:12px}
+  .co-msg{padding:40px 20px;text-align:center;color:var(--muted)}
+  body.co-lock{overflow:hidden}
+  @media (max-width:700px){.co-panel{margin:0;border-radius:0;min-height:100%}}
   .sticky{display:none}
   @media (max-width:900px){.pdp,.two{grid-template-columns:1fr;gap:26px} .vars{grid-template-columns:repeat(2,minmax(0,1fr))}
     .sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(253,242,224,.96);box-shadow:0 -4px 16px rgba(0,0,0,.08);z-index:30}
@@ -127,6 +140,12 @@ fbq('track','ViewContent',{content_ids:['HS-VEGGIE-KIT'],content_type:'product',
     <details><summary>Questions about an order?</summary><p>Email <a href="mailto:hello@growhappyseeds.com">hello@growhappyseeds.com</a> and we will sort it out.</p></details>
   </section>
 </main>
+<div class="co-wrap" id="coWrap" role="dialog" aria-modal="true" aria-labelledby="coTitle" hidden>
+  <div class="co-panel">
+    <div class="co-head"><div class="t"><img src="/media/brand/logo/happy-seeds-logo-192.png" width="36" height="36" alt=""><span id="coTitle">Checkout</span></div><span class="lock">&#128274; Secure checkout by Stripe</span><button type="button" class="co-close" id="coClose" aria-label="Close checkout">&times;</button></div>
+    <div id="checkout"><p class="co-msg">Loading secure checkout&hellip;</p></div>
+  </div>
+</div>
 <div class="sticky"><a class="btn buy-now" href="https://buy.stripe.com/14A6oGftHe9Q0boaKMdMI00" data-loc="sticky">Buy now, $24.99</a></div>
 <footer class="site"><div class="fwrap">
   <div class="grid">
@@ -145,6 +164,39 @@ document.querySelectorAll('a.buy-now').forEach(function(a){a.addEventListener('c
   if(window.fbq){fbq('track','InitiateCheckout',{content_ids:['HS-VEGGIE-KIT'],content_type:'product',content_name:'Happy Seeds Veggie Garden Kit',value:24.99,currency:'USD',num_items:1});}
   if(window.gtag){gtag('event','begin_checkout',{currency:'USD',value:24.99,link_location:a.dataset.loc,items:[{item_id:'HS-VEGGIE-KIT',item_name:'Happy Seeds Veggie Garden Kit',price:24.99,quantity:1}]});}
 });});
+</script>
+<script src="https://js.stripe.com/endive/stripe.js" async></script>
+<script>
+(function(){
+  // Embedded Stripe Checkout. Card details are entered in Stripe's own secure frame and go straight to Stripe;
+  // they never touch this page, our server or tracking. The publishable key below is public by design.
+  var PK='pk_live_51UYWVRACg66yOpNZzQkO2BeRaevCs7Rn09NwyaRDiyMlOvJgk2qcBt7rX94pwC2yLhy0QjwjEqBDh70XzOb8nU0c00kzQHSyH7';
+  var API='https://happy-seeds-checkout.summer-leaf-db64.workers.dev/';
+  var HOSTED='https://buy.stripe.com/14A6oGftHe9Q0boaKMdMI00'; // fallback if anything fails
+  var wrap=document.getElementById('coWrap'), box=document.getElementById('checkout'), lastFocus=null, co=null, busy=false;
+  function fallback(){ window.location.href=HOSTED; }
+  function close(){ if(co){ try{co.destroy();}catch(e){} co=null; } wrap.classList.remove('open'); wrap.hidden=true; document.body.classList.remove('co-lock'); box.innerHTML='<p class="co-msg">Loading secure checkout&hellip;</p>'; busy=false; if(lastFocus) lastFocus.focus(); }
+  function waitStripe(ms){ return new Promise(function(res,rej){ var t0=Date.now(); (function chk(){ if(window.Stripe) return res(); if(Date.now()-t0>ms) return rej(new Error('stripe.js')); setTimeout(chk,100); })(); }); }
+  async function open(ev){
+    if(busy){ ev.preventDefault(); return; }
+    ev.preventDefault(); busy=true; lastFocus=ev.currentTarget;
+    wrap.hidden=false; wrap.classList.add('open'); document.body.classList.add('co-lock'); document.getElementById('coClose').focus();
+    try{
+      await waitStripe(8000);
+      var stripe=window.Stripe(PK);
+      co=await stripe.createEmbeddedCheckoutPage({ fetchClientSecret: async function(){
+        var ctl=new AbortController(); var t=setTimeout(function(){ctl.abort();},10000);
+        var r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({quantity:1}),signal:ctl.signal});
+        clearTimeout(t); var d=await r.json(); if(!r.ok||!d.clientSecret) throw new Error('session'); return d.clientSecret; } });
+      box.innerHTML=''; co.mount('#checkout');
+      if(window.fbq) fbq('trackCustom','CheckoutOpened',{content_ids:['HS-VEGGIE-KIT'],value:24.99,currency:'USD'});
+    }catch(e){ fallback(); }
+  }
+  document.querySelectorAll('a.buy-now').forEach(function(a){ a.addEventListener('click',open); });
+  document.getElementById('coClose').addEventListener('click',close);
+  wrap.addEventListener('click',function(e){ if(e.target===wrap) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&wrap.classList.contains('open')) close(); });
+})();
 </script>
 </body>
 </html>
