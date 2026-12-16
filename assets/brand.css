@@ -1,14 +1,14 @@
 /* Happy Seeds Brand Playbook chrome (Dec 2026): tokens, announcement bar, header, footer, buttons.
    Loaded on every page except the homepage (which inlines the same rules). */
 :root{
-  --cream:#FBEBDB;--paper:#FDF2E0;--red:#EA2527;--red-deep:#C21A1C;--sun:#FCD105;--leaf:#55AB45;
+  --cream:#FFFFFF;--paper:#FFFFFF;--red:#EA2527;--red-deep:#C21A1C;--sun:#FCD105;--leaf:#55AB45;
   --forest:#036133;--forest-deep:#024826;--carrot:#F4702A;--sky:#66B4E0;--sage:#EAEACE;--ink:#1E2A1F;--muted:#5B5A4C;
   --display:'Fraunces','Cooper Black',Georgia,serif;--body:'Lora',Georgia,serif;
   /* legacy aliases so older page styles pick up the new palette */
-  --ketchup:#EA2527;--ketchup-deep:#C21A1C;--sun-tint:#FBEBDB;--bg:#FDF2E0;--card:#FFFDF8;--line:#EBD9BF;--tile:#FBEBDB;--leaf-deep:#036133
+  --ketchup:#EA2527;--ketchup-deep:#C21A1C;--sun-tint:#FBEBDB;--bg:#FFFFFF;--card:#FFFDF8;--line:#EBD9BF;--tile:#FBEBDB;--leaf-deep:#036133
 }
 html{scroll-behavior:smooth}
-body{background:var(--paper)!important;color:var(--ink);font-family:var(--body)!important;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper)!important;color:var(--ink);font-family:var(--body)!important;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:var(--display)!important;font-weight:900!important;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.01em;color:var(--forest)}
 h1 em,h2 em{font-style:italic;color:var(--red)}
 .eyebrow{font-family:var(--body)!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase;font-size:13px!important;color:var(--red)!important}

@@ -1,6 +1,6 @@
 /* Happy Seeds shared stylesheet for blog, planting and facts pages.
    Mirrors the tokens in index.html so every page reads as one site. */
-:root{--sun:#FCD105;--sun-tint:#FFF3D6;--ketchup:#EA2527;--ketchup-deep:#B72A20;--leaf:#036133;--bg:#FDF2E0;--card:#FFFDF8;--line:#ECE6DA;--ink:#26211A;--muted:#6B6254;--tile:#F6F1E6}
+:root{--sun:#FCD105;--sun-tint:#FFF3D6;--ketchup:#EA2527;--ketchup-deep:#B72A20;--leaf:#036133;--bg:#FFFFFF;--card:#FFFDF8;--line:#ECE6DA;--ink:#26211A;--muted:#6B6254;--tile:#F6F1E6}
 *{margin:0;padding:0;box-sizing:border-box}
 img{max-width:100%;height:auto;display:block}
 body{font-family:'Lora',Georgia,serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65}
