@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Veggie Garden Kit, Limited Yellow Edition | Happy Seeds</title>
+<title>Veggie Garden Kit: Limited Yellow Edition | Happy Seeds</title>
 <meta name="description" content="The Happy Seeds Veggie Garden Kit in the limited yellow-box edition: 10 named vegetable varieties, 1,000+ non-GMO lab-tested seeds, a 24-page grow guide and a keepsake box. $24.99 with free shipping from New York.">
 <link rel="canonical" href="https://growhappyseeds.com/shop/veggie-garden-kit-yellow/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -62,6 +62,20 @@
   .co-msg{padding:40px 20px;text-align:center;color:var(--muted)}
   body.co-lock{overflow:hidden}
   @media (max-width:700px){.co-panel{margin:0;border-radius:0;min-height:100%}}
+  .choose{font-weight:800;margin:4px 0 10px;font-size:16px}
+  .variants{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin:0 0 14px}
+  .variant,.variant *{box-sizing:border-box}
+  .variant{min-width:0;background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+  .variant.on{border-color:var(--forest)}
+  .variant img{width:100%;height:150px;object-fit:contain;background:var(--cream);border-radius:12px;padding:8px}
+  .variant .vbody{display:flex;flex-direction:column;gap:2px;flex:1}
+  .variant b{font-family:var(--display);font-size:18px;color:var(--ink)}
+  .variant span{font-size:14px;color:var(--muted)}
+  .variant .stock{align-self:flex-start;margin:6px 0 8px}
+  .variant .btn{margin-top:auto;justify-content:center;width:100%;font-size:16px!important;padding:13px 14px!important}
+  .variant.off img{filter:grayscale(.55);opacity:.75}
+  .btn.soldout,.btn.soldout:hover{background:#cfc8bb!important;color:#6b5f4b!important;border-color:#cfc8bb!important;cursor:not-allowed;box-shadow:none!important;transform:none!important}
+  @media (max-width:420px){.variants{gap:8px}.variant{padding:9px}.variant img{height:120px}.variant b{font-size:16px}}
   .sticky{display:none}
   @media (max-width:900px){.pdp,.two{grid-template-columns:1fr;gap:26px} .vars{grid-template-columns:repeat(2,minmax(0,1fr))}
     .sticky{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(253,242,224,.96);box-shadow:0 -4px 16px rgba(0,0,0,.08);z-index:30}
@@ -97,21 +111,41 @@ fbq('track','ViewContent',{content_ids:['HS-VEGGIE-KIT'],content_type:'product',
       <div class="main"><img id="hero" src="/media/brand/box-front.webp" width="692" height="833" alt="The yellow Happy Seeds Veggie Garden Kit box, limited edition design"></div>
       <div class="thumbs" role="group" aria-label="Product images">
         <button type="button" aria-pressed="true" data-src="/media/brand/box-front.webp" data-alt="The yellow Happy Seeds Veggie Garden Kit box, limited edition design"><img src="/media/brand/box-front.webp" width="692" height="833" alt=""></button>
+        <button type="button" aria-pressed="false" data-src="/media/site/home/veggie-box.webp" data-alt="The new orange Veggie Garden box (sold out)"><img src="/media/site/home/veggie-box.webp" width="800" height="1142" alt=""></button>
         <button type="button" aria-pressed="false" data-src="/media/site/home/tony-carrot.webp" data-alt="Tony holding up a freshly pulled carrot"><img src="/media/site/home/tony-carrot.webp" width="1254" height="1254" alt=""></button>
       </div>
     </div>
     <div class="buy">
-      <p class="eyebrow">Limited edition</p>
-      <h1>Veggie Garden Kit <span class="ed">Limited Yellow Edition</span></h1>
+      <p class="eyebrow">Limited edition available now</p>
+      <h1>Veggie Garden Kit</h1>
       <p class="price">$24.99 <small>Free shipping</small></p>
-      <p class="stock" id="stock" aria-live="polite">Only 3 left</p>
       <p class="lede">Our original yellow box, the last of the first run: ten vegetable seed packets, 1,000+ seeds and a grow guide in the keepsake box that started it all. Everything you need to go from seed to first harvest, on a windowsill, a balcony or a backyard bed.</p>
       <ul class="facts">
         <li><b>10</b>curated varieties</li><li><b>1,000+</b>non-GMO, lab-tested seeds</li><li><b>24</b>page grow guide</li><li><b>1</b>slide-out keepsake box</li>
       </ul>
-      <div class="cta"><a class="btn buy-now" href="/shop/veggie-garden-kit-yellow/#buy" data-loc="buybox">Buy now, $24.99</a></div>
+      <p class="choose">Choose your box</p>
+      <div class="variants" id="buy">
+        <div class="variant on">
+          <img src="/media/brand/box-front.webp" width="692" height="833" alt="Yellow Happy Seeds Veggie Garden box">
+          <div class="vbody">
+            <b>Limited Yellow Edition</b>
+            <span>Our original yellow box</span>
+            <p class="stock" id="stock" aria-live="polite">Only 3 left</p>
+            <a class="btn buy-now" href="/shop/veggie-garden-kit-yellow/#buy" data-loc="buybox">Shop now, $24.99</a>
+          </div>
+        </div>
+        <div class="variant off">
+          <img src="/media/site/home/veggie-box.webp" width="800" height="1142" alt="Orange Happy Seeds Veggie Garden box, new design">
+          <div class="vbody">
+            <b>New Orange Box</b>
+            <span>Our new design</span>
+            <p class="stock out">Sold out</p>
+            <button type="button" class="btn soldout" disabled aria-disabled="true">Sold out</button>
+          </div>
+        </div>
+      </div>
       <ul class="assure"><li>Free shipping in the US</li><li>Packed by hand in New York</li><li>Ships within 2 business days</li></ul>
-      <p class="pay">Secure checkout by Stripe. Pay with card, Apple Pay, Google Pay, Link, Cash App or Klarna. Choose how many kits at checkout.</p>
+      <p class="pay">Secure checkout by Stripe. Pay with card, Apple Pay, Google Pay, Link, Cash App or Klarna.</p>
     </div>
   </div>
 
@@ -128,7 +162,7 @@ fbq('track','ViewContent',{content_ids:['HS-VEGGIE-KIT'],content_type:'product',
       <h2>Never grown a thing? <em>Perfect.</em></h2>
       <p class="lede">The ten vegetables were chosen for reliability, not difficulty. The 24-page grow guide walks you through every one, from sowing depth to harvest, plus the history of each variety. Tony and our free <a href="/grow/">Grow Helper</a> keep you on track week by week.</p>
       <p class="lede">The box has the footprint of a paperback, so it wraps like a book: housewarmings, birthdays, holidays, Mother's and Father's Day.</p>
-      <a class="btn buy-now" href="/shop/veggie-garden-kit-yellow/#buy" data-loc="story">Buy now, $24.99</a>
+      <a class="btn buy-now" href="/shop/veggie-garden-kit-yellow/#buy" data-loc="story">Shop now, $24.99</a>
     </div>
   </section>
 
@@ -150,7 +184,7 @@ fbq('track','ViewContent',{content_ids:['HS-VEGGIE-KIT'],content_type:'product',
     <div id="checkout"><p class="co-msg">Loading secure checkout&hellip;</p></div>
   </div>
 </div>
-<div class="sticky"><a class="btn buy-now" href="/shop/veggie-garden-kit-yellow/#buy" data-loc="sticky">Buy now, $24.99</a></div>
+<div class="sticky"><a class="btn buy-now" href="/shop/veggie-garden-kit-yellow/#buy" data-loc="sticky">Shop now, $24.99</a></div>
 <footer class="site"><div class="fwrap">
   <div class="grid">
     <div><a class="logo" href="/" aria-label="Happy Seeds home"><img class="mark" src="/media/brand/logo/happy-seeds-logo-192.png" width="64" height="64" alt=""><img src="/assets/logo-yellow.svg" alt="Happy Seeds" width="190" height="45"></a><p>Grow something wonderful. A modern growing and food discovery brand.</p></div>
