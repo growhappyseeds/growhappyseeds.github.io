@@ -547,4 +547,5 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://growhappyseeds.com/media/site/farmer/farmer-hero.jpg</image:loc></image:image>
   </url>
+  <url><loc>https://growhappyseeds.com/shop/veggie-garden-kit/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 </urlset>
