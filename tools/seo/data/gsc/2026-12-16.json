@@ -253,9 +253,9 @@
    "keys": [
     "2026-12-15"
    ],
-   "clicks": 0,
-   "impressions": 60,
-   "ctr": 0,
+   "clicks": 1,
+   "impressions": 87,
+   "ctr": 0.0115,
    "position": 11.0
   }
  ],
@@ -277,6 +277,15 @@
    "impressions": 2,
    "ctr": 0.5,
    "position": 9.5
+  },
+  {
+   "keys": [
+    "accessories+seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
   },
   {
    "keys": [
@@ -442,6 +451,15 @@
   },
   {
    "keys": [
+    "garden seed gift sets"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
     "gardening gifts for beginners"
    ],
    "clicks": 0,
@@ -580,9 +598,9 @@
     "heirloom vs organic"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 39
+   "position": 23
   },
   {
    "keys": [
@@ -874,6 +892,15 @@
   },
   {
    "keys": [
+    "plant seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
     "plant seeds gift"
    ],
    "clicks": 0,
@@ -967,7 +994,7 @@
     "seeds as gifts"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 12
   },
@@ -1194,9 +1221,9 @@
     "accessories+seeds"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 7.5
+   "position": 8
   },
   {
    "keys": [
@@ -1641,6 +1668,15 @@
   },
   {
    "keys": [
+    "garden seed gift sets"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
     "gardening gifts for beginners"
    ],
    "clicks": 0,
@@ -1959,9 +1995,9 @@
     "heirloom vs organic"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 35.5
+   "position": 26
   },
   {
    "keys": [
@@ -2661,9 +2697,9 @@
     "plant seed gift ideas"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 9.2
+   "position": 10
   },
   {
    "keys": [
@@ -2832,9 +2868,9 @@
     "seeds as gifts"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 10
+   "position": 10.7
   },
   {
    "keys": [
@@ -3302,8 +3338,8 @@
     "https://growhappyseeds.com/blog/best-seed-gifts/"
    ],
    "clicks": 3,
-   "impressions": 236,
-   "ctr": 0.0127,
+   "impressions": 249,
+   "ctr": 0.012,
    "position": 10.1
   },
   {
@@ -3323,6 +3359,15 @@
    "impressions": 38,
    "ctr": 0.0263,
    "position": 11.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-many-seeds-are-in-a-seed-packet/"
+   ],
+   "clicks": 1,
+   "impressions": 61,
+   "ctr": 0.0164,
+   "position": 4.7
   },
   {
    "keys": [
@@ -3347,18 +3392,18 @@
     "https://growhappyseeds.com/about/"
    ],
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 8,
    "ctr": 0,
-   "position": 22.6
+   "position": 19.9
   },
   {
    "keys": [
     "https://growhappyseeds.com/blog/"
    ],
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 44.2
+   "position": 45.2
   },
   {
    "keys": [
@@ -3374,9 +3419,9 @@
     "https://growhappyseeds.com/blog/balcony-weight-limits-for-containers/"
    ],
    "clicks": 0,
-   "impressions": 28,
+   "impressions": 30,
    "ctr": 0,
-   "position": 5.2
+   "position": 4.9
   },
   {
    "keys": [
@@ -3425,15 +3470,6 @@
   },
   {
    "keys": [
-    "https://growhappyseeds.com/blog/how-many-seeds-are-in-a-seed-packet/"
-   ],
-   "clicks": 0,
-   "impressions": 59,
-   "ctr": 0,
-   "position": 4.7
-  },
-  {
-   "keys": [
     "https://growhappyseeds.com/blog/how-to-grow-tomatoes-from-seed/"
    ],
    "clicks": 0,
@@ -3464,9 +3500,9 @@
     "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/"
    ],
    "clicks": 0,
-   "impressions": 112,
+   "impressions": 114,
    "ctr": 0,
-   "position": 15.6
+   "position": 15.4
   },
   {
    "keys": [
@@ -3482,9 +3518,9 @@
     "https://growhappyseeds.com/blog/seed-kit-vs-seed-packets/"
    ],
    "clicks": 0,
-   "impressions": 37,
+   "impressions": 40,
    "ctr": 0,
-   "position": 9.8
+   "position": 9.6
   },
   {
    "keys": [
@@ -3581,9 +3617,9 @@
     "https://growhappyseeds.com/planting/new-hampshire.html"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 11
+   "position": 15.3
   },
   {
    "keys": [
@@ -3599,9 +3635,9 @@
     "https://growhappyseeds.com/planting/north-dakota.html"
    ],
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 7.5
+   "position": 7.7
   },
   {
    "keys": [
@@ -3655,8 +3691,8 @@
     "https://growhappyseeds.com/blog/best-seed-gifts/"
    ],
    "clicks": 22,
-   "impressions": 988,
-   "ctr": 0.0223,
+   "impressions": 1001,
+   "ctr": 0.022,
    "position": 9.2
   },
   {
@@ -3679,6 +3715,15 @@
   },
   {
    "keys": [
+    "https://growhappyseeds.com/blog/how-many-seeds-are-in-a-seed-packet/"
+   ],
+   "clicks": 2,
+   "impressions": 166,
+   "ctr": 0.012,
+   "position": 4.9
+  },
+  {
+   "keys": [
     "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/"
    ],
    "clicks": 2,
@@ -3691,9 +3736,9 @@
     "https://growhappyseeds.com/blog/balcony-weight-limits-for-containers/"
    ],
    "clicks": 1,
-   "impressions": 125,
-   "ctr": 0.008,
-   "position": 7.1
+   "impressions": 127,
+   "ctr": 0.0079,
+   "position": 7.0
   },
   {
    "keys": [
@@ -3706,19 +3751,10 @@
   },
   {
    "keys": [
-    "https://growhappyseeds.com/blog/how-many-seeds-are-in-a-seed-packet/"
-   ],
-   "clicks": 1,
-   "impressions": 164,
-   "ctr": 0.0061,
-   "position": 4.9
-  },
-  {
-   "keys": [
     "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/"
    ],
    "clicks": 1,
-   "impressions": 447,
+   "impressions": 449,
    "ctr": 0.0022,
    "position": 16.1
   },
@@ -3745,18 +3781,18 @@
     "https://growhappyseeds.com/about/"
    ],
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 40,
    "ctr": 0,
-   "position": 20.6
+   "position": 20.1
   },
   {
    "keys": [
     "https://growhappyseeds.com/blog/"
    ],
    "clicks": 0,
-   "impressions": 29,
+   "impressions": 30,
    "ctr": 0,
-   "position": 40.2
+   "position": 41.3
   },
   {
    "keys": [
@@ -3979,7 +4015,7 @@
     "https://growhappyseeds.com/blog/seed-kit-vs-seed-packets/"
    ],
    "clicks": 0,
-   "impressions": 92,
+   "impressions": 95,
    "ctr": 0,
    "position": 8.6
   },
@@ -4132,9 +4168,9 @@
     "https://growhappyseeds.com/planting/new-hampshire.html"
    ],
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 5,
    "ctr": 0,
-   "position": 10
+   "position": 13
   },
   {
    "keys": [
@@ -4168,9 +4204,9 @@
     "https://growhappyseeds.com/planting/north-dakota.html"
    ],
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 7.2
+   "position": 7.4
   },
   {
    "keys": [
@@ -4400,12 +4436,32 @@
   {
    "keys": [
     "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "accessories+seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
     "best seed packet gifts"
    ],
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "garden seed gift sets"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "keys": [
@@ -4430,7 +4486,27 @@
   {
    "keys": [
     "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "plant seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
     "seed gifts for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seeds as gifts"
    ],
    "clicks": 0,
    "impressions": 1,
@@ -4573,9 +4649,9 @@
     "heirloom vs organic"
    ],
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 39
+   "position": 23
   },
   {
    "keys": [
@@ -4694,9 +4770,9 @@
     "usa"
    ],
    "clicks": 25,
-   "impressions": 2986,
-   "ctr": 0.0084,
-   "position": 11.6
+   "impressions": 3001,
+   "ctr": 0.0083,
+   "position": 11.5
   },
   {
    "keys": [
@@ -4712,9 +4788,18 @@
     "aus"
    ],
    "clicks": 2,
-   "impressions": 204,
+   "impressions": 205,
    "ctr": 0.0098,
    "position": 8.0
+  },
+  {
+   "keys": [
+    "can"
+   ],
+   "clicks": 2,
+   "impressions": 123,
+   "ctr": 0.0163,
+   "position": 12.4
   },
   {
    "keys": [
@@ -4733,15 +4818,6 @@
    "impressions": 52,
    "ctr": 0.0192,
    "position": 20.1
-  },
-  {
-   "keys": [
-    "can"
-   ],
-   "clicks": 1,
-   "impressions": 118,
-   "ctr": 0.0085,
-   "position": 12.6
   },
   {
    "keys": [
@@ -4829,9 +4905,9 @@
     "arg"
    ],
    "clicks": 0,
-   "impressions": 26,
+   "impressions": 27,
    "ctr": 0,
-   "position": 12.8
+   "position": 12.7
   },
   {
    "keys": [
@@ -4967,6 +5043,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 11
+  },
+  {
+   "keys": [
+    "cod"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
   },
   {
    "keys": [
@@ -5129,35 +5214,26 @@
    "impressions": 1,
    "ctr": 0,
    "position": 11
-  },
-  {
-   "keys": [
-    "gtm"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 9
   }
  ],
  "devices_28d": [
   {
    "keys": [
-    "DESKTOP"
+    "MOBILE"
    ],
-   "clicks": 20,
-   "impressions": 3453,
-   "ctr": 0.0058,
-   "position": 10.3
+   "clicks": 21,
+   "impressions": 1649,
+   "ctr": 0.0127,
+   "position": 10.5
   },
   {
    "keys": [
-    "MOBILE"
+    "DESKTOP"
    ],
    "clicks": 20,
-   "impressions": 1632,
-   "ctr": 0.0123,
-   "position": 10.5
+   "impressions": 3463,
+   "ctr": 0.0058,
+   "position": 10.3
   },
   {
    "keys": [

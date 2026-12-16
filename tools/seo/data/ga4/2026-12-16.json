@@ -23,6 +23,14 @@
    "keyEvents": 1
   },
   {
+   "date": "20261215",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 15,
+   "totalUsers": 9,
+   "engagedSessions": 7,
+   "keyEvents": 4
+  },
+  {
    "date": "20261208",
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 14,
@@ -69,14 +77,6 @@
    "totalUsers": 8,
    "engagedSessions": 4,
    "keyEvents": 0
-  },
-  {
-   "date": "20261117",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 8,
-   "totalUsers": 7,
-   "engagedSessions": 1,
-   "keyEvents": 1
   },
   {
    "date": "20261204",
@@ -244,14 +244,6 @@
    "sessions": 4,
    "totalUsers": 4,
    "engagedSessions": 3,
-   "keyEvents": 0
-  },
-  {
-   "date": "20261117",
-   "sessionDefaultChannelGroup": "Organic Social",
-   "sessions": 3,
-   "totalUsers": 3,
-   "engagedSessions": 1,
    "keyEvents": 0
   },
   {
@@ -589,6 +581,22 @@
    "totalUsers": 1,
    "engagedSessions": 0,
    "keyEvents": 0
+  },
+  {
+   "date": "20261215",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
+   "date": "20261215",
+   "sessionDefaultChannelGroup": "Organic Shopping",
+   "sessions": 1,
+   "totalUsers": 1,
+   "engagedSessions": 1,
+   "keyEvents": 1
   }
  ],
  "organic_landing_28d": [
@@ -632,6 +640,13 @@
    "sessions": 2,
    "engagedSessions": 1,
    "averageSessionDuration": 38.9495255,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/blog/how-many-seeds-are-in-a-seed-packet/",
+   "sessions": 2,
+   "engagedSessions": 2,
+   "averageSessionDuration": 232.494963,
    "keyEvents": 0
   },
   {
@@ -684,13 +699,6 @@
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/blog/how-many-seeds-are-in-a-seed-packet/",
-   "sessions": 1,
-   "engagedSessions": 1,
-   "averageSessionDuration": 439.854807,
-   "keyEvents": 0
-  },
-  {
    "landingPagePlusQueryString": "/herb-kit.html",
    "sessions": 1,
    "engagedSessions": 0,
@@ -723,22 +731,15 @@
   {
    "landingPagePlusQueryString": "/",
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 12,
-   "engagedSessions": 5,
-   "keyEvents": 1
+   "sessions": 24,
+   "engagedSessions": 12,
+   "keyEvents": 5
   },
   {
    "landingPagePlusQueryString": "/blog/apartment-vegetable-garden-from-seed/",
    "sessionDefaultChannelGroup": "Direct",
-   "sessions": 4,
-   "engagedSessions": 1,
-   "keyEvents": 0
-  },
-  {
-   "landingPagePlusQueryString": "(not set)",
-   "sessionDefaultChannelGroup": "Direct",
    "sessions": 3,
-   "engagedSessions": 0,
+   "engagedSessions": 1,
    "keyEvents": 0
   },
   {
@@ -756,17 +757,10 @@
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/",
-   "sessionDefaultChannelGroup": "Organic Search",
-   "sessions": 2,
-   "engagedSessions": 1,
-   "keyEvents": 1
-  },
-  {
-   "landingPagePlusQueryString": "/blog/how-to-grow-tomatoes-from-seed/",
+   "landingPagePlusQueryString": "(not set)",
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 2,
-   "engagedSessions": 2,
+   "engagedSessions": 0,
    "keyEvents": 0
   },
   {
@@ -791,13 +785,6 @@
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/planting/nevada.html",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 2,
-   "engagedSessions": 0,
-   "keyEvents": 0
-  },
-  {
    "landingPagePlusQueryString": "/planting/new-york.html",
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 2,
@@ -813,21 +800,28 @@
   },
   {
    "landingPagePlusQueryString": "/",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
+   "landingPagePlusQueryString": "/",
    "sessionDefaultChannelGroup": "Referral",
    "sessions": 1,
    "engagedSessions": 0,
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/blog/",
-   "sessionDefaultChannelGroup": "Direct",
+   "landingPagePlusQueryString": "/blog/balcony-garden-plan-month-by-month/",
+   "sessionDefaultChannelGroup": "Organic Search",
    "sessions": 1,
-   "engagedSessions": 1,
+   "engagedSessions": 0,
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/blog/balcony-garden-plan-month-by-month/",
-   "sessionDefaultChannelGroup": "Organic Search",
+   "landingPagePlusQueryString": "/blog/best-seed-gifts/",
+   "sessionDefaultChannelGroup": "Direct",
    "sessions": 1,
    "engagedSessions": 0,
    "keyEvents": 0
@@ -861,6 +855,13 @@
    "keyEvents": 0
   },
   {
+   "landingPagePlusQueryString": "/blog/how-many-seeds-are-in-a-seed-packet/",
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
    "landingPagePlusQueryString": "/blog/how-to-grow-carrots-from-seed/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9FGDzp_76e9-KVCXZziByoAhS2Ky8sGlpGHapjvSIY5h0UQqhDoR_04GiKsg_aem_9aZOuB4GBwcfmfIWfypQhg",
    "sessionDefaultChannelGroup": "Organic Social",
    "sessions": 1,
@@ -889,6 +890,13 @@
    "keyEvents": 0
   },
   {
+   "landingPagePlusQueryString": "/blog/how-to-grow-tomatoes-from-seed/",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 1,
+   "engagedSessions": 1,
+   "keyEvents": 0
+  },
+  {
    "landingPagePlusQueryString": "/blog/how-to-grow-tomatoes-from-seed/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR9iBu5O1lxL-g2IKM6uHvde1IkATGGuR-fGTOXV1juAKi3QHD4oZIqtsalVsA_aem_lgj2vayulllIMZksMMRfmQ",
    "sessionDefaultChannelGroup": "Organic Social",
    "sessions": 1,
@@ -904,13 +912,6 @@
   },
   {
    "landingPagePlusQueryString": "/blog/peppers-and-eggplant-on-a-balcony/",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 1,
-   "engagedSessions": 0,
-   "keyEvents": 0
-  },
-  {
-   "landingPagePlusQueryString": "/blog/seed-kit-vs-seed-packets/",
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 1,
    "engagedSessions": 0,
@@ -938,6 +939,13 @@
    "keyEvents": 0
   },
   {
+   "landingPagePlusQueryString": "/blog/when-to-start-seeds-indoors/",
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 1,
+   "engagedSessions": 0,
+   "keyEvents": 0
+  },
+  {
    "landingPagePlusQueryString": "/blog/why-are-my-seeds-not-germinating/",
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 1,
@@ -952,41 +960,6 @@
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/herb-kit.html",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 1,
-   "engagedSessions": 0,
-   "keyEvents": 0
-  },
-  {
-   "landingPagePlusQueryString": "/planting/california.html",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 1,
-   "engagedSessions": 0,
-   "keyEvents": 0
-  },
-  {
-   "landingPagePlusQueryString": "/planting/delaware.html",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 1,
-   "engagedSessions": 0,
-   "keyEvents": 0
-  },
-  {
-   "landingPagePlusQueryString": "/planting/idaho.html",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 1,
-   "engagedSessions": 0,
-   "keyEvents": 0
-  },
-  {
-   "landingPagePlusQueryString": "/planting/maine.html",
-   "sessionDefaultChannelGroup": "Direct",
-   "sessions": 1,
-   "engagedSessions": 0,
-   "keyEvents": 0
-  },
-  {
    "landingPagePlusQueryString": "/planting/minnesota.html",
    "sessionDefaultChannelGroup": "Organic Search",
    "sessions": 1,
@@ -994,7 +967,7 @@
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/planting/nebraska.html",
+   "landingPagePlusQueryString": "/planting/nevada.html",
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 1,
    "engagedSessions": 0,
@@ -1008,18 +981,18 @@
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/planting/utah.html",
+   "landingPagePlusQueryString": "/shop/veggie-garden-kit/",
    "sessionDefaultChannelGroup": "Direct",
    "sessions": 1,
    "engagedSessions": 0,
    "keyEvents": 0
   },
   {
-   "landingPagePlusQueryString": "/planting/washington.html",
-   "sessionDefaultChannelGroup": "Direct",
+   "landingPagePlusQueryString": "/thank-you/?session_id=cs_live_b005tjXKeJAvnJnW8iBVDn09wpASBglhtF0FuGr7gQ9UPuFvDdqWcaFkkA",
+   "sessionDefaultChannelGroup": "Organic Shopping",
    "sessions": 1,
-   "engagedSessions": 0,
-   "keyEvents": 0
+   "engagedSessions": 1,
+   "keyEvents": 1
   },
   {
    "landingPagePlusQueryString": "/wholesale/",
@@ -1032,14 +1005,18 @@
  "key_events_28d": [
   {
    "eventName": "amazon_click",
-   "eventCount": 12
+   "eventCount": 14
+  },
+  {
+   "eventName": "purchase",
+   "eventCount": 2
   }
  ],
  "sources_7d": [
   {
    "sessionSource": "(direct)",
    "sessionMedium": "(none)",
-   "sessions": 51
+   "sessions": 52
   },
   {
    "sessionSource": "google",
@@ -1059,6 +1036,11 @@
   {
    "sessionSource": "bing",
    "sessionMedium": "organic",
+   "sessions": 1
+  },
+  {
+   "sessionSource": "buy.stripe.com",
+   "sessionMedium": "referral",
    "sessions": 1
   },
   {
