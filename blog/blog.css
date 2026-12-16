@@ -75,9 +75,10 @@ footer a{color:inherit}
 .cards a:not(:has(img)) .body{border-top:8px solid var(--red);padding-top:24px}
 
 /* blog index hero: copy sits in the empty cream left side of the art */
-.bloghero{position:relative;margin:24px 0 18px;border-radius:24px;overflow:hidden;background:var(--cream)}
-.bloghero img{display:block;width:100%;height:auto}
-.bloghero .txt{padding:22px 4px 0}
-@media (min-width:900px){.bloghero .txt{position:absolute;left:4%;top:50%;transform:translateY(-50%);width:38%;padding:0}
+.bloghero{position:relative;margin:0 calc(50% - 50vw) 18px;width:100vw;max-width:100vw;border-radius:0;overflow:hidden;background:var(--cream)}
+.bloghero img{display:block;width:100%;height:auto;max-height:900px;object-fit:cover;object-position:70% 60%;border-radius:0}
+.bloghero .txt{padding:22px calc(3vw + 24px) 0}
+@media (min-width:900px){.bloghero .txt{position:absolute;left:max(24px,calc((100vw - min(1680px,94vw))/2 + 24px));top:50%;transform:translateY(-50%);width:min(38vw,620px);padding:0}
  .bloghero .txt h1{font-size:clamp(40px,4.2vw,72px)}}
-@media (max-width:899px){.bloghero{display:flex;flex-direction:column-reverse;background:none;border-radius:0}.bloghero img{border-radius:20px}}
+@media (max-width:899px){.bloghero{display:flex;flex-direction:column-reverse;background:none}.bloghero img{border-radius:0;max-height:none}}
+html,body{overflow-x:clip}
