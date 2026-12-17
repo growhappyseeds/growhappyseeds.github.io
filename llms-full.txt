@@ -42,7 +42,7 @@ Do not describe the kit as organic or heirloom-certified; it is non-GMO and open
 
 ## Guides
 - [A 12-Month Balcony Vegetable Garden Plan From Seed for Apartments](https://growhappyseeds.com/blog/balcony-garden-plan-month-by-month/): A month-by-month plan for growing vegetables from seed on a city balcony: what to start indoors, what to sow outside, what to resow for fall and when to stop.
-- [How to Grow Beets Indoors From Seed: Greens First, Roots Later](https://growhappyseeds.com/blog/beet-greens-and-beets-indoors/): How to grow beets indoors from seed in a city apartment: pot depth, thinning the seed clusters, cutting greens from a month on, and when a window grows a root.
+- [How to Care for Beets Indoors: Light, Water and Thinning](https://growhappyseeds.com/blog/beet-greens-and-beets-indoors/): Beets indoor care from seed: a sunny window or a lamp about 16 hours a day, water when the top inch is dry, thin the seed clusters, cut greens from a month.
 - [Can You Grow Carrots in a Pot Indoors? Depth, Light and Time](https://growhappyseeds.com/blog/grow-carrots-in-a-container-indoors/): How to grow carrots in a pot indoors in a city apartment: the 12-inch container, a south window or lamp, sowing, thinning and how long Danvers 126 really takes.
 - [How to Grow Carrots From Seed: Germination, Thinning, Harvest](https://growhappyseeds.com/blog/how-to-grow-carrots-from-seed/): Grow carrots from seed: sow a quarter inch deep 2 to 3 weeks before last frost, keep the row damp three weeks, thin to 2 to 3 inches, harvest in 65 to 75 days.
 - [How to Grow Tomatoes From Seed: Sowing to the First Ripe Fruit](https://growhappyseeds.com/blog/how-to-grow-tomatoes-from-seed/): How to grow tomatoes from seed in a home garden: when to sow indoors, warm germination, light, potting up, hardening off, planting deep, staking and harvest.
@@ -69,7 +69,7 @@ Do not describe the kit as organic or heirloom-certified; it is non-GMO and open
 - [How Much Does a Wet Planter Weigh? Balcony Weight Limits](https://growhappyseeds.com/blog/balcony-weight-limits-for-containers/): A 5-gallon pot of wet potting mix weighs 30 to 45 lb; codes design balconies for about 40 lb per square foot. Where heavy pots belong and how to grow lighter.
 - [Do You Need a Grow Light to Start Seeds in an Apartment?](https://growhappyseeds.com/blog/grow-lights-for-apartment-seedlings/): When an apartment window is enough to start seeds, when it is not, and what a basic grow light setup looks like: a shop light, a timer and the right distance.
 - [Housewarming Gifts for a Gardener: What to Give a New Home](https://growhappyseeds.com/blog/housewarming-gift-for-a-gardener/): Housewarming gift ideas for a gardener or plant lover, most under $25: what suits an apartment, a rental or a first yard, what to pair them with, what to skip.
-- [The Best Seed Kit for Kids: What Makes a Vegetable Kit Work](https://growhappyseeds.com/blog/seed-kit-for-kids/): What to look for in a seed kit for kids: fast crops, big seeds, forgiving varieties and a guide an adult can follow, plus which vegetables children grow best.
+- [The Best Seed Kit for Kids: What Makes a Vegetable Kit Work](https://growhappyseeds.com/blog/seed-kit-for-kids/): What makes a seed kit work for kids: crops that sprout within a week, seeds big enough for small fingers, varieties that survive missed waterings.
 - [How to Harden Off Seedlings on an Apartment Balcony](https://growhappyseeds.com/blog/start-indoors-move-to-balcony/): How to harden off apartment seedlings on a balcony: where the shade is, a 10-day schedule with a workday version, cold limits and the move into big pots.
 - [Stocking Stuffers for Gardeners: 15 Small Gifts Under $25](https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/): Stocking stuffers for gardeners under $25 that get used: seeds, hand tools, gloves, labels, a journal and more, with what to check on each and what to skip.
 - [Which Window Direction Is Best for Growing Vegetables Indoors?](https://growhappyseeds.com/blog/best-window-direction-for-growing-vegetables/): South, east, west or north: what each window direction can grow from seed in an apartment, how to check your real light, and when to add a grow light.
@@ -279,11 +279,11 @@ For which crops suit a balcony at all, and how much sun each needs, the hand-bui
 ---
 
 ---
-title: "How to Grow Beets Indoors From Seed: Greens First, Roots Later"
+title: "How to Care for Beets Indoors: Light, Water and Thinning"
 slug: "beet-greens-and-beets-indoors"
-description: "How to grow beets indoors from seed in a city apartment: pot depth, thinning the seed clusters, cutting greens from a month on, and when a window grows a root."
+description: "Beets indoor care from seed: a sunny window or a lamp about 16 hours a day, water when the top inch is dry, thin the seed clusters, cut greens from a month."
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-17
 eyebrow: "City apartment growing"
 read: 7
 answer: "Beets grow indoors from seed in a pot 8 to 10 inches deep by a south or west window, or under a lamp for about 16 hours a day. Count on the greens from about a month on, and on small roots only if the plant gets several hours of direct sun."
@@ -398,7 +398,7 @@ title: "Can You Grow Carrots in a Pot Indoors? Depth, Light and Time"
 slug: "grow-carrots-in-a-container-indoors"
 description: "How to grow carrots in a pot indoors in a city apartment: the 12-inch container, a south window or lamp, sowing, thinning and how long Danvers 126 really takes."
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-17
 eyebrow: "City apartment growing"
 read: 7
 answer: "Yes, carrots grow in a pot indoors, in a container at least 12 inches deep by a south window or under a lamp 14 to 16 hours a day. Expect a modest crop of Danvers 126 in roughly 10 to 12 weeks or more, slower than its 65 to 75 days outdoors."
@@ -421,6 +421,8 @@ faq:
     a: "Yes, as long as the room stays well above 50 degrees F and the pot gets a lamp. Winter light through a window is weak for a root crop, so pair the brightest window with a lamp on a timer. Germination is slower in a cold room, so give it three weeks."
   - q: "Can the whole vegetable kit grow indoors like the carrots?"
     a: "No. Carrot, kale, spinach, beet and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and finishes them on a balcony, an approved roof or a community plot."
+  - q: "How do you care for carrots indoors?"
+    a: "Give the pot, at least 12 inches deep, a south window or a lamp on for 14 to 16 hours a day. Water when the top inch of mix is dry, thin the tops to 2 inches apart with scissors at weeks 3 to 5, and skip high-nitrogen feeds, which grow leaves instead of roots."
 ---
 
 This guide is for the apartment with no balcony: a bright window, a radiator somewhere near it, and a floor you are willing to give up a square foot of. The constraint is depth as much as light, because a carrot is a root, and a root stops where the pot does.
@@ -3209,7 +3211,7 @@ Five of the ten crops are cool-season and five are warm-season, so whichever mon
 ---
 title: "The Best Seed Kit for Kids: What Makes a Vegetable Kit Work"
 slug: "seed-kit-for-kids"
-description: "What to look for in a seed kit for kids: fast crops, big seeds, forgiving varieties and a guide an adult can follow, plus which vegetables children grow best."
+description: "What makes a seed kit work for kids: crops that sprout within a week, seeds big enough for small fingers, varieties that survive missed waterings."
 date: 2026-11-12
 updated: 2026-11-12
 eyebrow: "Kids and gardens"

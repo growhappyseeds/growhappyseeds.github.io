@@ -3,7 +3,7 @@ title: "Can You Grow Carrots in a Pot Indoors? Depth, Light and Time"
 slug: "grow-carrots-in-a-container-indoors"
 description: "How to grow carrots in a pot indoors in a city apartment: the 12-inch container, a south window or lamp, sowing, thinning and how long Danvers 126 really takes."
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-17
 eyebrow: "City apartment growing"
 read: 7
 answer: "Yes, carrots grow in a pot indoors, in a container at least 12 inches deep by a south window or under a lamp 14 to 16 hours a day. Expect a modest crop of Danvers 126 in roughly 10 to 12 weeks or more, slower than its 65 to 75 days outdoors."
@@ -26,6 +26,8 @@ faq:
     a: "Yes, as long as the room stays well above 50 degrees F and the pot gets a lamp. Winter light through a window is weak for a root crop, so pair the brightest window with a lamp on a timer. Germination is slower in a cold room, so give it three weeks."
   - q: "Can the whole vegetable kit grow indoors like the carrots?"
     a: "No. Carrot, kale, spinach, beet and turnip are the five cool-season packets that grow in a sunny window or a balcony planter. Tomato, cucumber, pepper, eggplant and melon need a big container and real sun. A no-balcony grower starts them indoors and finishes them on a balcony, an approved roof or a community plot."
+  - q: "How do you care for carrots indoors?"
+    a: "Give the pot, at least 12 inches deep, a south window or a lamp on for 14 to 16 hours a day. Water when the top inch of mix is dry, thin the tops to 2 inches apart with scissors at weeks 3 to 5, and skip high-nitrogen feeds, which grow leaves instead of roots."
 ---
 
 This guide is for the apartment with no balcony: a bright window, a radiator somewhere near it, and a floor you are willing to give up a square foot of. The constraint is depth as much as light, because a carrot is a root, and a root stops where the pot does.

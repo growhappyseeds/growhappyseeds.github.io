@@ -1,7 +1,7 @@
 ---
 title: "The Best Seed Kit for Kids: What Makes a Vegetable Kit Work"
 slug: "seed-kit-for-kids"
-description: "What to look for in a seed kit for kids: fast crops, big seeds, forgiving varieties and a guide an adult can follow, plus which vegetables children grow best."
+description: "What makes a seed kit work for kids: crops that sprout within a week, seeds big enough for small fingers, varieties that survive missed waterings."
 date: 2026-11-12
 updated: 2026-11-12
 eyebrow: "Kids and gardens"

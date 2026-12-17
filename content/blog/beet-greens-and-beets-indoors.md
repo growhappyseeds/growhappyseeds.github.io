@@ -1,9 +1,9 @@
 ---
-title: "How to Grow Beets Indoors From Seed: Greens First, Roots Later"
+title: "How to Care for Beets Indoors: Light, Water and Thinning"
 slug: "beet-greens-and-beets-indoors"
-description: "How to grow beets indoors from seed in a city apartment: pot depth, thinning the seed clusters, cutting greens from a month on, and when a window grows a root."
+description: "Beets indoor care from seed: a sunny window or a lamp about 16 hours a day, water when the top inch is dry, thin the seed clusters, cut greens from a month."
 date: 2026-11-30
-updated: 2026-12-11
+updated: 2026-12-17
 eyebrow: "City apartment growing"
 read: 7
 answer: "Beets grow indoors from seed in a pot 8 to 10 inches deep by a south or west window, or under a lamp for about 16 hours a day. Count on the greens from about a month on, and on small roots only if the plant gets several hours of direct sun."
