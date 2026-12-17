@@ -43,7 +43,7 @@ gtag('config', 'G-Z51LD2VZH1', {content_group: 'grow-helper'});
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Lora,Georgia,serif;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;background-image:radial-gradient(circle at 20% 10%,rgba(246,190,53,.18),transparent 40%),radial-gradient(circle at 85% 90%,rgba(46,107,52,.12),transparent 40%)}
-h1,h2,h3{font-family:"Old Standard TT",Georgia,serif;font-weight:700;line-height:1.08;margin:0 0 .4em;letter-spacing:-.01em}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:900;line-height:1.08;margin:0 0 .4em;letter-spacing:-.01em}
 h1{font-size:clamp(2.2rem,6vw,3.6rem)}h2{font-size:clamp(1.5rem,3.6vw,2.1rem)}h3{font-size:1.25rem}
 h1 em,h2 em{font-style:italic;color:var(--ink)}
 p{margin:0 0 1em}
@@ -102,7 +102,7 @@ label{display:block;font-weight:600;margin:0 0 6px}
 .detail{display:grid;grid-template-columns:320px 1fr;gap:26px;align-items:start}
 .sticky{position:sticky;top:84px}
 .ready{padding:22px;text-align:center}
-.ready .big{font:700 3.2rem "Old Standard TT",serif;line-height:1;color:var(--sun)}
+.ready .big{font:900 3.2rem 'Fraunces',Georgia,serif;line-height:1;color:var(--sun)}
 .ready .ava{width:140px;height:140px;margin:0 auto 10px;border-radius:50%;border:3px solid var(--ink);background:var(--sun-tint);overflow:hidden;display:grid;place-items:center}
 .ready .ava img{width:110px;height:110px;object-fit:contain}.ready .ava img.photo{width:100%;height:100%;object-fit:cover}
 .ready .next{background:var(--sun-tint);border:2px solid var(--ink);border-radius:16px;padding:10px 12px;margin-top:12px;font-size:.95rem;text-align:left}
@@ -132,7 +132,7 @@ label{display:block;font-weight:600;margin:0 0 6px}
 .how{padding:30px 0 10px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .step{padding:18px}
-.step .n{width:40px;height:40px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);display:grid;place-items:center;font:700 1.1rem "Old Standard TT",serif;margin-bottom:10px}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);display:grid;place-items:center;font:900 1.1rem 'Fraunces',Georgia,serif;margin-bottom:10px}
 .kit{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;padding:20px 22px;margin:28px 0}
 .kit img{width:150px;height:150px;object-fit:contain}
 .kit h3{margin-top:0}
@@ -440,7 +440,7 @@ async function shareCard(plant){
   x.save(); roundRect(x,100,110,880,760,40); x.clip(); x.fillStyle='#FFF3D6'; x.fillRect(100,110,880,760);
   if(img){ const s = Math.max(880/img.width, 760/img.height); const w=img.width*s, h=img.height*s; x.drawImage(img,100+(880-w)/2,110+(760-h)/2,w,h); }
   x.restore(); x.lineWidth=8; x.strokeStyle='#26211A'; roundRect(x,100,110,880,760,40); x.stroke();
-  x.fillStyle='#26211A'; x.font='700 64px "Old Standard TT", Georgia, serif'; x.textAlign='center'; x.fillText(fit(x,plant.name,880),540,950);
+  x.fillStyle='#26211A'; x.font='900 64px Fraunces, Georgia, serif'; x.textAlign='center'; x.fillText(fit(x,plant.name,880),540,950);
   const r = readiness(plant), nx = nextStage(plant);
   x.font='600 40px Lora, serif'; x.fillStyle='#036133'; x.fillText(`${r}% ready for harvest`,540,1010);
   x.fillStyle='#fff'; roundRect(x,140,1040,800,36,18); x.fill(); x.lineWidth=6; x.strokeStyle='#26211A'; x.stroke();

@@ -213,6 +213,18 @@ src="https://www.facebook.com/tr?id=1411449044221946&ev=PageView&noscript=1"/></
   .kitpair img:first-child{height:600px;margin-bottom:-37px}  /* body 563px; the 37px tab hangs below and is excluded from centring */
   .kitpair img:last-child{height:282px}  /* 50% of the box body */
   @media (max-width:900px){.kitpair{gap:18px;margin-bottom:24px}.kitpair img:first-child{height:360px;margin-bottom:-22px}.kitpair img:last-child{height:169px}}
+.badges{padding:56px 0 30px}
+.badges .row{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;text-align:center}
+.badge{display:flex;flex-direction:column;align-items:center}
+.badge .shape{width:170px;height:170px;display:grid;place-items:center;position:relative}
+.badge .shape svg{position:absolute;inset:0;width:100%;height:100%}
+.badge .shape b{position:relative;font-family:'Fraunces',Georgia,serif;font-weight:900;font-size:40px;line-height:1;color:#26211A}
+.badge .shape b small{display:block;font-size:15px;font-family:'Lora',Georgia,serif;letter-spacing:.06em}
+.badge p{margin:14px 0 0;font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#036133}
+@media (max-width:820px){.badges .row{grid-template-columns:repeat(2,1fr);gap:30px 10px}.badge .shape{width:146px;height:146px}.badge .shape b{font-size:34px}}
+.hero.herbhero .art{display:flex;justify-content:center}
+.hero.herbhero .art img{width:auto;max-width:100%;max-height:620px;border-radius:0;box-shadow:none}
+@media (max-width:900px){.hero.herbhero .art img{max-height:420px}}
 </style>
 <link rel="stylesheet" href="/assets/brand.css">
 </head>
@@ -228,7 +240,7 @@ src="https://www.facebook.com/tr?id=1411449044221946&ev=PageView&noscript=1"/></
   <a class="btn" href="/shop/veggie-garden-kit-yellow/">Shop Now</a>
 </div></header>
 
-<section class="hero bleed">
+<section class="hero herbhero">
   <div class="wrap">
     <div class="copy">
       <p class="eyebrow">Herb Garden Kit · 10 Seed Packets</p>
@@ -240,18 +252,16 @@ src="https://www.facebook.com/tr?id=1411449044221946&ev=PageView&noscript=1"/></
       </div>
       <p class="assure">Shops can order ahead now: <a href="wholesale/" style="color:var(--ink)">see the wholesale menu</a>. Growing vegetables already? <a href="/" style="color:var(--ink)">See the Veggie Garden Kit</a>.</p>
     </div>
-    <div class="art"><picture><img class="cut" src="/media/site/home/herb-varieties.webp" width="1166" height="1166" alt="The Happy Seeds Herb Garden Kit and its ten herb seed packets" fetchpriority="high"></picture></div>
+    <div class="art"><img class="cut" src="/media/site/home/herb-box.webp" width="600" height="854" alt="The green Happy Seeds Herb Garden Kit box" fetchpriority="high"></div>
   </div>
 </section>
 
-<section class="values" aria-label="What you get">
-  <div class="wrap grid">
-    <div class="vcard clay"><img src="media/site/icon-herbs.webp" width="320" height="320" alt="" loading="lazy"><div class="n">10</div><p>Culinary herbs</p></div>
-    <div class="vcard clay"><img src="media/site/icon-herb-guide.webp" width="320" height="320" alt="" loading="lazy"><div class="n">24</div><p>Page grow guide</p></div>
-    <div class="vcard clay"><img src="media/site/icon-herb-kit-box.webp" width="320" height="320" alt="" loading="lazy"><div class="n">1</div><p>Keepsake box</p></div>
-    <div class="vcard clay"><img src="media/site/icon-seeds.webp" width="320" height="320" alt="" loading="lazy"><div class="n">1,000+</div><p>Seeds</p></div>
-  </div>
-</section>
+<section class="badges" aria-label="What's in the Herb Garden Kit"><div class="wrap row">
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#FCD105"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>10</b></div><p>Culinary herbs</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#F9B9C8"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>1,000<small>+ SEEDS</small></b></div><p>Lab tested</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#C9B8F0"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>24<small>PAGES</small></b></div><p>Grow guide</p></div>
+  <div class="badge"><div class="shape"><svg viewBox="-10 -10 170 170" aria-hidden="true"><g fill="#9FD98F"><circle cx="75" cy="75" r="68"/><circle cx="140.1" cy="75.0" r="17"/><circle cx="131.4" cy="107.5" r="17"/><circle cx="107.6" cy="131.4" r="17"/><circle cx="75.0" cy="140.1" r="17"/><circle cx="42.5" cy="131.4" r="17"/><circle cx="18.6" cy="107.5" r="17"/><circle cx="9.9" cy="75.0" r="17"/><circle cx="18.6" cy="42.5" r="17"/><circle cx="42.4" cy="18.6" r="17"/><circle cx="75.0" cy="9.9" r="17"/><circle cx="107.6" cy="18.6" r="17"/><circle cx="131.4" cy="42.4" r="17"/></g></svg><b>100%<small>NON-GMO</small></b></div><p>All natural</p></div>
+</div></section>
 
 <section class="band">
   <div class="wrap split">
@@ -271,7 +281,6 @@ src="https://www.facebook.com/tr?id=1411449044221946&ev=PageView&noscript=1"/></
 
 <section class="band lineup">
   <div class="wrap">
-    <div class="kitpair"><img class="cut" src="/media/site/home/herb-box.webp" alt="The Herb Garden Kit box"><img class="cut" src="media/site/herb-guide.webp" alt="The 24-page herb grow guide"></div>
     <div class="center"><p class="eyebrow">The lineup</p><h2>Ten herbs, from kitchen staples to conversation pieces.</h2><p class="sub" style="margin:0 auto">Compact varieties chosen for a sunny windowsill or a small balcony planter.</p></div>
     <ul class="hgrid">
       <li><img class="cut" src="/media/site/herbs-new/basil.webp" width="360" height="360" loading="lazy" alt="Happy Seeds Genovese sweet basil seed packet"><b>Sweet Basil</b><span>'Genovese'</span></li>
