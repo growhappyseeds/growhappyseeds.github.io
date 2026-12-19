@@ -1,14 +1,14 @@
 {
- "pulled": "2026-12-18",
- "gsc_file": "tools/seo/data/gsc/2026-12-18.json",
- "ga4_file": "tools/seo/data/ga4/2026-12-18.json",
- "gsc_clicks_7d": 8,
- "gsc_impressions_7d": 812,
+ "pulled": "2026-12-19",
+ "gsc_file": "tools/seo/data/gsc/2026-12-19.json",
+ "ga4_file": "tools/seo/data/ga4/2026-12-19.json",
+ "gsc_clicks_7d": 7,
+ "gsc_impressions_7d": 851,
  "gsc_clicks_28d": 42,
- "gsc_impressions_28d": 5389,
- "gsc_pages_with_impressions_28d": 66,
- "gsc_queries_28d": 260,
- "ga4_sessions_28d": 346,
- "ga4_organic_sessions_28d": 63,
- "ga4_key_events_28d": 16
+ "gsc_impressions_28d": 5505,
+ "gsc_pages_with_impressions_28d": 67,
+ "gsc_queries_28d": 264,
+ "ga4_sessions_28d": 323,
+ "ga4_organic_sessions_28d": 62,
+ "ga4_key_events_28d": 15
 }
