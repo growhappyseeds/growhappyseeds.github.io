@@ -1,0 +1,5860 @@
+{
+ "pulled": "2026-12-22",
+ "site": "sc-domain:growhappyseeds.com",
+ "range": [
+  "2026-11-24",
+  "2026-12-21"
+ ],
+ "by_date": [
+  {
+   "keys": [
+    "2026-11-24"
+   ],
+   "clicks": 2,
+   "impressions": 71,
+   "ctr": 0.0282,
+   "position": 11.3
+  },
+  {
+   "keys": [
+    "2026-11-25"
+   ],
+   "clicks": 3,
+   "impressions": 82,
+   "ctr": 0.0366,
+   "position": 9.6
+  },
+  {
+   "keys": [
+    "2026-11-26"
+   ],
+   "clicks": 1,
+   "impressions": 83,
+   "ctr": 0.012,
+   "position": 15.5
+  },
+  {
+   "keys": [
+    "2026-11-27"
+   ],
+   "clicks": 0,
+   "impressions": 95,
+   "ctr": 0,
+   "position": 8.6
+  },
+  {
+   "keys": [
+    "2026-11-28"
+   ],
+   "clicks": 3,
+   "impressions": 95,
+   "ctr": 0.0316,
+   "position": 11.0
+  },
+  {
+   "keys": [
+    "2026-11-29"
+   ],
+   "clicks": 1,
+   "impressions": 98,
+   "ctr": 0.0102,
+   "position": 12.9
+  },
+  {
+   "keys": [
+    "2026-11-30"
+   ],
+   "clicks": 1,
+   "impressions": 149,
+   "ctr": 0.0067,
+   "position": 15.3
+  },
+  {
+   "keys": [
+    "2026-12-01"
+   ],
+   "clicks": 2,
+   "impressions": 133,
+   "ctr": 0.015,
+   "position": 16.2
+  },
+  {
+   "keys": [
+    "2026-12-02"
+   ],
+   "clicks": 0,
+   "impressions": 156,
+   "ctr": 0,
+   "position": 12.3
+  },
+  {
+   "keys": [
+    "2026-12-03"
+   ],
+   "clicks": 2,
+   "impressions": 136,
+   "ctr": 0.0147,
+   "position": 11.9
+  },
+  {
+   "keys": [
+    "2026-12-04"
+   ],
+   "clicks": 3,
+   "impressions": 147,
+   "ctr": 0.0204,
+   "position": 13.6
+  },
+  {
+   "keys": [
+    "2026-12-05"
+   ],
+   "clicks": 0,
+   "impressions": 275,
+   "ctr": 0,
+   "position": 9.3
+  },
+  {
+   "keys": [
+    "2026-12-06"
+   ],
+   "clicks": 5,
+   "impressions": 866,
+   "ctr": 0.0058,
+   "position": 7.7
+  },
+  {
+   "keys": [
+    "2026-12-07"
+   ],
+   "clicks": 1,
+   "impressions": 862,
+   "ctr": 0.0012,
+   "position": 8.1
+  },
+  {
+   "keys": [
+    "2026-12-08"
+   ],
+   "clicks": 2,
+   "impressions": 686,
+   "ctr": 0.0029,
+   "position": 7.8
+  },
+  {
+   "keys": [
+    "2026-12-09"
+   ],
+   "clicks": 1,
+   "impressions": 338,
+   "ctr": 0.003,
+   "position": 9.5
+  },
+  {
+   "keys": [
+    "2026-12-10"
+   ],
+   "clicks": 1,
+   "impressions": 99,
+   "ctr": 0.0101,
+   "position": 14.1
+  },
+  {
+   "keys": [
+    "2026-12-11"
+   ],
+   "clicks": 1,
+   "impressions": 105,
+   "ctr": 0.0095,
+   "position": 12.2
+  },
+  {
+   "keys": [
+    "2026-12-12"
+   ],
+   "clicks": 1,
+   "impressions": 104,
+   "ctr": 0.0096,
+   "position": 21.1
+  },
+  {
+   "keys": [
+    "2026-12-13"
+   ],
+   "clicks": 1,
+   "impressions": 112,
+   "ctr": 0.0089,
+   "position": 20.3
+  },
+  {
+   "keys": [
+    "2026-12-14"
+   ],
+   "clicks": 3,
+   "impressions": 126,
+   "ctr": 0.0238,
+   "position": 11.7
+  },
+  {
+   "keys": [
+    "2026-12-15"
+   ],
+   "clicks": 1,
+   "impressions": 87,
+   "ctr": 0.0115,
+   "position": 11.0
+  },
+  {
+   "keys": [
+    "2026-12-16"
+   ],
+   "clicks": 0,
+   "impressions": 139,
+   "ctr": 0,
+   "position": 11.7
+  },
+  {
+   "keys": [
+    "2026-12-17"
+   ],
+   "clicks": 1,
+   "impressions": 139,
+   "ctr": 0.0072,
+   "position": 11.8
+  },
+  {
+   "keys": [
+    "2026-12-18"
+   ],
+   "clicks": 0,
+   "impressions": 144,
+   "ctr": 0,
+   "position": 16.1
+  },
+  {
+   "keys": [
+    "2026-12-19"
+   ],
+   "clicks": 1,
+   "impressions": 235,
+   "ctr": 0.0043,
+   "position": 9.2
+  },
+  {
+   "keys": [
+    "2026-12-20"
+   ],
+   "clicks": 0,
+   "impressions": 253,
+   "ctr": 0,
+   "position": 8.6
+  },
+  {
+   "keys": [
+    "2026-12-21"
+   ],
+   "clicks": 0,
+   "impressions": 274,
+   "ctr": 0,
+   "position": 9.6
+  }
+ ],
+ "queries_7d": [
+  {
+   "keys": [
+    "accessories+seeds"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "are heirloom seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "are heirloom seeds organic"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "keys": [
+    "beets indoor care"
+   ],
+   "clicks": 0,
+   "impressions": 92,
+   "ctr": 0,
+   "position": 8.1
+  },
+  {
+   "keys": [
+    "beginner vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 81.7
+  },
+  {
+   "keys": [
+    "beginner vegetable gardening"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "keys": [
+    "best planters for a balcony or small outdoor space available"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "best seed packet gifts"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
+   "keys": [
+    "best vegetable seed collections for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "best vegetable seeds for beginners and first-time growers"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "california growing season chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "keys": [
+    "does heirloom mean organic"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "easy vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "keys": [
+    "fast growing seeds for kids"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "florida growing season"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "keys": [
+    "florida vegetable gardening month by month"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 88
+  },
+  {
+   "keys": [
+    "garden seed gift sets"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "garden seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "gardening"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "gardening seed gifts"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "gardening stocking stuffer"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "gift ideas for someone who starts seeds indoors"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "keys": [
+    "gifting seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "gifts for beginner gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "gifts for gardeners under $25"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "growing season in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "keys": [
+    "happy seed"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
+   "keys": [
+    "happy seeds"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 7.8
+  },
+  {
+   "keys": [
+    "happyseed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "keys": [
+    "happyseeds"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "keys": [
+    "heirloom seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "heirloom vs organic"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "help me choose vegetable seeds"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 3.9
+  },
+  {
+   "keys": [
+    "help me choose vegetable seeds for my garden"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "herbs and veggies"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "how do i start a vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "keys": [
+    "how many tomato seeds per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "how much weight can a balcony hold"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "keys": [
+    "how to grow a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "keys": [
+    "how to plant a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 92
+  },
+  {
+   "keys": [
+    "kebun bibit medan"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "keys": [
+    "more options"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "my first vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "non gmo heirloom seeds meaning"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "non gmo seeds meaning"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 14.4
+  },
+  {
+   "keys": [
+    "non gmo seeds vs organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.6
+  },
+  {
+   "keys": [
+    "organic non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "keys": [
+    "organic non gmo heirloom seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "organic vs non organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "keys": [
+    "plant lover"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "plant seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
+    "plant stocking stuffers"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "planting a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "keys": [
+    "planting season in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
+    "railing planters"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "reliable seeds for a beginner vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "seed christmas gifts"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "seed gift"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "seed gifts"
+   ],
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 10.7
+  },
+  {
+   "keys": [
+    "seed gifts for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 12.2
+  },
+  {
+   "keys": [
+    "seed kit gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "seed kits gifts"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "seed options"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "keys": [
+    "seed presents"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "keys": [
+    "seeds as gifts"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 11.3
+  },
+  {
+   "keys": [
+    "seeds for gifting"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "keys": [
+    "seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "seeds plants give"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "south florida planting guide"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "south florida vegetable planting calendar"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "starting a vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "starting a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "starting a veggie garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "starting vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "keys": [
+    "stocking stuffer ideas for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "keys": [
+    "stocking stuffers for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "keys": [
+    "vegetable gardening for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 72.5
+  },
+  {
+   "keys": [
+    "vegetable seed gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "keys": [
+    "what about hemp?"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "what are the benefits of using heirloom and non-gmo seeds?"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "what are the best products for a beginner gardener to start with?"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "what are the best seeds for a children s garden"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "keys": [
+    "what is non gmo seeds mean"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "what is organic heirloom"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "what is seed set"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "when to plant beets in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 89
+  },
+  {
+   "keys": [
+    "when to plant in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "keys": [
+    "when to plant vegetables in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
+    "where to buy happy seed"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7.5
+  }
+ ],
+ "queries_28d": [
+  {
+   "keys": [
+    "happy seeds"
+   ],
+   "clicks": 1,
+   "impressions": 39,
+   "ctr": 0.0256,
+   "position": 9.3
+  },
+  {
+   "keys": [
+    "happyseeds"
+   ],
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.2,
+   "position": 13.4
+  },
+  {
+   "keys": [
+    "plant seed gifts"
+   ],
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 1,
+   "position": 15
+  },
+  {
+   "keys": [
+    "seed gift"
+   ],
+   "clicks": 1,
+   "impressions": 6,
+   "ctr": 0.1667,
+   "position": 9
+  },
+  {
+   "keys": [
+    "seed gift ideas"
+   ],
+   "clicks": 1,
+   "impressions": 24,
+   "ctr": 0.0417,
+   "position": 11.6
+  },
+  {
+   "keys": [
+    "3-4 hours"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "accessories+seeds"
+   ],
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 8.7
+  },
+  {
+   "keys": [
+    "any sources on this?"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "are heirloom seeds genetically modified"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "keys": [
+    "are heirloom seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.8
+  },
+  {
+   "keys": [
+    "are heirloom seeds organic"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 64
+  },
+  {
+   "keys": [
+    "beet inside"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "beetroot inside"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "keys": [
+    "beets indoor care"
+   ],
+   "clicks": 0,
+   "impressions": 2201,
+   "ctr": 0,
+   "position": 5.9
+  },
+  {
+   "keys": [
+    "beets inside"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "beets per square foot"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "beginner gardener basic gardens supply list"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "keys": [
+    "beginner seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "keys": [
+    "beginner vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 79.6
+  },
+  {
+   "keys": [
+    "beginner vegetable gardening"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "keys": [
+    "beginner veggie garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "keys": [
+    "best non gmo heirloom seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "best organic non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "best planters for a balcony or small outdoor space available"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "best seed packet gifts"
+   ],
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
+   "keys": [
+    "best seeds for classroom planting"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "keys": [
+    "best seeds for kids"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "keys": [
+    "best seeds for vegetables"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
+    "best time to plant in sarasota"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 15.3
+  },
+  {
+   "keys": [
+    "best time to plant vegetables in florida"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 10.2
+  },
+  {
+   "keys": [
+    "best time to plant vegetables in south florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "keys": [
+    "best vegetable seed collections for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "best vegetable seeds for beginners and first-time growers"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "best vegetables to grow in mn"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 68
+  },
+  {
+   "keys": [
+    "california growing season chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "keys": [
+    "can you grow beets indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "can you grow carrots in a pot"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "keys": [
+    "can you grow carrots in pots"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "keys": [
+    "can you grow spinach indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "keys": [
+    "can you start carrots indoors"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 58.5
+  },
+  {
+   "keys": [
+    "carrot seedling"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "keys": [
+    "carrot seedlings"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "keys": [
+    "carrots indoor care"
+   ],
+   "clicks": 0,
+   "impressions": 121,
+   "ctr": 0,
+   "position": 7.9
+  },
+  {
+   "keys": [
+    "cultivating tomato seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "keys": [
+    "does heirloom mean organic"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "easiest seeds to grow"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 86
+  },
+  {
+   "keys": [
+    "easiest vegetables to grow in minnesota"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "keys": [
+    "easy seeds to grow for preschoolers"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "keys": [
+    "easy vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "keys": [
+    "fast growing seeds for classroom"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 31
+  },
+  {
+   "keys": [
+    "fast growing seeds for kids"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "keys": [
+    "florida growing season"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 54.5
+  },
+  {
+   "keys": [
+    "florida growing season chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "keys": [
+    "florida planting schedule"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "florida vegetable gardening guide"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "florida vegetable gardening month by month"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 65.7
+  },
+  {
+   "keys": [
+    "florida vegetable gardening month-by-month"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 77
+  },
+  {
+   "keys": [
+    "florida vegetable gardening schedule"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 81.7
+  },
+  {
+   "keys": [
+    "flower seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "garden seed gift sets"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "garden seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "gardening"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "gardening gifts for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "keys": [
+    "gardening seed gifts"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 12.4
+  },
+  {
+   "keys": [
+    "gardening stocking stuffer"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "keys": [
+    "gardening stocking stuffers"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.7
+  },
+  {
+   "keys": [
+    "gift ideas for someone who starts seeds indoors"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 7.1
+  },
+  {
+   "keys": [
+    "gift seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
+    "gifting seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "gifts for beginner gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "gifts for gardeners under $25"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "gmo seeds seeds"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
+    "gmo seeds vs non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
+    "grow kale indoors"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 53.7
+  },
+  {
+   "keys": [
+    "grow seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "keys": [
+    "growing a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "growing beets indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "growing carrots indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "keys": [
+    "growing season in florida"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "keys": [
+    "growing spinach indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "growing tomatoes from seed"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 69.5
+  },
+  {
+   "keys": [
+    "happy farmer kit"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "happy garden seeds"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "happy gardening seeds"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 7.3
+  },
+  {
+   "keys": [
+    "happy seed"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 13.4
+  },
+  {
+   "keys": [
+    "happy seed company"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "keys": [
+    "happy seeds shop"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.3
+  },
+  {
+   "keys": [
+    "happy seeds uk"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "keys": [
+    "happyseed"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 46.3
+  },
+  {
+   "keys": [
+    "heirloom non gmo organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 21.4
+  },
+  {
+   "keys": [
+    "heirloom non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "keys": [
+    "heirloom organic non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "keys": [
+    "heirloom organic seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 25.5
+  },
+  {
+   "keys": [
+    "heirloom seeds meaning"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "keys": [
+    "heirloom seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 23.6
+  },
+  {
+   "keys": [
+    "heirloom seeds non gmo organic"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "keys": [
+    "heirloom seeds organic non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 15.5
+  },
+  {
+   "keys": [
+    "heirloom seeds vs regular"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "keys": [
+    "heirloom vs organic"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "keys": [
+    "heirloom vs organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 17.5
+  },
+  {
+   "keys": [
+    "heirloom, organic, non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "help me choose vegetable seeds"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 3.9
+  },
+  {
+   "keys": [
+    "help me choose vegetable seeds for my garden"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "herbs and veggies"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "high rise balcony gardening"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22.5
+  },
+  {
+   "keys": [
+    "how big should my plants be after 2 months"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "keys": [
+    "how deep do carrots need to be planted"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 46
+  },
+  {
+   "keys": [
+    "how deep do you plant"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
+    "how deep plant seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "keys": [
+    "how deep to plant seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "how deep to plant vegetable seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "how do i start a vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "keys": [
+    "how do you grow tomatoes from seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 69.5
+  },
+  {
+   "keys": [
+    "how long do carrots take to grow from seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "keys": [
+    "how long do carrots take to sprout"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 46.5
+  },
+  {
+   "keys": [
+    "how long does it take for carrots to germinate"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "keys": [
+    "how many beet seeds per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 59
+  },
+  {
+   "keys": [
+    "how many bell pepper seeds per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "keys": [
+    "how many cabbage seeds per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "keys": [
+    "how many cherry tomato seeds per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
+    "how many flower seeds per pot"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "keys": [
+    "how many in a packet?"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "how many radishes per square foot"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 81
+  },
+  {
+   "keys": [
+    "how many seeds do i need"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 41
+  },
+  {
+   "keys": [
+    "how many seeds do you plant in one hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 35
+  },
+  {
+   "keys": [
+    "how many seeds per pot"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
+  },
+  {
+   "keys": [
+    "how many seeds should you plant per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "keys": [
+    "how many seeds to plant"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "keys": [
+    "how many seeds to plant per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "keys": [
+    "how many tomato seeds per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "how many tomato seeds per pot"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 45.5
+  },
+  {
+   "keys": [
+    "how much does a potted plant weigh"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "how much sun do carrots need"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "how much sun do vegetable gardens need"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "keys": [
+    "how much sun does a vegetable garden need"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 65
+  },
+  {
+   "keys": [
+    "how much sun for carrots"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74
+  },
+  {
+   "keys": [
+    "how much weight can a balcony hold"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "keys": [
+    "how to germinate carrot seeds fast"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 44
+  },
+  {
+   "keys": [
+    "how to grow a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "keys": [
+    "how to grow spinach from seed indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "how to grow spinach indoors"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 37.5
+  },
+  {
+   "keys": [
+    "how to grow tomatoes from seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "keys": [
+    "how to grow tomatoes from seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 29.5
+  },
+  {
+   "keys": [
+    "how to grow tomatoes from seeds from fresh tomatoes"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 73
+  },
+  {
+   "keys": [
+    "how to grow tomatoes from tomato seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "how to plant a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "how to plant tomato seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 87
+  },
+  {
+   "keys": [
+    "how to start a vegetable garden at home"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 83
+  },
+  {
+   "keys": [
+    "how to start a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 76
+  },
+  {
+   "keys": [
+    "how to start tomato plants from seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "keys": [
+    "how to start tomato plants from seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "i want to grow vegetables but i only have a tiny concrete balcony and everything i try burns up in the afternoon sun"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "kale indoor care"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "kebun bibit medan"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "keys": [
+    "labels"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "more options"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "my first vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "non gmo food seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "keys": [
+    "non gmo heirloom seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
+    "non gmo heirloom seeds meaning"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "non gmo organic heirloom seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "keys": [
+    "non gmo organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 16.2
+  },
+  {
+   "keys": [
+    "non gmo seed"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "keys": [
+    "non gmo seedlings"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 24.5
+  },
+  {
+   "keys": [
+    "non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 21.2
+  },
+  {
+   "keys": [
+    "non gmo seeds heirloom"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "keys": [
+    "non gmo seeds meaning"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 14.4
+  },
+  {
+   "keys": [
+    "non gmo seeds vs organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "keys": [
+    "non gmo tomato seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "non-gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "keys": [
+    "nongmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "keys": [
+    "north florida vegetable gardening month by month"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
+    "organic gmo free seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "keys": [
+    "organic heirloom"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "organic heirloom non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 26.5
+  },
+  {
+   "keys": [
+    "organic heirloom seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 26.8
+  },
+  {
+   "keys": [
+    "organic non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "keys": [
+    "organic non gmo garden seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "organic non gmo heirloom seeds"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 19.2
+  },
+  {
+   "keys": [
+    "organic non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "keys": [
+    "organic seeds vs non organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "keys": [
+    "organic vs heirloom seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "keys": [
+    "organic vs non organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 60
+  },
+  {
+   "keys": [
+    "plant lover"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "plant seed gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "plant seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 10.9
+  },
+  {
+   "keys": [
+    "plant seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "plant seeds gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 11.2
+  },
+  {
+   "keys": [
+    "plant stocking stuffers"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "planting a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "keys": [
+    "planting season in florida"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 55.5
+  },
+  {
+   "keys": [
+    "planting tomato seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "planting tomatoes from seed indoors"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 54.5
+  },
+  {
+   "keys": [
+    "planting vegetables for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "keys": [
+    "railing planters"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "raising tomatoes from seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "reliable seeds for a beginner vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "seed christmas gifts"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "seed collection gift"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 11.8
+  },
+  {
+   "keys": [
+    "seed gifts"
+   ],
+   "clicks": 0,
+   "impressions": 24,
+   "ctr": 0,
+   "position": 11.1
+  },
+  {
+   "keys": [
+    "seed gifts for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 39,
+   "ctr": 0,
+   "position": 11.2
+  },
+  {
+   "keys": [
+    "seed kit gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "seed kits gifts"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "seed options"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "keys": [
+    "seed packet gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "keys": [
+    "seed packet information"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "keys": [
+    "seed planting depth"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "keys": [
+    "seed presents"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "keys": [
+    "seeding tomato"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "keys": [
+    "seedkit"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "keys": [
+    "seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "seeds as a gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "seeds as gifts"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 10.8
+  },
+  {
+   "keys": [
+    "seeds christmas gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "seeds for christmas gifts"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "keys": [
+    "seeds for gifting"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "keys": [
+    "seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "seeds gifts"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "seeds non gmo heirloom organic"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 31
+  },
+  {
+   "keys": [
+    "seeds not germinating"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 70
+  },
+  {
+   "keys": [
+    "seeds plants give"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "seeds that are not genetically modified"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "keys": [
+    "seeds without gmo"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.2
+  },
+  {
+   "keys": [
+    "should i soak carrot seeds before planting"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "keys": [
+    "should i start carrots indoors"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "keys": [
+    "something with seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "south florida planting guide"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "south florida vegetable planting calendar"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 71.5
+  },
+  {
+   "keys": [
+    "spinach indoor care"
+   ],
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 9.1
+  },
+  {
+   "keys": [
+    "starting a vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "starting a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "starting a veggie garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "starting beets indoors"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 14.8
+  },
+  {
+   "keys": [
+    "starting spinach indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "keys": [
+    "starting vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 78
+  },
+  {
+   "keys": [
+    "stocking stuffer ideas for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "keys": [
+    "stocking stuffers for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 20.6
+  },
+  {
+   "keys": [
+    "stocking stuffers for plant lovers"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 36
+  },
+  {
+   "keys": [
+    "the happy seed"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 23.3
+  },
+  {
+   "keys": [
+    "the happy seed company"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 38.3
+  },
+  {
+   "keys": [
+    "time for tomato seeds to germinate"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "keys": [
+    "tricks to planting carrot seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "keys": [
+    "veg gardening for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 80
+  },
+  {
+   "keys": [
+    "vegetable"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 46.5
+  },
+  {
+   "keys": [
+    "vegetable gardening for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 75.3
+  },
+  {
+   "keys": [
+    "vegetable gardening gifts"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "keys": [
+    "vegetable seed gift"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "keys": [
+    "vegetable seed gifts"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "vegetable seeds for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 62
+  },
+  {
+   "keys": [
+    "vegetable seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
+    "vegetable sunlight chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "keys": [
+    "vegetables with seeds inside"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "keys": [
+    "what about hemp?"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "what are non gmo seeds"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "keys": [
+    "what are organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 61.5
+  },
+  {
+   "keys": [
+    "what are the benefits of using heirloom and non-gmo seeds?"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "keys": [
+    "what are the best products for a beginner gardener to start with?"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "what are the best seeds for a children s garden"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "keys": [
+    "what does heirloom seeds mean"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 24.7
+  },
+  {
+   "keys": [
+    "what is a non gmo seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "what is non gmo seeds mean"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "what is organic heirloom"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "what is seed set"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "what sun is best for a vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
+    "when to grow tomatoes from seed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "keys": [
+    "when to plant beets in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 89
+  },
+  {
+   "keys": [
+    "when to plant corn in minnesota"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "keys": [
+    "when to plant in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "keys": [
+    "when to plant tomatoes in minnesota"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 71
+  },
+  {
+   "keys": [
+    "when to plant vegetables in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "keys": [
+    "when to sow carrot seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "keys": [
+    "when to start carrot seeds indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "keys": [
+    "where to buy happy seed"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "keys": [
+    "which single seed should i buy if i only want one bag?"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "which vegetables seeds should i grow now"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "keys": [
+    "why are my seeds not germinating"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 72.5
+  }
+ ],
+ "pages_7d": [
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/"
+   ],
+   "clicks": 1,
+   "impressions": 304,
+   "ctr": 0.0033,
+   "position": 9.6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-many-seeds-are-in-a-seed-packet/"
+   ],
+   "clicks": 1,
+   "impressions": 84,
+   "ctr": 0.0119,
+   "position": 5.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-read-a-seed-packet/"
+   ],
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.2,
+   "position": 5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/"
+   ],
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/about/"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 12.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/apartment-vegetable-garden-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 6.4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/balcony-garden-lease-and-building-rules/"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/balcony-weight-limits-for-containers/"
+   ],
+   "clicks": 0,
+   "impressions": 141,
+   "ctr": 0,
+   "position": 3.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/beet-greens-and-beets-indoors/"
+   ],
+   "clicks": 0,
+   "impressions": 92,
+   "ctr": 0,
+   "position": 8.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-vegetable-seeds-for-beginners/"
+   ],
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 7.6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-window-direction-for-growing-vegetables/"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/do-seeds-expire/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/fall-and-winter-balcony-greens/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/gifts-for-new-gardeners/"
+   ],
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 9.4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/grow-lights-for-apartment-seedlings/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/high-rise-balcony-gardening/"
+   ],
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 2.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/hot-balcony-heat-island-vegetables/"
+   ],
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-deep-to-plant-seeds/"
+   ],
+   "clicks": 0,
+   "impressions": 43,
+   "ctr": 0,
+   "position": 4.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-much-sun-do-vegetables-need/"
+   ],
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 6.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-grow-carrots-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-grow-tomatoes-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 6.6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-start-a-vegetable-garden-for-beginners/"
+   ],
+   "clicks": 0,
+   "impressions": 43,
+   "ctr": 0,
+   "position": 77.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/"
+   ],
+   "clicks": 0,
+   "impressions": 191,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/peppers-and-eggplant-on-a-balcony/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/seed-kit-for-kids/"
+   ],
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 12.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/seed-kit-vs-seed-packets/"
+   ],
+   "clicks": 0,
+   "impressions": 35,
+   "ctr": 0,
+   "position": 6.4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/start-indoors-move-to-balcony/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/starting-seeds-in-a-small-apartment/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/"
+   ],
+   "clicks": 0,
+   "impressions": 39,
+   "ctr": 0,
+   "position": 9.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/what-germination-rate-means/"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/why-are-my-seeds-not-germinating/"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 6.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/windowsill-vegetables-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/grow/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/alaska.html"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 9.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/california.html"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 26.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/colorado.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/florida.html"
+   ],
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 49.4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/georgia.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/hawaii.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/illinois.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/kansas.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/massachusetts.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/minnesota.html"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 25.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/montana.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/nebraska.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/nevada.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/new-hampshire.html"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 13.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/new-mexico.html"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/new-york.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/north-dakota.html"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/ohio.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/pennsylvania.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/south-carolina.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/utah.html"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/vermont.html"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 8.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/washington.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/wholesale/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  }
+ ],
+ "pages_28d": [
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/"
+   ],
+   "clicks": 19,
+   "impressions": 1199,
+   "ctr": 0.0158,
+   "position": 9.4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/"
+   ],
+   "clicks": 6,
+   "impressions": 172,
+   "ctr": 0.0349,
+   "position": 10.6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/balcony-garden-plan-month-by-month/"
+   ],
+   "clicks": 3,
+   "impressions": 53,
+   "ctr": 0.0566,
+   "position": 6.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-many-seeds-are-in-a-seed-packet/"
+   ],
+   "clicks": 2,
+   "impressions": 236,
+   "ctr": 0.0085,
+   "position": 4.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/"
+   ],
+   "clicks": 2,
+   "impressions": 142,
+   "ctr": 0.0141,
+   "position": 10.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/balcony-weight-limits-for-containers/"
+   ],
+   "clicks": 1,
+   "impressions": 246,
+   "ctr": 0.0041,
+   "position": 5.0
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/beet-greens-and-beets-indoors/"
+   ],
+   "clicks": 1,
+   "impressions": 2236,
+   "ctr": 0.0004,
+   "position": 6.0
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-read-a-seed-packet/"
+   ],
+   "clicks": 1,
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 4.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/florida.html"
+   ],
+   "clicks": 1,
+   "impressions": 85,
+   "ctr": 0.0118,
+   "position": 36.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/minnesota.html"
+   ],
+   "clicks": 1,
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 30
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/about/"
+   ],
+   "clicks": 0,
+   "impressions": 37,
+   "ctr": 0,
+   "position": 21.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/"
+   ],
+   "clicks": 0,
+   "impressions": 32,
+   "ctr": 0,
+   "position": 42.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/apartment-vegetable-garden-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/balcony-garden-lease-and-building-rules/"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 7.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-vegetable-seeds-for-beginners/"
+   ],
+   "clicks": 0,
+   "impressions": 35,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-window-direction-for-growing-vegetables/"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/cucumbers-on-a-balcony-railing-trellis/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/do-seeds-expire/"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 6.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/fall-and-winter-balcony-greens/"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 3.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/gifts-for-new-gardeners/"
+   ],
+   "clicks": 0,
+   "impressions": 34,
+   "ctr": 0,
+   "position": 12.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/grow-carrots-in-a-container-indoors/"
+   ],
+   "clicks": 0,
+   "impressions": 147,
+   "ctr": 0,
+   "position": 12.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/grow-kale-indoors-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 44.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/grow-lights-for-apartment-seedlings/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/grow-spinach-indoors-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 54,
+   "ctr": 0,
+   "position": 16.6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/high-rise-balcony-gardening/"
+   ],
+   "clicks": 0,
+   "impressions": 46,
+   "ctr": 0,
+   "position": 8.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/hot-balcony-heat-island-vegetables/"
+   ],
+   "clicks": 0,
+   "impressions": 36,
+   "ctr": 0,
+   "position": 4.0
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/housewarming-gift-for-a-gardener/"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-deep-to-plant-seeds/"
+   ],
+   "clicks": 0,
+   "impressions": 80,
+   "ctr": 0,
+   "position": 10.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-much-sun-do-vegetables-need/"
+   ],
+   "clicks": 0,
+   "impressions": 47,
+   "ctr": 0,
+   "position": 16.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-grow-carrots-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 37.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-grow-tomatoes-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 36,
+   "ctr": 0,
+   "position": 51.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-start-a-vegetable-garden-for-beginners/"
+   ],
+   "clicks": 0,
+   "impressions": 75,
+   "ctr": 0,
+   "position": 69.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/leggy-seedlings-indoors/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/"
+   ],
+   "clicks": 0,
+   "impressions": 563,
+   "ctr": 0,
+   "position": 13.0
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/peppers-and-eggplant-on-a-balcony/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/radiator-heat-and-indoor-seedlings/"
+   ],
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 10.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/seed-kit-for-kids/"
+   ],
+   "clicks": 0,
+   "impressions": 78,
+   "ctr": 0,
+   "position": 15.9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/seed-kit-vs-seed-packets/"
+   ],
+   "clicks": 0,
+   "impressions": 120,
+   "ctr": 0,
+   "position": 8.1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/start-indoors-move-to-balcony/"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/starting-seeds-in-a-small-apartment/"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 3.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/tomatoes-on-a-small-balcony/"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/what-germination-rate-means/"
+   ],
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/why-are-my-seeds-not-germinating/"
+   ],
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 24.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/windowsill-vegetables-from-seed/"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/grow/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/alaska.html"
+   ],
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 8.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/arkansas.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/california.html"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 26.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/colorado.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/georgia.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/hawaii.html"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/idaho.html"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/illinois.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/iowa.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/kansas.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/maine.html"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/massachusetts.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/missouri.html"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/montana.html"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/nebraska.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/nevada.html"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/new-hampshire.html"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/new-jersey.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/new-mexico.html"
+   ],
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/new-york.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/north-dakota.html"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/ohio.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/pennsylvania.html"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/south-carolina.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/south-dakota.html"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/texas.html"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/utah.html"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 13.8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/vermont.html"
+   ],
+   "clicks": 0,
+   "impressions": 24,
+   "ctr": 0,
+   "position": 6.6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/washington.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/wyoming.html"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/wholesale/"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  }
+ ],
+ "page_query_3d": [
+  {
+   "keys": [
+    "https://growhappyseeds.com/",
+    "happy seed"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/",
+    "happy seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/",
+    "happyseed"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/",
+    "happyseeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/",
+    "where to buy happy seed"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/",
+    "how many tomato seeds per hole"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 58
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/",
+    "kebun bibit medan"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/balcony-weight-limits-for-containers/",
+    "best planters for a balcony or small outdoor space available"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/balcony-weight-limits-for-containers/",
+    "how much weight can a balcony hold"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/beet-greens-and-beets-indoors/",
+    "beets indoor care"
+   ],
+   "clicks": 0,
+   "impressions": 83,
+   "ctr": 0,
+   "position": 8.0
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "accessories+seeds"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "best seed packet gifts"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "best vegetable seed collections for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "garden seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "gift ideas for someone who starts seeds indoors"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "gifting seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "plant seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seed gift"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seed gift ideas"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seed gifts"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 11.3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seed gifts for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seed kit gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seed options"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seeds as gifts"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seeds for gifting"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "seeds gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-seed-gifts/",
+    "vegetable seed gift"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-vegetable-seeds-for-beginners/",
+    "best vegetable seed collections for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-vegetable-seeds-for-beginners/",
+    "help me choose vegetable seeds"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-vegetable-seeds-for-beginners/",
+    "help me choose vegetable seeds for my garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/best-vegetable-seeds-for-beginners/",
+    "reliable seeds for a beginner vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/gifts-for-new-gardeners/",
+    "gift ideas for someone who starts seeds indoors"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-start-a-vegetable-garden-for-beginners/",
+    "beginner vegetable garden"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 79.6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-start-a-vegetable-garden-for-beginners/",
+    "how to grow a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 75
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-start-a-vegetable-garden-for-beginners/",
+    "how to plant a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 92
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-start-a-vegetable-garden-for-beginners/",
+    "starting a vegetable garden for beginners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 72
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/how-to-start-a-vegetable-garden-for-beginners/",
+    "starting a veggie garden"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "are heirloom seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "does heirloom mean organic"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "heirloom seeds non gmo"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "non gmo seeds meaning"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "non gmo seeds vs organic seeds"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9.2
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "organic non gmo heirloom seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "what are the benefits of using heirloom and non-gmo seeds?"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "what is non gmo seeds mean"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/non-gmo-vs-heirloom-vs-organic-seeds/",
+    "what is organic heirloom"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/seed-kit-for-kids/",
+    "what are the best seeds for a children s garden"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/seed-kit-vs-seed-packets/",
+    "what is seed set"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/",
+    "gift ideas for someone who starts seeds indoors"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/",
+    "gifts for gardeners under $25"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/",
+    "herbs and veggies"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/",
+    "more options"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/",
+    "stocking stuffers for gardeners"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/blog/stocking-stuffers-for-gardeners/",
+    "what about hemp?"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/california.html",
+    "california growing season chart"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 48
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/florida.html",
+    "south florida planting guide"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/planting/florida.html",
+    "when to plant beets in florida"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 89
+  },
+  {
+   "keys": [
+    "https://growhappyseeds.com/wholesale/",
+    "happy seeds"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  }
+ ],
+ "countries_28d": [
+  {
+   "keys": [
+    "usa"
+   ],
+   "clicks": 25,
+   "impressions": 3671,
+   "ctr": 0.0068,
+   "position": 10.8
+  },
+  {
+   "keys": [
+    "can"
+   ],
+   "clicks": 2,
+   "impressions": 153,
+   "ctr": 0.0131,
+   "position": 13.7
+  },
+  {
+   "keys": [
+    "gbr"
+   ],
+   "clicks": 2,
+   "impressions": 153,
+   "ctr": 0.0131,
+   "position": 14.9
+  },
+  {
+   "keys": [
+    "pak"
+   ],
+   "clicks": 2,
+   "impressions": 28,
+   "ctr": 0.0714,
+   "position": 7.9
+  },
+  {
+   "keys": [
+    "aus"
+   ],
+   "clicks": 1,
+   "impressions": 238,
+   "ctr": 0.0042,
+   "position": 8.2
+  },
+  {
+   "keys": [
+    "bra"
+   ],
+   "clicks": 1,
+   "impressions": 85,
+   "ctr": 0.0118,
+   "position": 14.9
+  },
+  {
+   "keys": [
+    "dnk"
+   ],
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.2,
+   "position": 9.4
+  },
+  {
+   "keys": [
+    "grc"
+   ],
+   "clicks": 1,
+   "impressions": 8,
+   "ctr": 0.125,
+   "position": 8
+  },
+  {
+   "keys": [
+    "nzl"
+   ],
+   "clicks": 1,
+   "impressions": 117,
+   "ctr": 0.0085,
+   "position": 6.8
+  },
+  {
+   "keys": [
+    "swe"
+   ],
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.2,
+   "position": 12.6
+  },
+  {
+   "keys": [
+    "ago"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "alb"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 57
+  },
+  {
+   "keys": [
+    "are"
+   ],
+   "clicks": 0,
+   "impressions": 41,
+   "ctr": 0,
+   "position": 7.2
+  },
+  {
+   "keys": [
+    "arg"
+   ],
+   "clicks": 0,
+   "impressions": 39,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "arm"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "aze"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "bel"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "keys": [
+    "ben"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "keys": [
+    "bgd"
+   ],
+   "clicks": 0,
+   "impressions": 29,
+   "ctr": 0,
+   "position": 13.0
+  },
+  {
+   "keys": [
+    "bgr"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "bhr"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 7.3
+  },
+  {
+   "keys": [
+    "bhs"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "blr"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "blz"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "bol"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "brb"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "keys": [
+    "brn"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "keys": [
+    "che"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "keys": [
+    "chl"
+   ],
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 22.9
+  },
+  {
+   "keys": [
+    "chn"
+   ],
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 10.4
+  },
+  {
+   "keys": [
+    "civ"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "cod"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "keys": [
+    "cog"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "keys": [
+    "col"
+   ],
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 21.1
+  },
+  {
+   "keys": [
+    "cyp"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "cze"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 29.8
+  },
+  {
+   "keys": [
+    "deu"
+   ],
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 5.1
+  },
+  {
+   "keys": [
+    "dom"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9.5
+  },
+  {
+   "keys": [
+    "dza"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 17.4
+  },
+  {
+   "keys": [
+    "ecu"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "egy"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "keys": [
+    "esp"
+   ],
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "keys": [
+    "est"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "keys": [
+    "fin"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "keys": [
+    "fji"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2.5
+  },
+  {
+   "keys": [
+    "fra"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 6.4
+  },
+  {
+   "keys": [
+    "geo"
+   ],
+   "clicks": 0,
+   "impressions": 36,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "keys": [
+    "gha"
+   ],
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.3
+  },
+  {
+   "keys": [
+    "gin"
+   ],
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "keys": [
+    "gmb"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  }
+ ],
+ "devices_28d": [
+  {
+   "keys": [
+    "MOBILE"
+   ],
+   "clicks": 19,
+   "impressions": 2217,
+   "ctr": 0.0086,
+   "position": 9.4
+  },
+  {
+   "keys": [
+    "DESKTOP"
+   ],
+   "clicks": 18,
+   "impressions": 3837,
+   "ctr": 0.0047,
+   "position": 10.9
+  },
+  {
+   "keys": [
+    "TABLET"
+   ],
+   "clicks": 0,
+   "impressions": 35,
+   "ctr": 0,
+   "position": 7.8
+  }
+ ]
+}
