@@ -1,5 +1,5 @@
 ---
-title: "How Much Does a Wet Planter Weigh? Balcony Weight Limits"
+title: "How Much Weight Can a Balcony Hold? Wet Planter Weights"
 slug: "balcony-weight-limits-for-containers"
 description: "A 5-gallon pot of wet potting mix weighs 30 to 45 lb; codes design balconies for about 40 lb per square foot. Where heavy pots belong and how to grow lighter."
 date: 2026-11-12

@@ -1,5 +1,5 @@
 ---
-title: "How Deep to Plant Vegetable Seeds: The Rule and a Crop Chart"
+title: "How Deep to Plant Vegetable Seeds: Depth Chart for 10 Crops"
 slug: "how-deep-to-plant-seeds"
 description: "How deep to plant vegetable seeds: cover most seeds two to three times their width, a quarter inch for carrots and an inch for cucumbers. Chart for ten crops."
 date: 2026-11-20

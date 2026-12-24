@@ -1,5 +1,5 @@
 ---
-title: "Non-GMO vs Heirloom vs Organic Seeds: What the Labels Mean"
+title: "What Are Non-GMO Seeds? Non-GMO vs Heirloom vs Organic"
 slug: "non-gmo-vs-heirloom-vs-organic-seeds"
 description: "Non-GMO means not genetically engineered, heirloom means old and open-pollinated, organic means grown on certified organic farms. Which labels matter at home."
 date: 2026-11-17
