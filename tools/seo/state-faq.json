@@ -1,0 +1,9 @@
+{
+  "_note": "Extra Common questions per state, appended by tools/seo/build.py after the four standard ones. Keyed by state slug. Kept out of states.json so adding a question to one state does not re-date the other 49 pages (DATA_UPDATED); a state listed here takes the later of DATA_UPDATED and this file's commit date.",
+  "florida": [
+    {
+      "q": "When should I plant vegetables in Central Florida?",
+      "a": "Central Florida, in UF/IFAS terms the band between State Roads 40 and 70 (Orlando and Tampa), has two seasons. Set out tomatoes, peppers and eggplant in January to February and August to September; sow cucumbers, cantaloupes and watermelons January to March; plant carrots, kale, lettuce, spinach and turnips September to February, beets from October. Summer is the off season."
+    }
+  ]
+}

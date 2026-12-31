@@ -1,7 +1,7 @@
 ---
 title: "What Are the Best Vegetable Seeds for Beginners to Grow?"
 slug: "best-vegetable-seeds-for-beginners"
-description: "The best vegetable seeds for beginners, ranked by difficulty, with a table of sow method, days to harvest and container fit, plus the three mistakes to avoid."
+description: "Best seeds for beginners: radish, lettuce, spinach, kale, beets and beans sprout in days and forgive uneven care. Tomatoes and peppers after frost."
 date: 2026-11-01
 updated: 2026-11-01
 eyebrow: "For beginners"

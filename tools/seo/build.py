@@ -5,6 +5,7 @@ Single source of truth:
   content/brand.json         product facts (the only facts any page may claim)
   content/blog/*.md          articles: YAML front matter + Markdown body
   tools/seo/states.json      state planting data
+  tools/seo/state-faq.json   extra Common questions for single states (optional)
 
 Outputs (all committed, served by GitHub Pages):
   blog/<slug>/index.html for every content/blog/<slug>.md (rendered through
@@ -64,6 +65,10 @@ DATA_UPDATED = git_date("content/brand.json", "tools/seo/states.json")
 
 brand = json.loads((ROOT / "content/brand.json").read_text())
 states = json.loads((ROOT / "tools/seo/states.json").read_text())["states"]
+# Extra per-state questions live in their own file so adding one to Florida does not re-date the other 49 pages.
+STATE_FAQ_FILE = ROOT / "tools/seo/state-faq.json"
+state_faq = {k: v for k, v in json.loads(STATE_FAQ_FILE.read_text()).items() if not k.startswith("_")} if STATE_FAQ_FILE.exists() else {}
+STATE_FAQ_UPDATED = git_date("tools/seo/state-faq.json") if state_faq else DATA_UPDATED
 veggie = brand["products"][0]
 herb = brand["products"][1]
 
@@ -327,10 +332,11 @@ def render_state(s):
         {"q": f"What vegetables can I plant first in {s['name']}?", "a": "Spinach, kale, carrots, beets and turnips go in first; they tolerate cool soil and light frost. Start tomatoes, peppers and eggplant indoors and wait until after the last frost to transplant."},
         {"q": f"Can I grow a fall garden in {s['name']}?", "a": f"Yes. Count back from the first fall frost ({s['first_frost']}): sow spinach 6 to 8 weeks before it, and kale, carrots, beets and turnips 8 to 12 weeks before it."},
         {"q": "What USDA hardiness zone is " + s["name"] + "?", "a": f"{s['name']} spans roughly zones {s['zones']} on the 2023 USDA map. Zones describe winter lows, which matter for perennials; for annual vegetables your frost dates matter more."},
-    ]
+    ] + state_faq.get(s["slug"], [])
+    updated = max(DATA_UPDATED, STATE_FAQ_UPDATED) if s["slug"] in state_faq else DATA_UPDATED
     ld = graph(org_ld(),
                {"@type": "Article", "@id": url + "#article", "headline": title, "description": desc, "datePublished": "2026-10-31",
-                "dateModified": DATA_UPDATED, "author": {"@id": SITE + "/#organization"}, "publisher": {"@id": SITE + "/#organization"}, "mainEntityOfPage": url,
+                "dateModified": updated, "author": {"@id": SITE + "/#organization"}, "publisher": {"@id": SITE + "/#organization"}, "mainEntityOfPage": url,
                 "about": {"@type": "State", "name": s["name"]}, "image": veggie["image"]},
                crumbs_ld([("Happy Seeds", SITE + "/"), ("Planting by state", SITE + "/planting/"), (s["name"], url)]),
                faq_ld(faq))
@@ -341,7 +347,7 @@ def render_state(s):
   <p class="crumbs"><a href="/">Happy Seeds</a> › <a href="/planting/">Planting by state</a> › {s['name']}</p>
   <p class="eyebrow">{s['name']} planting calendar</p>
   <h1>When to plant vegetables in <em>{s['name']}</em></h1>
-  <p class="meta">Updated {DATA_UPDATED} · USDA zones {s['zones']}</p>
+  <p class="meta">Updated {updated} · USDA zones {s['zones']}</p>
   <p class="lead">{html.escape(answer)}</p>
   <div class="facts">
     <div class="fact"><div class="n">{s['zones'].split(' to ')[0]}–{s['zones'].split(' to ')[-1]}</div><p>USDA zones</p></div>
@@ -366,7 +372,7 @@ def render_state(s):
 </article>
 </main>""" + FOOT
     (ROOT / "planting" / f"{s['slug']}.html").write_text(page)
-    return url
+    return url, updated
 
 def render_planting_index():
     url = SITE + "/planting/"
@@ -528,7 +534,8 @@ def main():
     for p in md_posts:
         render_md_post(p, posts)
     render_blog_index(posts)
-    state_urls = [render_state(s) for s in states]
+    state_pages = [render_state(s) for s in states]
+    state_urls = [u for u, _ in state_pages]
     render_planting_index()
     render_facts()
     write_llms(posts, state_urls)
@@ -537,7 +544,7 @@ def main():
     for p in posts:
         entries.append((f"{SITE}/blog/{p['slug']}/", p["updated"], "0.7" if p["source"] == "static" else "0.7", p["image"]))
     entries.append((SITE + "/planting/", DATA_UPDATED, "0.7", None))
-    entries += [(u, DATA_UPDATED, "0.6", None) for u in state_urls]
+    entries += [(u, d, "0.6", None) for u, d in state_pages]
     entries.append((SITE + "/facts.html", DATA_UPDATED, "0.6", None))
     if (ROOT / "grow/index.html").exists():
         entries.append((SITE + "/grow/", git_date("grow/index.html"), "0.8", "media/brand/clay/scene-box-in-garden.png"))
